@@ -1,0 +1,2340 @@
+{
+  "latency_ms": 794,
+  "listing": {
+    "ad_tier": "T50",
+    "applied_ad_tier": "T50",
+    "article_type": "car",
+    "availability": {
+      "availabilityType": 1,
+      "fromDate": null,
+      "inDays": null,
+      "rawFromDate": null
+    },
+    "available_at": null,
+    "available_utc": null,
+    "body_type": "SUV/Fuoristrada/Pick-up",
+    "cover_image_attractiveness": 0.1743651344084477,
+    "created_at": "2026-08-24T12:19:02.952Z",
+    "created_utc": 1787573942.952,
+    "currency": "EUR",
+    "description": null,
+    "description_html": null,
+    "displacement_cc": 1998,
+    "doors": 5,
+    "equipment": {
+      "comfortAndConvenience": [
+        {
+          "categoryId": "comfortAndConvenience",
+          "categoryName": "Comfort",
+          "id": "360° camera"
+        },
+        {
+          "categoryId": "comfortAndConvenience",
+          "categoryName": "Comfort",
+          "id": "Bracciolo"
+        },
+        {
+          "categoryId": "comfortAndConvenience",
+          "categoryName": "Comfort",
+          "id": "Chiusura centralizzata senza chiave"
+        },
+        {
+          "categoryId": "comfortAndConvenience",
+          "categoryName": "Comfort",
+          "id": "Controllo della distanza di parcheggio"
+        },
+        {
+          "categoryId": "comfortAndConvenience",
+          "categoryName": "Comfort",
+          "id": "Interni in pelle"
+        },
+        {
+          "categoryId": "comfortAndConvenience",
+          "categoryName": "Comfort",
+          "id": "Portellone posteriore elettrico"
+        },
+        {
+          "categoryId": "comfortAndConvenience",
+          "categoryName": "Comfort",
+          "id": "Sedile passeggero ribaltabile"
+        },
+        {
+          "categoryId": "comfortAndConvenience",
+          "categoryName": "Comfort",
+          "id": "Sedile posteriore sdoppiato"
+        },
+        {
+          "categoryId": "comfortAndConvenience",
+          "categoryName": "Comfort",
+          "id": "Sedili riscaldati"
+        },
+        {
+          "categoryId": "comfortAndConvenience",
+          "categoryName": "Comfort",
+          "id": "Sensore di luminosità"
+        },
+        {
+          "categoryId": "comfortAndConvenience",
+          "categoryName": "Comfort",
+          "id": "Sensore di pioggia"
+        },
+        {
+          "categoryId": "comfortAndConvenience",
+          "categoryName": "Comfort",
+          "id": "Sensori di parcheggio assistito anteriori"
+        },
+        {
+          "categoryId": "comfortAndConvenience",
+          "categoryName": "Comfort",
+          "id": "Sensori di parcheggio assistito posteriori"
+        },
+        {
+          "categoryId": "comfortAndConvenience",
+          "categoryName": "Comfort",
+          "id": "Sistema di navigazione"
+        },
+        {
+          "categoryId": "comfortAndConvenience",
+          "categoryName": "Comfort",
+          "id": "Specchietti laterali elettrici"
+        },
+        {
+          "categoryId": "comfortAndConvenience",
+          "categoryName": "Comfort",
+          "id": "Start/Stop Automatico"
+        },
+        {
+          "categoryId": "comfortAndConvenience",
+          "categoryName": "Comfort",
+          "id": "Supporto lombare"
+        },
+        {
+          "categoryId": "comfortAndConvenience",
+          "categoryName": "Comfort",
+          "id": "Volante in pelle"
+        },
+        {
+          "categoryId": "comfortAndConvenience",
+          "categoryName": "Comfort",
+          "id": "Volante multifunzione"
+        }
+      ],
+      "entertainmentAndMedia": [
+        {
+          "categoryId": "entertainmentAndMedia",
+          "categoryName": "Intrattenimento / Media",
+          "id": "Android Auto"
+        },
+        {
+          "categoryId": "entertainmentAndMedia",
+          "categoryName": "Intrattenimento / Media",
+          "id": "Apple CarPlay"
+        },
+        {
+          "categoryId": "entertainmentAndMedia",
+          "categoryName": "Intrattenimento / Media",
+          "id": "Autoradio digitale"
+        },
+        {
+          "categoryId": "entertainmentAndMedia",
+          "categoryName": "Intrattenimento / Media",
+          "id": "Hotspot Wi-Fi"
+        },
+        {
+          "categoryId": "entertainmentAndMedia",
+          "categoryName": "Intrattenimento / Media",
+          "id": "Impianto audio"
+        },
+        {
+          "categoryId": "entertainmentAndMedia",
+          "categoryName": "Intrattenimento / Media",
+          "id": "Schermo multifunzione interamente digitale"
+        },
+        {
+          "categoryId": "entertainmentAndMedia",
+          "categoryName": "Intrattenimento / Media",
+          "id": "USB"
+        }
+      ],
+      "extras": [
+        {
+          "categoryId": "extras",
+          "categoryName": "Extra",
+          "id": "Cerchi in lega"
+        },
+        {
+          "categoryId": "extras",
+          "categoryName": "Extra",
+          "id": "Freno di stazionamento elettrico"
+        },
+        {
+          "categoryId": "extras",
+          "categoryName": "Extra",
+          "id": "Luce d'ambiente"
+        },
+        {
+          "categoryId": "extras",
+          "categoryName": "Extra",
+          "id": "Portapacchi"
+        },
+        {
+          "categoryId": "extras",
+          "categoryName": "Extra",
+          "id": "Sedili sportivi"
+        },
+        {
+          "categoryId": "extras",
+          "categoryName": "Extra",
+          "id": "Specchietto retrovisore con funzione antiabbagliamento"
+        },
+        {
+          "categoryId": "extras",
+          "categoryName": "Extra",
+          "id": "Touchscreen"
+        }
+      ],
+      "safetyAndSecurity": [
+        {
+          "categoryId": "safetyAndSecurity",
+          "categoryName": "Sicurezza",
+          "id": "Airbag conducente"
+        },
+        {
+          "categoryId": "safetyAndSecurity",
+          "categoryName": "Sicurezza",
+          "id": "Airbag laterali"
+        },
+        {
+          "categoryId": "safetyAndSecurity",
+          "categoryName": "Sicurezza",
+          "id": "Antifurto"
+        },
+        {
+          "categoryId": "safetyAndSecurity",
+          "categoryName": "Sicurezza",
+          "id": "Assistente abbaglianti"
+        },
+        {
+          "categoryId": "safetyAndSecurity",
+          "categoryName": "Sicurezza",
+          "id": "Chiusura centralizzata"
+        },
+        {
+          "categoryId": "safetyAndSecurity",
+          "categoryName": "Sicurezza",
+          "id": "Chiusura centralizzata telecomandata"
+        },
+        {
+          "categoryId": "safetyAndSecurity",
+          "categoryName": "Sicurezza",
+          "id": "Controllo automatico trazione"
+        },
+        {
+          "categoryId": "safetyAndSecurity",
+          "categoryName": "Sicurezza",
+          "id": "Cruise control adattivo"
+        },
+        {
+          "categoryId": "safetyAndSecurity",
+          "categoryName": "Sicurezza",
+          "id": "ESP"
+        },
+        {
+          "categoryId": "safetyAndSecurity",
+          "categoryName": "Sicurezza",
+          "id": "Fari di profondità antiabbagliamento"
+        },
+        {
+          "categoryId": "safetyAndSecurity",
+          "categoryName": "Sicurezza",
+          "id": "Fari direzionali"
+        },
+        {
+          "categoryId": "safetyAndSecurity",
+          "categoryName": "Sicurezza",
+          "id": "Fari full-LED"
+        },
+        {
+          "categoryId": "safetyAndSecurity",
+          "categoryName": "Sicurezza",
+          "id": "Frenata d'emergenza assistita"
+        },
+        {
+          "categoryId": "safetyAndSecurity",
+          "categoryName": "Sicurezza",
+          "id": "Immobilizzatore elettronico"
+        },
+        {
+          "categoryId": "safetyAndSecurity",
+          "categoryName": "Sicurezza",
+          "id": "Isofix"
+        },
+        {
+          "categoryId": "safetyAndSecurity",
+          "categoryName": "Sicurezza",
+          "id": "Limitatore di velocità"
+        },
+        {
+          "categoryId": "safetyAndSecurity",
+          "categoryName": "Sicurezza",
+          "id": "Luci diurne LED"
+        },
+        {
+          "categoryId": "safetyAndSecurity",
+          "categoryName": "Sicurezza",
+          "id": "Riconoscimento dei segnali stradali"
+        },
+        {
+          "categoryId": "safetyAndSecurity",
+          "categoryName": "Sicurezza",
+          "id": "Servosterzo"
+        },
+        {
+          "categoryId": "safetyAndSecurity",
+          "categoryName": "Sicurezza",
+          "id": "Sistema antibloccaggio dei freni"
+        },
+        {
+          "categoryId": "safetyAndSecurity",
+          "categoryName": "Sicurezza",
+          "id": "Sistema di avviso di distanza"
+        },
+        {
+          "categoryId": "safetyAndSecurity",
+          "categoryName": "Sicurezza",
+          "id": "Sistema di chiamata d'emergenza"
+        },
+        {
+          "categoryId": "safetyAndSecurity",
+          "categoryName": "Sicurezza",
+          "id": "Sistema di controllo pressione pneumatici"
+        },
+        {
+          "categoryId": "safetyAndSecurity",
+          "categoryName": "Sicurezza",
+          "id": "Sistema di riconoscimento della stanchezza"
+        }
+      ]
+    },
+    "financing_and_insurance": {
+      "buttonWithFinance": [
+        {
+          "id": null,
+          "location": "Stage",
+          "overlay": {
+            "automobileLiability": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "balloon": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "bank": {
+              "value": null
+            },
+            "buttons": null,
+            "check24Disclaimer": {
+              "link": {
+                "caption": null,
+                "text": null,
+                "tracking": {
+                  "linkGroup": {
+                    "click": null,
+                    "impr": null
+                  },
+                  "linkId": null
+                },
+                "url": null
+              },
+              "text": {
+                "value": null
+              }
+            },
+            "creditAmount": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "debitInterest": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "deposit": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "disclaimer": {
+              "value": null
+            },
+            "duration": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "durations": null,
+            "extendedDisclaimer": {
+              "link": {
+                "caption": null,
+                "text": null,
+                "tracking": {
+                  "linkGroup": {
+                    "click": null,
+                    "impr": null
+                  },
+                  "linkId": null
+                },
+                "url": null
+              },
+              "text": {
+                "value": null
+              }
+            },
+            "finalInstallment": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "financingDisclaimer": null,
+            "firstInstallment": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "fullyComprehensive": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "hasLowestInterestRate": null,
+            "interest": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "jsonData": null,
+            "loanThreshold": null,
+            "offerDuration": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "pageTitle": {
+              "value": "FINANZIAMENTO"
+            },
+            "partiallyComprehensive": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "price": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "proxyOffering": null,
+            "rate": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "serviceFee": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "stage": {
+              "link": {
+                "caption": null,
+                "text": null,
+                "tracking": {
+                  "linkGroup": {
+                    "click": null,
+                    "impr": null
+                  },
+                  "linkId": null
+                },
+                "url": null
+              },
+              "rate": null
+            },
+            "staticTexts": [
+              {
+                "value": "Oltre 9 milioni di finanziamenti"
+              },
+              {
+                "value": "Realizza i tuoi sogni"
+              },
+              {
+                "value": "Prestiti veloci"
+              }
+            ],
+            "totalAmount": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            }
+          },
+          "productType": "Agos",
+          "stage": {
+            "link": {
+              "caption": "",
+              "text": "Richiesta di finanziamento",
+              "tracking": {
+                "linkGroup": {
+                  "click": "dp-finance-click",
+                  "impr": "dp-finance-impr"
+                },
+                "linkId": "agos-fb-stage-widget"
+              },
+              "url": "https://agos.commander1.com/c3/?tcs=2498&chn=partners&src=Qualifier&cmp=Qualifier-3Q&pub=&med=banner&fmt=&brk=3Q&adgrp=1&aff_id=&aff_name=&url=https://finanziamenti.agos.it/form/start/422d4025-364f-4c42-af3e-f29f4e235c1b?broker=3Q&utm_source=display&utm_medium=cpl&utm_campaign=3Q_1"
+            },
+            "rate": null
+          }
+        },
+        {
+          "id": null,
+          "location": "Slice",
+          "overlay": {
+            "automobileLiability": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "balloon": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "bank": {
+              "value": null
+            },
+            "buttons": null,
+            "check24Disclaimer": {
+              "link": {
+                "caption": null,
+                "text": null,
+                "tracking": {
+                  "linkGroup": {
+                    "click": null,
+                    "impr": null
+                  },
+                  "linkId": null
+                },
+                "url": null
+              },
+              "text": {
+                "value": null
+              }
+            },
+            "creditAmount": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "debitInterest": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "deposit": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "disclaimer": {
+              "value": null
+            },
+            "duration": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "durations": null,
+            "extendedDisclaimer": {
+              "link": {
+                "caption": null,
+                "text": null,
+                "tracking": {
+                  "linkGroup": {
+                    "click": null,
+                    "impr": null
+                  },
+                  "linkId": null
+                },
+                "url": null
+              },
+              "text": {
+                "value": null
+              }
+            },
+            "finalInstallment": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "financingDisclaimer": null,
+            "firstInstallment": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "fullyComprehensive": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "hasLowestInterestRate": null,
+            "interest": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "jsonData": null,
+            "loanThreshold": null,
+            "offerDuration": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "pageTitle": {
+              "value": "FINANZIAMENTO"
+            },
+            "partiallyComprehensive": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "price": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "proxyOffering": null,
+            "rate": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "serviceFee": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            },
+            "stage": {
+              "link": {
+                "caption": null,
+                "text": null,
+                "tracking": {
+                  "linkGroup": {
+                    "click": null,
+                    "impr": null
+                  },
+                  "linkId": null
+                },
+                "url": null
+              },
+              "rate": null
+            },
+            "staticTexts": [
+              {
+                "value": "Oltre 9 milioni di finanziamenti"
+              },
+              {
+                "value": "Realizza i tuoi sogni"
+              },
+              {
+                "value": "Prestiti veloci"
+              }
+            ],
+            "totalAmount": {
+              "formatted": null,
+              "raw": null,
+              "translation": null
+            }
+          },
+          "productType": "Agos",
+          "stage": {
+            "link": {
+              "caption": "",
+              "text": "Richiesta di finanziamento",
+              "tracking": {
+                "linkGroup": {
+                  "click": "dp-finance-click",
+                  "impr": "dp-finance-impr"
+                },
+                "linkId": "agos-fb-slice-widget"
+              },
+              "url": "https://agos.commander1.com/c3/?tcs=2498&chn=display&src=Performedia&brk=7B&cmp=P.Target_autoscout&pub=Autoscout&med=ron&fmt=Widget&adgrp=Agos&aff_id=&aff_name=&url=https://finanziamenti.agos.it/form/start/f8b2c466-0e3c-42e8-baed-16de5af6e61a?broker=7B&utm_source=display&utm_medium=cpl&utm_campaign=tsct-widget"
+            },
+            "rate": null
+          }
+        }
+      ],
+      "buttonWithInsurance": [],
+      "buttonWithLeasing": []
+    },
+    "financing_flags": {
+      "showStageFinancingAmvLegendSpain": false
+    },
+    "first_registration": "2023-04",
+    "fuel": "Elettrica/Benzina",
+    "fuel_type": "hybrid_petrol",
+    "has_360_view": false,
+    "has_premium_listing_treatment": true,
+    "has_warranty": true,
+    "header_image": "https://prod.pictures.autoscout24.net/listing-images/f082a659-ec07-415b-b007-ca367a92e50f_35317773-17c2-4121-bb5a-b600b391ff1f.jpg/120x90.webp",
+    "id": "f082a659-ec07-415b-b007-ca367a92e50f",
+    "identifier": {
+      "legacyId": null,
+      "offerReference": "154445"
+    },
+    "image_alt_text": "BMW X3 X3  xdrive30i mhev 48V auto Nero",
+    "images": [
+      "https://prod.pictures.autoscout24.net/listing-images/f082a659-ec07-415b-b007-ca367a92e50f_35317773-17c2-4121-bb5a-b600b391ff1f.jpg/1280x960.webp",
+      "https://prod.pictures.autoscout24.net/listing-images/f082a659-ec07-415b-b007-ca367a92e50f_74653f32-be4a-4ac4-a700-6a83909d12d5.jpg/1280x960.webp",
+      "https://prod.pictures.autoscout24.net/listing-images/f082a659-ec07-415b-b007-ca367a92e50f_7902e085-13cc-4306-969c-1308e4dcd478.jpg/1280x960.webp",
+      "https://prod.pictures.autoscout24.net/listing-images/f082a659-ec07-415b-b007-ca367a92e50f_98295134-71bf-4ff8-b3ab-344a3161ca92.jpg/1280x960.webp",
+      "https://prod.pictures.autoscout24.net/listing-images/f082a659-ec07-415b-b007-ca367a92e50f_e9f3c56a-52d3-4d8f-9a34-1a47a3ac7575.jpg/1280x960.webp",
+      "https://prod.pictures.autoscout24.net/listing-images/f082a659-ec07-415b-b007-ca367a92e50f_49c1ece1-2e79-41b8-9e4c-28d9e30b9524.jpg/1280x960.webp",
+      "https://prod.pictures.autoscout24.net/listing-images/f082a659-ec07-415b-b007-ca367a92e50f_8684cd6c-9341-4673-a198-c8fa68e25fe8.jpg/1280x960.webp",
+      "https://prod.pictures.autoscout24.net/listing-images/f082a659-ec07-415b-b007-ca367a92e50f_8bbfdb57-0215-43e5-b421-52401c024443.jpg/1280x960.webp",
+      "https://prod.pictures.autoscout24.net/listing-images/f082a659-ec07-415b-b007-ca367a92e50f_762d7c02-4768-42e8-8fda-8bd29adc12f7.jpg/1280x960.webp",
+      "https://prod.pictures.autoscout24.net/listing-images/f082a659-ec07-415b-b007-ca367a92e50f_04262e9c-6a30-43a5-b445-5da0bca93e44.jpg/1280x960.webp",
+      "https://prod.pictures.autoscout24.net/listing-images/f082a659-ec07-415b-b007-ca367a92e50f_75100d32-1f09-49a6-8915-c13a0277a684.jpg/1280x960.webp",
+      "https://prod.pictures.autoscout24.net/listing-images/f082a659-ec07-415b-b007-ca367a92e50f_6c18021a-9106-4a85-a7d9-c70873380c4d.jpg/1280x960.webp",
+      "https://prod.pictures.autoscout24.net/listing-images/f082a659-ec07-415b-b007-ca367a92e50f_1d25b66e-2959-47a8-b5c7-13821f9b59d3.jpg/1280x960.webp",
+      "https://prod.pictures.autoscout24.net/listing-images/f082a659-ec07-415b-b007-ca367a92e50f_53ab648f-8781-4519-8c0c-1ff712cffc64.jpg/1280x960.webp",
+      "https://prod.pictures.autoscout24.net/listing-images/f082a659-ec07-415b-b007-ca367a92e50f_ca78c0a2-65ef-4b0d-8492-32aaacfd38b2.jpg/1280x960.webp",
+      "https://prod.pictures.autoscout24.net/listing-images/f082a659-ec07-415b-b007-ca367a92e50f_2648bf51-d292-45af-91f9-c377673dbb80.jpg/1280x960.webp"
+    ],
+    "interaction_statistics": {
+      "favorites": 142,
+      "interaction": 3607
+    },
+    "is_cover_image_placeholder": false,
+    "is_deliverable": false,
+    "is_final_price": true,
+    "is_listing_boost": null,
+    "is_negotiable": false,
+    "is_new": false,
+    "is_price_on_request": false,
+    "is_trending": null,
+    "is_vat_deductible": false,
+    "leasing_details": null,
+    "location": {
+      "city": "Milano - MI",
+      "countryCode": "IT",
+      "latitude": 45.47123,
+      "longitude": 9.25063,
+      "street": "Via Arcangelo Corelli, 29",
+      "zip": "20134"
+    },
+    "make": "BMW",
+    "median_price": 38700,
+    "mileage_km": 56000,
+    "model": "X3",
+    "net_price": null,
+    "online_purchase": {
+      "__typename": "NotOcs"
+    },
+    "partner_integrations": [
+      {
+        "partnerName": "Carfax",
+        "partnerType": "VehicleHistory",
+        "partnerUrl": "https://www.carfax.eu/it/partner/autoscout24-italy/5197c20c86b5cfd10bbe87b0169305c2eb90ce38db2a815ba2f8fe54a0e88040",
+        "partnerUrlStage": "https://www.carfax.eu/it/partner/autoscout24-italy/9f1db784d6ea93ea9c0467dfdce2e6a97ceb2dd041dbea6d661643493c83cec3"
+      }
+    ],
+    "power_hp": 245,
+    "power_kw": 180,
+    "price": 32200,
+    "price_details": {
+      "isConditionalPrice": false,
+      "isVatLabelLegallyRequired": false,
+      "priceEvaluation": 0,
+      "priceFormatted": "€ 32.200"
+    },
+    "price_evaluation": 0,
+    "price_formatted": "€ 32.200",
+    "prices": {
+      "dealer": {
+        "category": 0,
+        "evaluationRanges": [
+          {
+            "category": 0,
+            "maximum": 32700,
+            "minimum": null
+          },
+          {
+            "category": 1,
+            "maximum": 36400,
+            "minimum": 32701
+          },
+          {
+            "category": 2,
+            "maximum": 38500,
+            "minimum": 36401
+          },
+          {
+            "category": 3,
+            "maximum": 41500,
+            "minimum": 38501
+          },
+          {
+            "category": 4,
+            "maximum": 44400,
+            "minimum": 41501
+          },
+          {
+            "category": 5,
+            "maximum": 50300,
+            "minimum": 44401
+          },
+          {
+            "category": 6,
+            "maximum": null,
+            "minimum": 50301
+          }
+        ],
+        "isCategoryAbsent": false,
+        "median": 38700,
+        "negotiable": false,
+        "netPrice": null,
+        "netPriceRaw": null,
+        "onRequestOnly": false,
+        "price": "€ 32.200",
+        "priceRaw": 32200,
+        "taxDeductible": false,
+        "vatRate": null
+      },
+      "error": null,
+      "isFinalPrice": true,
+      "popupUrl": "https://www.autoscout24.com/priceevaluation/price-label-explanation-page/f082a659-ec07-415b-b007-ca367a92e50f?culture=it-IT",
+      "public": {
+        "category": 0,
+        "evaluationRanges": [
+          {
+            "category": 0,
+            "maximum": 32700,
+            "minimum": null
+          },
+          {
+            "category": 1,
+            "maximum": 36400,
+            "minimum": 32701
+          },
+          {
+            "category": 2,
+            "maximum": 38500,
+            "minimum": 36401
+          },
+          {
+            "category": 3,
+            "maximum": 41500,
+            "minimum": 38501
+          },
+          {
+            "category": 4,
+            "maximum": 44400,
+            "minimum": 41501
+          },
+          {
+            "category": 5,
+            "maximum": 50300,
+            "minimum": 44401
+          },
+          {
+            "category": 6,
+            "maximum": null,
+            "minimum": 50301
+          }
+        ],
+        "isCategoryAbsent": false,
+        "median": 38700,
+        "negotiable": false,
+        "netPrice": null,
+        "netPriceRaw": null,
+        "onRequestOnly": false,
+        "price": "€ 32.200",
+        "priceRaw": 32200,
+        "taxDeductible": false,
+        "vatRate": null
+      },
+      "suggestedRetail": null
+    },
+    "rating": 5,
+    "rating_count": 67,
+    "ratings": {
+      "customerCulture": "it-IT",
+      "ratingsAverage": "4,8",
+      "ratingsByCategory": [
+        {
+          "label": "Impressione generale",
+          "stars": 5
+        },
+        {
+          "label": "Reperibilità",
+          "stars": 5
+        },
+        {
+          "label": "Affidabilità",
+          "stars": 5
+        },
+        {
+          "label": "Descrizione dell'annuncio",
+          "stars": 5
+        },
+        {
+          "label": "Procedura d'acquisto",
+          "stars": 5
+        },
+        {
+          "label": "Consulenza",
+          "stars": 5
+        }
+      ],
+      "ratingsCount": 67,
+      "ratingsStars": 5,
+      "recommendPercentage": 98,
+      "urlName": "https://www.autoscout24.it/concessionari/car-luxury-service-srl/recensioni"
+    },
+    "recommend_percentage": 98,
+    "registration_month": 4,
+    "registration_year": 2023,
+    "seals": [],
+    "search_result_type": "Organic",
+    "seats": 5,
+    "seller": {
+      "companyName": "Car Luxury Service srl",
+      "contactName": null,
+      "dealer": {
+        "autoMatchPackage": {
+          "tier": "medium"
+        },
+        "covidServices": null,
+        "culture": "it-IT",
+        "customerSince": 2022,
+        "googleRatings": null,
+        "hasMyVehiclesRecommenderCarousel": false,
+        "homepageUrl": null,
+        "isBestPricedDealer": false,
+        "isFreespeeCallTrackingEnabled": false,
+        "isSMSLeadsEnabled": false,
+        "maxImages": 50,
+        "nationwideListingsData": null,
+        "openingHours": {
+          "department": "Via Arcangelo Corelli , 29 20134 Milano ",
+          "infoLabel": "Apre alle 9:00 mer.",
+          "state": "closed",
+          "statusLabel": "Chiuso"
+        },
+        "openingHoursRaw": [
+          {
+            "department": "Via Arcangelo Corelli , 29 20134 Milano ",
+            "timetable": [
+              [
+                900,
+                1230,
+                1400,
+                1830
+              ],
+              [
+                900,
+                1230,
+                1400,
+                1830
+              ],
+              [
+                900,
+                1230,
+                1400,
+                1830
+              ],
+              [
+                900,
+                1230,
+                1400,
+                1830
+              ],
+              [
+                900,
+                1230,
+                1400,
+                1830
+              ],
+              [
+                1000,
+                1230,
+                1500,
+                1800
+              ],
+              []
+            ]
+          }
+        ],
+        "region": null,
+        "similarVehiclesRecommenderTop": false,
+        "superbranding": {
+          "contactPerson": {
+            "image": null,
+            "languages": null,
+            "name": null,
+            "position": null
+          },
+          "images": {
+            "dealershipExterior": null,
+            "dealershipInterior": null,
+            "mediumDealershipExterior": null,
+            "mediumDealershipInterior": null,
+            "smallDealershipExterior": null,
+            "smallDealershipInterior": null
+          }
+        },
+        "tieredPricingPackage": "Active"
+      },
+      "id": 39902997,
+      "isDealer": true,
+      "leasingMarktIsCustomerZipCodeRequired": null,
+      "links": {
+        "imprint": "https://www.autoscout24.it/concessionari/car-luxury-service-srl/informazioni",
+        "infoPage": "https://www.autoscout24.it/concessionari/car-luxury-service-srl/chi-siamo",
+        "stockLink": "https://www.autoscout24.it/concessionari/car-luxury-service-srl?atype=C"
+      },
+      "logo": {
+        "big": {
+          "href": "https://prod.pictures.autoscout24.net/dealer-info/39902997-original-cb92f2dc-dabd-4c5b-a97e-4c16a6173cd1.jpg/resize/200x100%3E/quality/90"
+        },
+        "small": {
+          "href": "https://prod.pictures.autoscout24.net/dealer-info/39902997-original-cb92f2dc-dabd-4c5b-a97e-4c16a6173cd1.jpg/resize/100x50%3E/quality/90"
+        }
+      },
+      "phones": [
+        {
+          "callTo": "+393911007796",
+          "formattedNumber": "+39 391 - 1007796",
+          "phoneType": "Mobile"
+        },
+        {
+          "callTo": "+393917174189",
+          "formattedNumber": "+39 391 - 7174189",
+          "phoneType": "Mobile"
+        }
+      ],
+      "sellId": 2142201816,
+      "type": "Dealer"
+    },
+    "special_conditions": [],
+    "statistics": {
+      "leadsRange": "Many"
+    },
+    "status": "Active",
+    "super_deal": {},
+    "three_sixty": null,
+    "title": "BMW X3",
+    "transmission": "Semiautomatico",
+    "twinner_url": null,
+    "url": "https://www.autoscout24.it/annunci/bmw-x3-x3-xdrive30i-mhev-48v-auto-elettrica-benzina-nero-cat_ma13mo18387-f082a659-ec07-415b-b007-ca367a92e50f",
+    "variant": "X3",
+    "vat_rate": null,
+    "vehicle": {
+      "additionalFuel": [
+        {
+          "co2emissionInGramPerKmWithFallback": {
+            "formatted": null,
+            "isFallback": null,
+            "raw": null
+          },
+          "consumptionCombined": {
+            "formatted": "- (kWh/100 km)",
+            "isFallback": false,
+            "raw": null
+          },
+          "formatted": "Corrente elettrica",
+          "raw": 12
+        }
+      ],
+      "allFuelTypes": [],
+      "auxiliaryPower": null,
+      "axleSpread": "",
+      "batteryChargingTime": {
+        "formatted": null,
+        "raw": null
+      },
+      "batteryOwnershipType": {
+        "formatted": null,
+        "raw": null
+      },
+      "bodyColor": "Nero",
+      "bodyColorId": 11,
+      "bodyColorOriginal": null,
+      "bodyColorRaw": "Black",
+      "bodyType": "SUV/Fuoristrada/Pick-up",
+      "bodyTypeId": 4,
+      "brakeType": "",
+      "cabinAxleDistance": "",
+      "carpassMileageUrl": null,
+      "chassisManufacturerName": "",
+      "co2emissionInGramPerKmWithFallback": {
+        "formatted": "- (g/km)",
+        "isFallback": false,
+        "raw": null
+      },
+      "controlModuleName": "",
+      "cylinderCapacity": "1.998 cm³",
+      "cylinders": 4,
+      "damageConditions": [],
+      "differentialRatio": "",
+      "displacementInCCM": "1.998 cm³",
+      "driveTrain": "4x4",
+      "electricRangeCity": {
+        "formatted": null,
+        "raw": null
+      },
+      "electricRangeWithFallback": {
+        "formatted": null,
+        "raw": null
+      },
+      "engineCoolingSystem": "",
+      "engineCount": null,
+      "engineHours": "",
+      "engineManufacturerName": "",
+      "engineMountingType": null,
+      "environmentBImSchV35": null,
+      "environmentEuDirective": {
+        "co2EfficiencyClass": "EURO6e",
+        "description": null,
+        "formatted": "Euro 6e",
+        "isFallback": false,
+        "label": "EURO6e"
+      },
+      "environmentPkwEnVKV": null,
+      "equipment": {
+        "comfortAndConvenience": [
+          {
+            "categoryId": "comfortAndConvenience",
+            "categoryName": "Comfort",
+            "id": "360° camera"
+          },
+          {
+            "categoryId": "comfortAndConvenience",
+            "categoryName": "Comfort",
+            "id": "Bracciolo"
+          },
+          {
+            "categoryId": "comfortAndConvenience",
+            "categoryName": "Comfort",
+            "id": "Chiusura centralizzata senza chiave"
+          },
+          {
+            "categoryId": "comfortAndConvenience",
+            "categoryName": "Comfort",
+            "id": "Controllo della distanza di parcheggio"
+          },
+          {
+            "categoryId": "comfortAndConvenience",
+            "categoryName": "Comfort",
+            "id": "Interni in pelle"
+          },
+          {
+            "categoryId": "comfortAndConvenience",
+            "categoryName": "Comfort",
+            "id": "Portellone posteriore elettrico"
+          },
+          {
+            "categoryId": "comfortAndConvenience",
+            "categoryName": "Comfort",
+            "id": "Sedile passeggero ribaltabile"
+          },
+          {
+            "categoryId": "comfortAndConvenience",
+            "categoryName": "Comfort",
+            "id": "Sedile posteriore sdoppiato"
+          },
+          {
+            "categoryId": "comfortAndConvenience",
+            "categoryName": "Comfort",
+            "id": "Sedili riscaldati"
+          },
+          {
+            "categoryId": "comfortAndConvenience",
+            "categoryName": "Comfort",
+            "id": "Sensore di luminosità"
+          },
+          {
+            "categoryId": "comfortAndConvenience",
+            "categoryName": "Comfort",
+            "id": "Sensore di pioggia"
+          },
+          {
+            "categoryId": "comfortAndConvenience",
+            "categoryName": "Comfort",
+            "id": "Sensori di parcheggio assistito anteriori"
+          },
+          {
+            "categoryId": "comfortAndConvenience",
+            "categoryName": "Comfort",
+            "id": "Sensori di parcheggio assistito posteriori"
+          },
+          {
+            "categoryId": "comfortAndConvenience",
+            "categoryName": "Comfort",
+            "id": "Sistema di navigazione"
+          },
+          {
+            "categoryId": "comfortAndConvenience",
+            "categoryName": "Comfort",
+            "id": "Specchietti laterali elettrici"
+          },
+          {
+            "categoryId": "comfortAndConvenience",
+            "categoryName": "Comfort",
+            "id": "Start/Stop Automatico"
+          },
+          {
+            "categoryId": "comfortAndConvenience",
+            "categoryName": "Comfort",
+            "id": "Supporto lombare"
+          },
+          {
+            "categoryId": "comfortAndConvenience",
+            "categoryName": "Comfort",
+            "id": "Volante in pelle"
+          },
+          {
+            "categoryId": "comfortAndConvenience",
+            "categoryName": "Comfort",
+            "id": "Volante multifunzione"
+          }
+        ],
+        "entertainmentAndMedia": [
+          {
+            "categoryId": "entertainmentAndMedia",
+            "categoryName": "Intrattenimento / Media",
+            "id": "Android Auto"
+          },
+          {
+            "categoryId": "entertainmentAndMedia",
+            "categoryName": "Intrattenimento / Media",
+            "id": "Apple CarPlay"
+          },
+          {
+            "categoryId": "entertainmentAndMedia",
+            "categoryName": "Intrattenimento / Media",
+            "id": "Autoradio digitale"
+          },
+          {
+            "categoryId": "entertainmentAndMedia",
+            "categoryName": "Intrattenimento / Media",
+            "id": "Hotspot Wi-Fi"
+          },
+          {
+            "categoryId": "entertainmentAndMedia",
+            "categoryName": "Intrattenimento / Media",
+            "id": "Impianto audio"
+          },
+          {
+            "categoryId": "entertainmentAndMedia",
+            "categoryName": "Intrattenimento / Media",
+            "id": "Schermo multifunzione interamente digitale"
+          },
+          {
+            "categoryId": "entertainmentAndMedia",
+            "categoryName": "Intrattenimento / Media",
+            "id": "USB"
+          }
+        ],
+        "extras": [
+          {
+            "categoryId": "extras",
+            "categoryName": "Extra",
+            "id": "Cerchi in lega"
+          },
+          {
+            "categoryId": "extras",
+            "categoryName": "Extra",
+            "id": "Freno di stazionamento elettrico"
+          },
+          {
+            "categoryId": "extras",
+            "categoryName": "Extra",
+            "id": "Luce d'ambiente"
+          },
+          {
+            "categoryId": "extras",
+            "categoryName": "Extra",
+            "id": "Portapacchi"
+          },
+          {
+            "categoryId": "extras",
+            "categoryName": "Extra",
+            "id": "Sedili sportivi"
+          },
+          {
+            "categoryId": "extras",
+            "categoryName": "Extra",
+            "id": "Specchietto retrovisore con funzione antiabbagliamento"
+          },
+          {
+            "categoryId": "extras",
+            "categoryName": "Extra",
+            "id": "Touchscreen"
+          }
+        ],
+        "safetyAndSecurity": [
+          {
+            "categoryId": "safetyAndSecurity",
+            "categoryName": "Sicurezza",
+            "id": "Airbag conducente"
+          },
+          {
+            "categoryId": "safetyAndSecurity",
+            "categoryName": "Sicurezza",
+            "id": "Airbag laterali"
+          },
+          {
+            "categoryId": "safetyAndSecurity",
+            "categoryName": "Sicurezza",
+            "id": "Antifurto"
+          },
+          {
+            "categoryId": "safetyAndSecurity",
+            "categoryName": "Sicurezza",
+            "id": "Assistente abbaglianti"
+          },
+          {
+            "categoryId": "safetyAndSecurity",
+            "categoryName": "Sicurezza",
+            "id": "Chiusura centralizzata"
+          },
+          {
+            "categoryId": "safetyAndSecurity",
+            "categoryName": "Sicurezza",
+            "id": "Chiusura centralizzata telecomandata"
+          },
+          {
+            "categoryId": "safetyAndSecurity",
+            "categoryName": "Sicurezza",
+            "id": "Controllo automatico trazione"
+          },
+          {
+            "categoryId": "safetyAndSecurity",
+            "categoryName": "Sicurezza",
+            "id": "Cruise control adattivo"
+          },
+          {
+            "categoryId": "safetyAndSecurity",
+            "categoryName": "Sicurezza",
+            "id": "ESP"
+          },
+          {
+            "categoryId": "safetyAndSecurity",
+            "categoryName": "Sicurezza",
+            "id": "Fari di profondità antiabbagliamento"
+          },
+          {
+            "categoryId": "safetyAndSecurity",
+            "categoryName": "Sicurezza",
+            "id": "Fari direzionali"
+          },
+          {
+            "categoryId": "safetyAndSecurity",
+            "categoryName": "Sicurezza",
+            "id": "Fari full-LED"
+          },
+          {
+            "categoryId": "safetyAndSecurity",
+            "categoryName": "Sicurezza",
+            "id": "Frenata d'emergenza assistita"
+          },
+          {
+            "categoryId": "safetyAndSecurity",
+            "categoryName": "Sicurezza",
+            "id": "Immobilizzatore elettronico"
+          },
+          {
+            "categoryId": "safetyAndSecurity",
+            "categoryName": "Sicurezza",
+            "id": "Isofix"
+          },
+          {
+            "categoryId": "safetyAndSecurity",
+            "categoryName": "Sicurezza",
+            "id": "Limitatore di velocità"
+          },
+          {
+            "categoryId": "safetyAndSecurity",
+            "categoryName": "Sicurezza",
+            "id": "Luci diurne LED"
+          },
+          {
+            "categoryId": "safetyAndSecurity",
+            "categoryName": "Sicurezza",
+            "id": "Riconoscimento dei segnali stradali"
+          },
+          {
+            "categoryId": "safetyAndSecurity",
+            "categoryName": "Sicurezza",
+            "id": "Servosterzo"
+          },
+          {
+            "categoryId": "safetyAndSecurity",
+            "categoryName": "Sicurezza",
+            "id": "Sistema antibloccaggio dei freni"
+          },
+          {
+            "categoryId": "safetyAndSecurity",
+            "categoryName": "Sicurezza",
+            "id": "Sistema di avviso di distanza"
+          },
+          {
+            "categoryId": "safetyAndSecurity",
+            "categoryName": "Sicurezza",
+            "id": "Sistema di chiamata d'emergenza"
+          },
+          {
+            "categoryId": "safetyAndSecurity",
+            "categoryName": "Sicurezza",
+            "id": "Sistema di controllo pressione pneumatici"
+          },
+          {
+            "categoryId": "safetyAndSecurity",
+            "categoryName": "Sicurezza",
+            "id": "Sistema di riconoscimento della stanchezza"
+          }
+        ]
+      },
+      "extendedLength": "",
+      "exteriorMaterial": "",
+      "firstRegistrationDate": "04/2023",
+      "firstRegistrationDateRaw": "2023-04-01",
+      "flooringMaterial": "",
+      "frameType": "",
+      "fridgeCapacity": "",
+      "fridgePowerType": "",
+      "frontAxleWeightRating": "",
+      "fuelCapacity": "",
+      "fuelCategory": {
+        "formatted": "Elettrica/Benzina",
+        "raw": "2"
+      },
+      "fuelConsumptionCombined": {
+        "formatted": "- (l/100 km)",
+        "isFallback": false,
+        "raw": null
+      },
+      "fuelConsumptionExtraUrban": {
+        "formatted": null,
+        "raw": null
+      },
+      "fuelConsumptionUrban": {
+        "formatted": null,
+        "raw": null
+      },
+      "fuelDeliveryType": "",
+      "gears": null,
+      "grossVehicleWeight": null,
+      "hadAccident": false,
+      "hasCarRegistration": false,
+      "hasFullServiceHistory": true,
+      "hasParticleFilter": false,
+      "headCount": null,
+      "hsnTsn": null,
+      "hullMaterial": null,
+      "isCabinClean": false,
+      "isRental": false,
+      "lastBeltServiceDate": null,
+      "lastTechnicalServiceDate": null,
+      "legalCategories": [
+        "Usato"
+      ],
+      "legalCategoriesRaw": [
+        "UsedVehicle"
+      ],
+      "licensePlate": null,
+      "loadHeight": null,
+      "loadLength": null,
+      "loadVolume": null,
+      "loadWidth": null,
+      "make": "BMW",
+      "makeId": 13,
+      "marketingDescription": "",
+      "maximumTowingWeight": null,
+      "mileageInKm": "56.000 km",
+      "mileageInKmRaw": 56000,
+      "model": "X3",
+      "modelGenerationId": 63,
+      "modelGroup": "X3",
+      "modelGroupIds": [
+        18387
+      ],
+      "modelId": 18387,
+      "modelOrModelLineId": 18387,
+      "modelVariantId": 3241,
+      "modelVersionCustom": null,
+      "modelVersionInput": "X3  xdrive30i mhev 48V auto",
+      "motorTypeId": 341,
+      "motorTypeName": "xDrive30i",
+      "newDriverSuitable": false,
+      "newInspection": false,
+      "nextVehicleSafetyInspection": null,
+      "noOfPreviousOwners": 1,
+      "nonSmoking": false,
+      "numberOfAxles": null,
+      "numberOfBeds": null,
+      "numberOfDoors": 5,
+      "numberOfSeats": 5,
+      "offerType": "U",
+      "originalMarket": "Italia",
+      "paintType": "Metallizzato",
+      "payload": null,
+      "powerInHp": "245 CV",
+      "powerInKw": "180 kW",
+      "primaryFuel": {
+        "formatted": null,
+        "raw": null
+      },
+      "productionYear": null,
+      "rawCylinderCapacity": 1998,
+      "rawData": {
+        "alloyWheelInches": null,
+        "bodyColor": {
+          "formatted": "Nero",
+          "raw": "Black"
+        },
+        "bodyColorOriginal": null,
+        "bodyType": {
+          "formatted": "SUV/Fuoristrada/Pick-up",
+          "raw": "Offroad"
+        },
+        "classification": {
+          "germanHsnTsn": null,
+          "make": {
+            "formatted": "BMW",
+            "raw": 13
+          },
+          "model": {
+            "formatted": "X3",
+            "raw": 18387
+          },
+          "modelGeneration": {
+            "formatted": "F97/G01",
+            "raw": 63
+          },
+          "modelGroups": [
+            {
+              "formatted": "X3",
+              "raw": 18387
+            }
+          ],
+          "modelVariant": {
+            "formatted": "X3",
+            "raw": 3241
+          },
+          "modelVersionCustom": null,
+          "modelVersionInput": "X3  xdrive30i mhev 48V auto",
+          "modelYear": null,
+          "motorType": {
+            "formatted": "xDrive30i",
+            "raw": 341
+          },
+          "trimLine": {
+            "raw": 480003
+          },
+          "type": "Car"
+        },
+        "condition": {
+          "carpassMileageUrl": null,
+          "damage": {
+            "accidentFree": true,
+            "damageConditions": [],
+            "hasRepairedDamages": null,
+            "isCurrentlyDamaged": null,
+            "isRoadworthy": null
+          },
+          "firstRegistrationDate": {
+            "formatted": "04/2023",
+            "raw": "2023-04-01"
+          },
+          "isCabinClean": null,
+          "mileageInKm": {
+            "formatted": "56.000 km",
+            "raw": 56000
+          },
+          "newInspection": false,
+          "nonSmoking": false,
+          "numberOfPreviousOwnersExtended": {
+            "formatted": "1 proprietario",
+            "raw": 1
+          }
+        },
+        "costModel": null,
+        "emptyWeight": null,
+        "engine": {
+          "cylinderCapacity": {
+            "formatted": "1.998 cm³",
+            "raw": 1998,
+            "unit": "ccm"
+          },
+          "driveTrain": {
+            "formatted": "4x4"
+          },
+          "engineDisplacementInCCM": {
+            "formatted": "1.998 cm³",
+            "raw": 1998
+          },
+          "numberOfCylinders": 4,
+          "numberOfGears": null,
+          "power": {
+            "hp": {
+              "formatted": "245 CV",
+              "raw": 245
+            },
+            "kw": {
+              "formatted": "180 kW",
+              "raw": 180
+            }
+          },
+          "transmissionType": {
+            "formatted": "Semiautomatico",
+            "raw": "Semiautomatic"
+          }
+        },
+        "engineHours": null,
+        "environment": {
+          "environmentLabelsWithFallback": [
+            {
+              "description": null,
+              "formatted": "Euro 6e",
+              "isFallback": false,
+              "label": "EURO6e",
+              "norm": "EU_Directive_70_220_EEC_LDV"
+            }
+          ],
+          "particulateFilter": false
+        },
+        "equipment": {
+          "as24": [
+            {
+              "equipmentCategory": {
+                "formatted": "Comfort",
+                "raw": "comfortAndConvenience"
+              },
+              "id": {
+                "formatted": "360° camera",
+                "raw": 187
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Comfort",
+                "raw": "comfortAndConvenience"
+              },
+              "id": {
+                "formatted": "Bracciolo",
+                "raw": 134
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Comfort",
+                "raw": "comfortAndConvenience"
+              },
+              "id": {
+                "formatted": "Chiusura centralizzata senza chiave",
+                "raw": 153
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Comfort",
+                "raw": "comfortAndConvenience"
+              },
+              "id": {
+                "formatted": "Controllo della distanza di parcheggio",
+                "raw": 40
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Comfort",
+                "raw": "comfortAndConvenience"
+              },
+              "id": {
+                "formatted": "Interni in pelle",
+                "raw": 6
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Comfort",
+                "raw": "comfortAndConvenience"
+              },
+              "id": {
+                "formatted": "Portellone posteriore elettrico",
+                "raw": 139
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Comfort",
+                "raw": "comfortAndConvenience"
+              },
+              "id": {
+                "formatted": "Sedile passeggero ribaltabile",
+                "raw": 229
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Comfort",
+                "raw": "comfortAndConvenience"
+              },
+              "id": {
+                "formatted": "Sedile posteriore sdoppiato",
+                "raw": 21
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Comfort",
+                "raw": "comfortAndConvenience"
+              },
+              "id": {
+                "formatted": "Sedili riscaldati",
+                "raw": 34
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Comfort",
+                "raw": "comfortAndConvenience"
+              },
+              "id": {
+                "formatted": "Sensore di luminosità",
+                "raw": 126
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Comfort",
+                "raw": "comfortAndConvenience"
+              },
+              "id": {
+                "formatted": "Sensore di pioggia",
+                "raw": 127
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Comfort",
+                "raw": "comfortAndConvenience"
+              },
+              "id": {
+                "formatted": "Sensori di parcheggio assistito anteriori",
+                "raw": 128
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Comfort",
+                "raw": "comfortAndConvenience"
+              },
+              "id": {
+                "formatted": "Sensori di parcheggio assistito posteriori",
+                "raw": 129
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Comfort",
+                "raw": "comfortAndConvenience"
+              },
+              "id": {
+                "formatted": "Sistema di navigazione",
+                "raw": 23
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Comfort",
+                "raw": "comfortAndConvenience"
+              },
+              "id": {
+                "formatted": "Specchietti laterali elettrici",
+                "raw": 121
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Comfort",
+                "raw": "comfortAndConvenience"
+              },
+              "id": {
+                "formatted": "Start/Stop Automatico",
+                "raw": 113
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Comfort",
+                "raw": "comfortAndConvenience"
+              },
+              "id": {
+                "formatted": "Supporto lombare",
+                "raw": 143
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Comfort",
+                "raw": "comfortAndConvenience"
+              },
+              "id": {
+                "formatted": "Volante in pelle",
+                "raw": 142
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Comfort",
+                "raw": "comfortAndConvenience"
+              },
+              "id": {
+                "formatted": "Volante multifunzione",
+                "raw": 114
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Intrattenimento / Media",
+                "raw": "entertainmentAndMedia"
+              },
+              "id": {
+                "formatted": "Android Auto",
+                "raw": 222
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Intrattenimento / Media",
+                "raw": "entertainmentAndMedia"
+              },
+              "id": {
+                "formatted": "Apple CarPlay",
+                "raw": 221
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Intrattenimento / Media",
+                "raw": "entertainmentAndMedia"
+              },
+              "id": {
+                "formatted": "Autoradio digitale",
+                "raw": 138
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Intrattenimento / Media",
+                "raw": "entertainmentAndMedia"
+              },
+              "id": {
+                "formatted": "Hotspot Wi-Fi",
+                "raw": 220
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Intrattenimento / Media",
+                "raw": "entertainmentAndMedia"
+              },
+              "id": {
+                "formatted": "Impianto audio",
+                "raw": 155
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Intrattenimento / Media",
+                "raw": "entertainmentAndMedia"
+              },
+              "id": {
+                "formatted": "Schermo multifunzione interamente digitale",
+                "raw": 224
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Intrattenimento / Media",
+                "raw": "entertainmentAndMedia"
+              },
+              "id": {
+                "formatted": "USB",
+                "raw": 161
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Extra",
+                "raw": "extras"
+              },
+              "id": {
+                "formatted": "Cerchi in lega",
+                "raw": 15
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Extra",
+                "raw": "extras"
+              },
+              "id": {
+                "formatted": "Freno di stazionamento elettrico",
+                "raw": 240
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Extra",
+                "raw": "extras"
+              },
+              "id": {
+                "formatted": "Luce d'ambiente",
+                "raw": 219
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Extra",
+                "raw": "extras"
+              },
+              "id": {
+                "formatted": "Portapacchi",
+                "raw": 27
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Extra",
+                "raw": "extras"
+              },
+              "id": {
+                "formatted": "Sedili sportivi",
+                "raw": 117
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Extra",
+                "raw": "extras"
+              },
+              "id": {
+                "formatted": "Specchietto retrovisore con funzione antiabbagliamento",
+                "raw": 225
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Extra",
+                "raw": "extras"
+              },
+              "id": {
+                "formatted": "Touchscreen",
+                "raw": 159
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Extra",
+                "raw": "extras"
+              },
+              "id": {
+                "formatted": "Trazione integrale",
+                "raw": 11
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Sicurezza",
+                "raw": "safetyAndSecurity"
+              },
+              "id": {
+                "formatted": "Airbag conducente",
+                "raw": 2
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Sicurezza",
+                "raw": "safetyAndSecurity"
+              },
+              "id": {
+                "formatted": "Airbag laterali",
+                "raw": 32
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Sicurezza",
+                "raw": "safetyAndSecurity"
+              },
+              "id": {
+                "formatted": "Antifurto",
+                "raw": 18
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Sicurezza",
+                "raw": "safetyAndSecurity"
+              },
+              "id": {
+                "formatted": "Assistente abbaglianti",
+                "raw": 189
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Sicurezza",
+                "raw": "safetyAndSecurity"
+              },
+              "id": {
+                "formatted": "Chiusura centralizzata",
+                "raw": 17
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Sicurezza",
+                "raw": "safetyAndSecurity"
+              },
+              "id": {
+                "formatted": "Chiusura centralizzata telecomandata",
+                "raw": 47
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Sicurezza",
+                "raw": "safetyAndSecurity"
+              },
+              "id": {
+                "formatted": "Controllo automatico trazione",
+                "raw": 31
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Sicurezza",
+                "raw": "safetyAndSecurity"
+              },
+              "id": {
+                "formatted": "Cruise control adattivo",
+                "raw": 133
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Sicurezza",
+                "raw": "safetyAndSecurity"
+              },
+              "id": {
+                "formatted": "ESP",
+                "raw": 42
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Sicurezza",
+                "raw": "safetyAndSecurity"
+              },
+              "id": {
+                "formatted": "Fari di profondità antiabbagliamento",
+                "raw": 214
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Sicurezza",
+                "raw": "safetyAndSecurity"
+              },
+              "id": {
+                "formatted": "Fari direzionali",
+                "raw": 118
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Sicurezza",
+                "raw": "safetyAndSecurity"
+              },
+              "id": {
+                "formatted": "Fari full-LED",
+                "raw": 239
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Sicurezza",
+                "raw": "safetyAndSecurity"
+              },
+              "id": {
+                "formatted": "Frenata d'emergenza assistita",
+                "raw": 148
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Sicurezza",
+                "raw": "safetyAndSecurity"
+              },
+              "id": {
+                "formatted": "Immobilizzatore elettronico",
+                "raw": 26
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Sicurezza",
+                "raw": "safetyAndSecurity"
+              },
+              "id": {
+                "formatted": "Isofix",
+                "raw": 125
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Sicurezza",
+                "raw": "safetyAndSecurity"
+              },
+              "id": {
+                "formatted": "Limitatore di velocità",
+                "raw": 227
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Sicurezza",
+                "raw": "safetyAndSecurity"
+              },
+              "id": {
+                "formatted": "Luci diurne LED",
+                "raw": 141
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Sicurezza",
+                "raw": "safetyAndSecurity"
+              },
+              "id": {
+                "formatted": "Riconoscimento dei segnali stradali",
+                "raw": 162
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Sicurezza",
+                "raw": "safetyAndSecurity"
+              },
+              "id": {
+                "formatted": "Servosterzo",
+                "raw": 12
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Sicurezza",
+                "raw": "safetyAndSecurity"
+              },
+              "id": {
+                "formatted": "Sistema antibloccaggio dei freni",
+                "raw": 1
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Sicurezza",
+                "raw": "safetyAndSecurity"
+              },
+              "id": {
+                "formatted": "Sistema di avviso di distanza",
+                "raw": 232
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Sicurezza",
+                "raw": "safetyAndSecurity"
+              },
+              "id": {
+                "formatted": "Sistema di chiamata d'emergenza",
+                "raw": 149
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Sicurezza",
+                "raw": "safetyAndSecurity"
+              },
+              "id": {
+                "formatted": "Sistema di controllo pressione pneumatici",
+                "raw": 150
+              }
+            },
+            {
+              "equipmentCategory": {
+                "formatted": "Sicurezza",
+                "raw": "safetyAndSecurity"
+              },
+              "id": {
+                "formatted": "Sistema di riconoscimento della stanchezza",
+                "raw": 146
+              }
+            }
+          ]
+        },
+        "fuels": {
+          "additional": [
+            {
+              "co2emissionInGramPerKmWithFallback": null,
+              "consumption": {
+                "combinedWithFallback": {
+                  "formatted": "- (kWh/100 km)",
+                  "isFallback": false,
+                  "raw": null
+                }
+              },
+              "type": {
+                "formatted": "Corrente elettrica",
+                "raw": 12
+              }
+            }
+          ],
+          "allFuelTypes": [],
+          "battery": null,
+          "electricRangeCity": null,
+          "electricRangeWithFallback": null,
+          "fuelCategory": {
+            "formatted": "Elettrica/Benzina",
+            "raw": "2"
+          },
+          "isPluginHybrid": {
+            "raw": false
+          },
+          "primary": {
+            "co2emissionInGramPerKmWithFallback": {
+              "formatted": "- (g/km)",
+              "isFallback": false,
+              "raw": null
+            },
+            "consumption": {
+              "combinedWithFallback": {
+                "formatted": "- (l/100 km)",
+                "isFallback": false,
+                "raw": null
+              },
+              "extraUrban": null,
+              "urban": null
+            },
+            "type": null
+          },
+          "wltp": null
+        },
+        "grossVehicleWeight": null,
+        "hasCarRegistration": {
+          "raw": false
+        },
+        "interior": {
+          "numberOfSeats": 5,
+          "upholstery": {
+            "formatted": "Pelle totale"
+          },
+          "upholsteryColor": {
+            "formatted": "Nero"
+          }
+        },
+        "legalCategories": [
+          {
+            "formatted": "Usato",
+            "raw": "UsedVehicle"
+          }
+        ],
+        "loadHeight": null,
+        "loadLength": null,
+        "loadVolume": null,
+        "loadWidth": null,
+        "maintenance": {
+          "hasFullServiceHistory": {
+            "raw": true
+          },
+          "lastBeltServiceDate": null,
+          "lastTechnicalServiceDate": null,
+          "nextVehicleSafetyInspection": null
+        },
+        "maximumTowingWeight": null,
+        "newDriverSuitable": false,
+        "numberOfAxles": {
+          "formatted": "- (Numero di assi)",
+          "raw": null
+        },
+        "numberOfBeds": {
+          "formatted": "- (Numero di posti letto)",
+          "raw": null
+        },
+        "numberOfDoors": 5,
+        "originalMarket": {
+          "formatted": "Italia"
+        },
+        "paintType": {
+          "formatted": "Metallizzato"
+        },
+        "payload": null,
+        "productionDate": null,
+        "totalHeight": null,
+        "totalLength": null,
+        "totalWidth": null,
+        "usageState": "U",
+        "wheelBase": null
+      },
+      "rawDisplacementInCCM": 1998,
+      "rawPowerInHp": 245,
+      "rawPowerInKw": 180,
+      "rearAxleWeightRating": "",
+      "skiStanceWidth": "",
+      "slideOutCount": null,
+      "steeringType": null,
+      "totalHeight": null,
+      "totalLength": null,
+      "totalWidth": null,
+      "trackDimension": "",
+      "transmissionType": "Semiautomatico",
+      "transmissionTypeId": "S",
+      "trimLineId": 480003,
+      "type": "Car",
+      "upholstery": "Pelle totale",
+      "upholsteryColor": "Nero",
+      "variant": "X3",
+      "wasteTankCapacity": "",
+      "waterTankCapacity": "",
+      "weight": null,
+      "wheelBase": null,
+      "wltp": null
+    },
+    "vehicle_report": null,
+    "vehicle_type": "phev",
+    "version": "X3  xdrive30i mhev 48V auto",
+    "warranty": "12 mesi",
+    "whatsapp_number": null,
+    "youtube_link": null
+  },
+  "market": "it",
+  "source_url": "https://www.autoscout24.it/annunci/bmw-x3-x3-xdrive30i-mhev-48v-auto-elettrica-benzina-nero-cat_ma13mo18387-f082a659-ec07-415b-b007-ca367a92e50f"
+}

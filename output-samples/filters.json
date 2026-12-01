@@ -1,0 +1,7677 @@
+{
+  "filters": {
+    "batteryOwnershipType": [
+      {
+        "label": "Inklusive",
+        "value": 1
+      },
+      {
+        "label": "Gemietet",
+        "value": 2
+      },
+      {
+        "label": "Nicht enthalten",
+        "value": 3
+      }
+    ],
+    "bedType": [],
+    "bedsFrom": [],
+    "bedsTo": [],
+    "bodyColor": [
+      {
+        "label": "Beige",
+        "value": 1
+      },
+      {
+        "label": "Blau",
+        "value": 2
+      },
+      {
+        "label": "Braun",
+        "value": 3
+      },
+      {
+        "label": "Bronze",
+        "value": 4
+      },
+      {
+        "label": "Gelb",
+        "value": 5
+      },
+      {
+        "label": "Grau",
+        "value": 6
+      },
+      {
+        "label": "Grün",
+        "value": 7
+      },
+      {
+        "label": "Rot",
+        "value": 10
+      },
+      {
+        "label": "Schwarz",
+        "value": 11
+      },
+      {
+        "label": "Silber",
+        "value": 12
+      },
+      {
+        "label": "Violett",
+        "value": 13
+      },
+      {
+        "label": "Weiß",
+        "value": 14
+      },
+      {
+        "label": "Orange",
+        "value": 15
+      },
+      {
+        "label": "Gold",
+        "value": 16
+      }
+    ],
+    "bodyPainting": [
+      {
+        "label": "Metallisch",
+        "value": "M"
+      },
+      {
+        "label": "Andere",
+        "value": "O"
+      },
+      {
+        "label": "Perl-Effekt",
+        "value": "P"
+      },
+      {
+        "label": "Mica (bekifft)",
+        "value": "S"
+      },
+      {
+        "label": "Standardlackierung",
+        "value": "U"
+      }
+    ],
+    "bodyType": [
+      {
+        "label": "Kleinwagen",
+        "value": 1
+      },
+      {
+        "label": "Cabrio",
+        "value": 2
+      },
+      {
+        "label": "Coupé",
+        "value": 3
+      },
+      {
+        "label": "SUV/Geländewagen/Pickup",
+        "value": 4
+      },
+      {
+        "label": "Kombi",
+        "value": 5
+      },
+      {
+        "label": "Limousine",
+        "value": 6
+      },
+      {
+        "label": "Van/Kleinbus",
+        "value": 12
+      },
+      {
+        "label": "Transporter",
+        "value": 13
+      },
+      {
+        "label": "Sonstige",
+        "value": 7
+      }
+    ],
+    "conditionEquipment": [
+      {
+        "label": "Garantie",
+        "value": 37
+      },
+      {
+        "label": "Scheckheftgepflegt",
+        "value": 49
+      },
+      {
+        "label": "Partikelfilter",
+        "value": 53
+      },
+      {
+        "label": "Nichtraucherfahrzeug",
+        "value": 110
+      },
+      {
+        "label": "HU/AU neu",
+        "value": 120
+      }
+    ],
+    "country": [
+      {
+        "countryCode": "eu",
+        "label": "Europa",
+        "value": "A,B,D,E,F,I,L,NL"
+      },
+      {
+        "countryCode": "AT",
+        "label": "Österreich",
+        "value": "A"
+      },
+      {
+        "countryCode": "BE",
+        "label": "Belgien",
+        "value": "B"
+      },
+      {
+        "countryCode": "DE",
+        "label": "Deutschland",
+        "value": "D"
+      },
+      {
+        "countryCode": "ES",
+        "label": "Spanien",
+        "value": "E"
+      },
+      {
+        "countryCode": "FR",
+        "label": "Frankreich",
+        "value": "F"
+      },
+      {
+        "countryCode": "IT",
+        "label": "Italien",
+        "value": "I"
+      },
+      {
+        "countryCode": "LU",
+        "label": "Luxemburg",
+        "value": "L"
+      },
+      {
+        "countryCode": "NL",
+        "label": "Niederlande",
+        "value": "NL"
+      }
+    ],
+    "customerType": [
+      {
+        "label": "Händler",
+        "value": "D"
+      },
+      {
+        "label": "Privat",
+        "value": "P"
+      }
+    ],
+    "cylinders": [
+      {
+        "label": "3 cylinder",
+        "value": "3"
+      },
+      {
+        "label": "4 cylinder",
+        "value": "4"
+      },
+      {
+        "label": "6 cylinder",
+        "value": "6"
+      },
+      {
+        "label": "8 cylinder",
+        "value": "8"
+      },
+      {
+        "label": "10+ cylinder",
+        "value": "10plus"
+      }
+    ],
+    "doorsFrom": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "doorsTo": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "drivetrain": [
+      {
+        "label": "4x4",
+        "value": "4"
+      },
+      {
+        "label": "Front",
+        "value": "F"
+      },
+      {
+        "label": "Heck",
+        "value": "R"
+      }
+    ],
+    "electricRangeFrom": [
+      80,
+      120,
+      180,
+      250,
+      350,
+      450,
+      550
+    ],
+    "electricRangeTo": [
+      80,
+      120,
+      180,
+      250,
+      350,
+      450,
+      550
+    ],
+    "emissionClass": [
+      {
+        "label": "Euro 1",
+        "value": 1
+      },
+      {
+        "label": "Euro 2",
+        "value": 2
+      },
+      {
+        "label": "Euro 3",
+        "value": 3
+      },
+      {
+        "label": "Euro 4",
+        "value": 4
+      },
+      {
+        "label": "Euro 5",
+        "value": 5
+      },
+      {
+        "label": "Euro 6",
+        "value": 6
+      },
+      {
+        "label": "Euro 6b",
+        "value": 11
+      },
+      {
+        "label": "Euro 6c",
+        "value": 7
+      },
+      {
+        "label": "Euro 6d",
+        "value": 8
+      },
+      {
+        "label": "Euro 6d-TEMP",
+        "value": 9
+      },
+      {
+        "label": "Euro 6e",
+        "value": 10
+      }
+    ],
+    "emissionSticker": [
+      {
+        "label": "Keine",
+        "value": 1
+      },
+      {
+        "label": "min. 2 (Rot)",
+        "value": 2
+      },
+      {
+        "label": "min. 3 (Gelb)",
+        "value": 3
+      },
+      {
+        "label": "min. 4 (Grün)",
+        "value": 4
+      },
+      {
+        "label": "min. 5 (Blau)",
+        "value": 5
+      }
+    ],
+    "equipment": [
+      {
+        "label": "2-Zonen-Klimaautomatik",
+        "value": 241
+      },
+      {
+        "label": "3-Zonen-Klimaautomatik",
+        "value": 242
+      },
+      {
+        "label": "360° Kamera",
+        "value": 187
+      },
+      {
+        "label": "4-Zonen-Klimaautomatik",
+        "value": 243
+      },
+      {
+        "label": "Abstandstempomat",
+        "value": 133
+      },
+      {
+        "label": "Abstandswarner",
+        "value": 232
+      },
+      {
+        "label": "Airbag hinten",
+        "value": 45
+      },
+      {
+        "label": "Alarmanlage",
+        "value": 18
+      },
+      {
+        "label": "Allrad",
+        "value": 11
+      },
+      {
+        "label": "Allwetterreifen",
+        "value": 211
+      },
+      {
+        "label": "Alufelgen",
+        "value": 15
+      },
+      {
+        "label": "Ambientebeleuchtung",
+        "value": 219
+      },
+      {
+        "label": "Android Auto",
+        "value": 222
+      },
+      {
+        "label": "Anhängerkupplung",
+        "value": 20
+      },
+      {
+        "label": "Antiblockiersystem",
+        "value": 1
+      },
+      {
+        "label": "Apple CarPlay",
+        "value": 221
+      },
+      {
+        "label": "Armlehne",
+        "value": 134
+      },
+      {
+        "label": "Batteriezertifikat",
+        "value": 251
+      },
+      {
+        "label": "Beheizbare Frontscheibe",
+        "value": 135
+      },
+      {
+        "label": "Beheizbares Lenkrad",
+        "value": 136
+      },
+      {
+        "label": "Behindertengerecht",
+        "value": 36
+      },
+      {
+        "label": "Beifahrerairbag",
+        "value": 3
+      },
+      {
+        "label": "Berganfahrassistent",
+        "value": 137
+      },
+      {
+        "label": "Bi-Xenon Scheinwerfer",
+        "value": 230
+      },
+      {
+        "label": "Bidirektionales Laden",
+        "value": 250
+      },
+      {
+        "label": "Biodieselumrüstung",
+        "value": 170
+      },
+      {
+        "label": "Blendfreies Fernlicht",
+        "value": 214
+      },
+      {
+        "label": "Bluetooth",
+        "value": 122
+      },
+      {
+        "label": "Bordcomputer",
+        "value": 41
+      },
+      {
+        "label": "CD",
+        "value": 132
+      },
+      {
+        "label": "DAB-Radio",
+        "value": 138
+      },
+      {
+        "label": "Dachreling",
+        "value": 27
+      },
+      {
+        "label": "E10-geeignet",
+        "value": 173
+      },
+      {
+        "label": "Einparkhilfe",
+        "value": 40
+      },
+      {
+        "label": "Einparkhilfe Rückfahrkamera",
+        "value": 130
+      },
+      {
+        "label": "Einparkhilfe selbstlenkendes System",
+        "value": 131
+      },
+      {
+        "label": "Einparkhilfe Sensoren hinten",
+        "value": 129
+      },
+      {
+        "label": "Einparkhilfe Sensoren vorne",
+        "value": 128
+      },
+      {
+        "label": "Elektrische Fensterheber",
+        "value": 13
+      },
+      {
+        "label": "Elektrische Heckklappe",
+        "value": 139
+      },
+      {
+        "label": "Elektrische Seitenspiegel",
+        "value": 121
+      },
+      {
+        "label": "Elektrische Sitze",
+        "value": 16
+      },
+      {
+        "label": "Elektrische Sitzeinstellung, hinten",
+        "value": 233
+      },
+      {
+        "label": "Elektronische Parkbremse",
+        "value": 240
+      },
+      {
+        "label": "ESP",
+        "value": 42
+      },
+      {
+        "label": "Fahrerairbag",
+        "value": 2
+      },
+      {
+        "label": "Fernlichtassistent",
+        "value": 189
+      },
+      {
+        "label": "Freisprecheinrichtung",
+        "value": 124
+      },
+      {
+        "label": "Gepäckraumabtrennung",
+        "value": 226
+      },
+      {
+        "label": "Geschwindigkeits-begrenzungsanlage",
+        "value": 227
+      },
+      {
+        "label": "Getönte Scheiben",
+        "value": 54
+      },
+      {
+        "label": "Head-up display",
+        "value": 123
+      },
+      {
+        "label": "Induktionsladen für Smartphones",
+        "value": 223
+      },
+      {
+        "label": "Innenspiegel automatisch abblendend",
+        "value": 225
+      },
+      {
+        "label": "Isofix",
+        "value": 125
+      },
+      {
+        "label": "Katalysator",
+        "value": 29
+      },
+      {
+        "label": "Klimaanlage",
+        "value": 5
+      },
+      {
+        "label": "Klimaautomatik",
+        "value": 30
+      },
+      {
+        "label": "Kopfairbag",
+        "value": 46
+      },
+      {
+        "label": "Kurvenlicht",
+        "value": 118
+      },
+      {
+        "label": "Laserlicht",
+        "value": 213
+      },
+      {
+        "label": "LED-Scheinwerfer",
+        "value": 140
+      },
+      {
+        "label": "LED-Tagfahrlicht",
+        "value": 141
+      },
+      {
+        "label": "Lederausstattung",
+        "value": 6
+      },
+      {
+        "label": "Lederlenkrad",
+        "value": 142
+      },
+      {
+        "label": "Lichtsensor",
+        "value": 126
+      },
+      {
+        "label": "Lordosenstütze",
+        "value": 143
+      },
+      {
+        "label": "Luftfederung",
+        "value": 144
+      },
+      {
+        "label": "Markise",
+        "value": 174
+      },
+      {
+        "label": "Massagesitze",
+        "value": 145
+      },
+      {
+        "label": "MP3",
+        "value": 43
+      },
+      {
+        "label": "Müdigkeitswarnsystem",
+        "value": 146
+      },
+      {
+        "label": "Multifunktionslenkrad",
+        "value": 114
+      },
+      {
+        "label": "Musikstreaming integriert",
+        "value": 228
+      },
+      {
+        "label": "Nachtsicht-Assistent",
+        "value": 147
+      },
+      {
+        "label": "Navigationssystem",
+        "value": 23
+      },
+      {
+        "label": "Nebelscheinwerfer",
+        "value": 19
+      },
+      {
+        "label": "Notbremsassistent",
+        "value": 148
+      },
+      {
+        "label": "Notrad",
+        "value": 216
+      },
+      {
+        "label": "Notrufsystem",
+        "value": 149
+      },
+      {
+        "label": "Pannenkit",
+        "value": 217
+      },
+      {
+        "label": "Panoramadach",
+        "value": 50
+      },
+      {
+        "label": "Radio",
+        "value": 10
+      },
+      {
+        "label": "Raucherpaket",
+        "value": 218
+      },
+      {
+        "label": "Rechtslenker",
+        "value": 48
+      },
+      {
+        "label": "Regensensor",
+        "value": 127
+      },
+      {
+        "label": "Reichweitenverlängerer",
+        "value": 237
+      },
+      {
+        "label": "Reifendruckkontrollsystem",
+        "value": 150
+      },
+      {
+        "label": "Reserverad",
+        "value": 215
+      },
+      {
+        "label": "Schaltwippen",
+        "value": 151
+      },
+      {
+        "label": "Scheinwerferreinigung",
+        "value": 190
+      },
+      {
+        "label": "Schiebedach",
+        "value": 4
+      },
+      {
+        "label": "Schiebetür",
+        "value": 152
+      },
+      {
+        "label": "Schiebetür links",
+        "value": 244
+      },
+      {
+        "label": "Schiebetür rechts",
+        "value": 245
+      },
+      {
+        "label": "Schlüssellose Zentralverriegelung",
+        "value": 153
+      },
+      {
+        "label": "Seitenairbag",
+        "value": 32
+      },
+      {
+        "label": "Servolenkung",
+        "value": 12
+      },
+      {
+        "label": "Sitzbelüftung",
+        "value": 154
+      },
+      {
+        "label": "Sitzheizung",
+        "value": 34
+      },
+      {
+        "label": "Sitzheizung hinten",
+        "value": 248
+      },
+      {
+        "label": "Skisack",
+        "value": 119
+      },
+      {
+        "label": "Sommerreifen",
+        "value": 210
+      },
+      {
+        "label": "Soundsystem",
+        "value": 155
+      },
+      {
+        "label": "Spoiler",
+        "value": 238
+      },
+      {
+        "label": "Sportfahrwerk",
+        "value": 116
+      },
+      {
+        "label": "Sportpaket",
+        "value": 112
+      },
+      {
+        "label": "Sportsitze",
+        "value": 117
+      },
+      {
+        "label": "Sprachsteuerung",
+        "value": 156
+      },
+      {
+        "label": "Spurhalteassistent",
+        "value": 157
+      },
+      {
+        "label": "Stahlfelgen",
+        "value": 212
+      },
+      {
+        "label": "Standheizung",
+        "value": 52
+      },
+      {
+        "label": "Start/Stop-Automatik",
+        "value": 113
+      },
+      {
+        "label": "Tagfahrlicht",
+        "value": 115
+      },
+      {
+        "label": "Taxi oder Mietwagen",
+        "value": 111
+      },
+      {
+        "label": "teilb. Rücksitzbank",
+        "value": 21
+      },
+      {
+        "label": "Tempomat",
+        "value": 38
+      },
+      {
+        "label": "Totwinkel-Assistent",
+        "value": 158
+      },
+      {
+        "label": "Touchscreen",
+        "value": 159
+      },
+      {
+        "label": "Traktionskontrolle",
+        "value": 31
+      },
+      {
+        "label": "Tuning",
+        "value": 28
+      },
+      {
+        "label": "TV",
+        "value": 160
+      },
+      {
+        "label": "Umklappbarer Beifahrersitz",
+        "value": 229
+      },
+      {
+        "label": "USB",
+        "value": 161
+      },
+      {
+        "label": "Verkehrszeichenerkennung",
+        "value": 162
+      },
+      {
+        "label": "Voll-LED Scheinwerfer",
+        "value": 239
+      },
+      {
+        "label": "Volldigitales Kombiinstrument",
+        "value": 224
+      },
+      {
+        "label": "W-Lan / Wifi Hotspot",
+        "value": 220
+      },
+      {
+        "label": "Wärmepumpe",
+        "value": 249
+      },
+      {
+        "label": "Wegfahrsperre",
+        "value": 26
+      },
+      {
+        "label": "Windschott (für Cabrio)",
+        "value": 44
+      },
+      {
+        "label": "Winterpaket",
+        "value": 231
+      },
+      {
+        "label": "Winterreifen",
+        "value": 25
+      },
+      {
+        "label": "Xenonscheinwerfer",
+        "value": 39
+      },
+      {
+        "label": "Zentralverriegelung",
+        "value": 17
+      },
+      {
+        "label": "Zentralverriegelung mit Funkfernbedienung",
+        "value": 47
+      }
+    ],
+    "financeRateFrom": [
+      {
+        "label": "50 €",
+        "value": 50
+      },
+      {
+        "label": "100 €",
+        "value": 100
+      },
+      {
+        "label": "200 €",
+        "value": 200
+      },
+      {
+        "label": "300 €",
+        "value": 300
+      },
+      {
+        "label": "400 €",
+        "value": 400
+      },
+      {
+        "label": "500 €",
+        "value": 500
+      },
+      {
+        "label": "600 €",
+        "value": 600
+      },
+      {
+        "label": "700 €",
+        "value": 700
+      }
+    ],
+    "financeRateTo": [
+      {
+        "label": "50 €",
+        "value": 50
+      },
+      {
+        "label": "100 €",
+        "value": 100
+      },
+      {
+        "label": "200 €",
+        "value": 200
+      },
+      {
+        "label": "300 €",
+        "value": 300
+      },
+      {
+        "label": "400 €",
+        "value": 400
+      },
+      {
+        "label": "500 €",
+        "value": 500
+      },
+      {
+        "label": "600 €",
+        "value": 600
+      },
+      {
+        "label": "700 €",
+        "value": 700
+      }
+    ],
+    "firstRegistrationFrom": [
+      2026,
+      2025,
+      2024,
+      2023,
+      2022,
+      2021,
+      2020,
+      2019,
+      2018,
+      2017,
+      2016,
+      2015,
+      2014,
+      2013,
+      2012,
+      2011,
+      2010,
+      2009,
+      2008,
+      2007,
+      2006,
+      2005,
+      2004,
+      2003,
+      2002,
+      2001,
+      2000,
+      1999,
+      1998,
+      1997,
+      1996,
+      1995,
+      1994,
+      1993,
+      1992,
+      1991,
+      1990,
+      1989,
+      1988,
+      1987,
+      1986,
+      1985,
+      1984,
+      1983,
+      1982,
+      1981,
+      1980,
+      1979,
+      1978,
+      1977,
+      1976,
+      1975,
+      1974,
+      1973,
+      1972,
+      1971,
+      1970,
+      1969,
+      1968,
+      1967,
+      1966,
+      1965,
+      1964,
+      1963,
+      1962,
+      1961,
+      1960,
+      1959,
+      1958,
+      1957,
+      1956,
+      1955,
+      1954,
+      1953,
+      1952,
+      1951,
+      1950,
+      1949,
+      1948,
+      1947,
+      1946,
+      1945,
+      1944,
+      1943,
+      1942,
+      1941,
+      1940,
+      1939,
+      1938,
+      1937,
+      1936,
+      1935,
+      1934,
+      1933,
+      1932,
+      1931,
+      1930,
+      1929,
+      1928,
+      1927,
+      1926,
+      1925,
+      1924,
+      1923,
+      1922,
+      1921,
+      1920,
+      1919,
+      1918,
+      1917,
+      1916,
+      1915,
+      1914,
+      1913,
+      1912,
+      1911,
+      1910,
+      1909,
+      1908,
+      1907,
+      1906,
+      1905,
+      1904,
+      1903,
+      1902,
+      1901,
+      1900
+    ],
+    "firstRegistrationTo": [
+      2026,
+      2025,
+      2024,
+      2023,
+      2022,
+      2021,
+      2020,
+      2019,
+      2018,
+      2017,
+      2016,
+      2015,
+      2014,
+      2013,
+      2012,
+      2011,
+      2010,
+      2009,
+      2008,
+      2007,
+      2006,
+      2005,
+      2004,
+      2003,
+      2002,
+      2001,
+      2000,
+      1999,
+      1998,
+      1997,
+      1996,
+      1995,
+      1994,
+      1993,
+      1992,
+      1991,
+      1990,
+      1989,
+      1988,
+      1987,
+      1986,
+      1985,
+      1984,
+      1983,
+      1982,
+      1981,
+      1980,
+      1979,
+      1978,
+      1977,
+      1976,
+      1975,
+      1974,
+      1973,
+      1972,
+      1971,
+      1970,
+      1969,
+      1968,
+      1967,
+      1966,
+      1965,
+      1964,
+      1963,
+      1962,
+      1961,
+      1960,
+      1959,
+      1958,
+      1957,
+      1956,
+      1955,
+      1954,
+      1953,
+      1952,
+      1951,
+      1950,
+      1949,
+      1948,
+      1947,
+      1946,
+      1945,
+      1944,
+      1943,
+      1942,
+      1941,
+      1940,
+      1939,
+      1938,
+      1937,
+      1936,
+      1935,
+      1934,
+      1933,
+      1932,
+      1931,
+      1930,
+      1929,
+      1928,
+      1927,
+      1926,
+      1925,
+      1924,
+      1923,
+      1922,
+      1921,
+      1920,
+      1919,
+      1918,
+      1917,
+      1916,
+      1915,
+      1914,
+      1913,
+      1912,
+      1911,
+      1910,
+      1909,
+      1908,
+      1907,
+      1906,
+      1905,
+      1904,
+      1903,
+      1902,
+      1901,
+      1900
+    ],
+    "fuelType": [
+      {
+        "label": "Elektro/Benzin",
+        "value": "2"
+      },
+      {
+        "label": "Elektro/Diesel",
+        "value": "3"
+      },
+      {
+        "label": "Benzin",
+        "value": "B"
+      },
+      {
+        "label": "Erdgas (CNG)",
+        "value": "C"
+      },
+      {
+        "label": "Diesel",
+        "value": "D"
+      },
+      {
+        "label": "Elektro",
+        "value": "E"
+      },
+      {
+        "label": "Wasserstoff",
+        "value": "H"
+      },
+      {
+        "label": "Autogas (LPG)",
+        "value": "L"
+      },
+      {
+        "label": "Ethanol",
+        "value": "M"
+      },
+      {
+        "label": "Sonstige",
+        "value": "O"
+      }
+    ],
+    "gearing": [
+      {
+        "label": "Automatik",
+        "value": "A"
+      },
+      {
+        "label": "Schaltgetriebe",
+        "value": "M"
+      },
+      {
+        "label": "Halbautomatik",
+        "value": "S"
+      }
+    ],
+    "grossWeightFrom": [],
+    "grossWeightTo": [],
+    "interiorColor": [
+      {
+        "label": "Beige",
+        "value": 1
+      },
+      {
+        "label": "Schwarz",
+        "value": 2
+      },
+      {
+        "label": "Grau",
+        "value": 3
+      },
+      {
+        "label": "Braun",
+        "value": 4
+      },
+      {
+        "label": "Sonstige",
+        "value": 5
+      },
+      {
+        "label": "Blau",
+        "value": 6
+      },
+      {
+        "label": "Rot",
+        "value": 7
+      },
+      {
+        "label": "Grün",
+        "value": 8
+      },
+      {
+        "label": "Gelb",
+        "value": 9
+      },
+      {
+        "label": "Orange",
+        "value": 10
+      },
+      {
+        "label": "Weiß",
+        "value": 11
+      }
+    ],
+    "leasingDurationFrom": [
+      {
+        "label": "12 Monate",
+        "value": 12
+      },
+      {
+        "label": "24 Monate",
+        "value": 24
+      },
+      {
+        "label": "36 Monate",
+        "value": 36
+      },
+      {
+        "label": "48 Monate",
+        "value": 48
+      },
+      {
+        "label": "60 Monate",
+        "value": 60
+      },
+      {
+        "label": "72 Monate",
+        "value": 72
+      }
+    ],
+    "leasingDurationTo": [
+      {
+        "label": "12 Monate",
+        "value": 12
+      },
+      {
+        "label": "24 Monate",
+        "value": 24
+      },
+      {
+        "label": "36 Monate",
+        "value": 36
+      },
+      {
+        "label": "48 Monate",
+        "value": 48
+      },
+      {
+        "label": "60 Monate",
+        "value": 60
+      },
+      {
+        "label": "72 Monate",
+        "value": 72
+      }
+    ],
+    "leasingRateFrom": [
+      {
+        "label": "50 €",
+        "value": 50
+      },
+      {
+        "label": "100 €",
+        "value": 100
+      },
+      {
+        "label": "200 €",
+        "value": 200
+      },
+      {
+        "label": "300 €",
+        "value": 300
+      },
+      {
+        "label": "400 €",
+        "value": 400
+      },
+      {
+        "label": "500 €",
+        "value": 500
+      },
+      {
+        "label": "600 €",
+        "value": 600
+      },
+      {
+        "label": "700 €",
+        "value": 700
+      }
+    ],
+    "leasingRateTo": [
+      {
+        "label": "50 €",
+        "value": 50
+      },
+      {
+        "label": "100 €",
+        "value": 100
+      },
+      {
+        "label": "200 €",
+        "value": 200
+      },
+      {
+        "label": "300 €",
+        "value": 300
+      },
+      {
+        "label": "400 €",
+        "value": 400
+      },
+      {
+        "label": "500 €",
+        "value": 500
+      },
+      {
+        "label": "600 €",
+        "value": 600
+      },
+      {
+        "label": "700 €",
+        "value": 700
+      }
+    ],
+    "leasingTargetGroup": [
+      {
+        "label": "Privat",
+        "value": "P"
+      },
+      {
+        "label": "Business",
+        "value": "B"
+      }
+    ],
+    "leasingYearlyIncludedMileageFrom": [
+      {
+        "label": "5.000 km",
+        "value": 5000
+      },
+      {
+        "label": "10.000 km",
+        "value": 10000
+      },
+      {
+        "label": "15.000 km",
+        "value": 15000
+      },
+      {
+        "label": "20.000 km",
+        "value": 20000
+      },
+      {
+        "label": "25.000 km",
+        "value": 25000
+      },
+      {
+        "label": "30.000 km",
+        "value": 30000
+      }
+    ],
+    "makeLabels": {
+      "11": "Bentley",
+      "13": "BMW",
+      "14": "Alpina",
+      "14882": "Iveco",
+      "14890": "Lincoln",
+      "14979": "AC",
+      "15": "Bugatti",
+      "15525": "smart",
+      "15629": "Innocenti",
+      "15633": "Trabant",
+      "15636": "Proton",
+      "15641": "Land Rover",
+      "15643": "Austin",
+      "15644": "Autobianchi",
+      "15646": "Puch",
+      "15670": "Oldtimer",
+      "15672": "Caravans-Wohnm",
+      "15674": "HUMMER",
+      "16": "Buick",
+      "16253": "Trucks-Lkw",
+      "16326": "Trailer-Anhänger",
+      "16327": "Tata",
+      "16328": "Sonstige",
+      "16333": "DAF",
+      "16335": "Caterham",
+      "16336": "Wartburg",
+      "16337": "Galloper",
+      "16338": "MINI",
+      "16339": "Donkervoort",
+      "16341": "Pagani",
+      "16348": "Maybach",
+      "16350": "Piaggio",
+      "16351": "Wiesmann",
+      "16352": "Aixam",
+      "16353": "Ligier",
+      "16355": "Infiniti",
+      "16356": "Acura",
+      "16357": "Chatenet",
+      "16359": "Mahindra",
+      "16360": "Dacia",
+      "16361": "Microcar",
+      "16367": "Brilliance",
+      "16369": "Santana",
+      "16377": "Spyker",
+      "16379": "BYD",
+      "16380": "Corvette",
+      "16382": "Great Wall",
+      "16383": "DR Automobiles",
+      "16384": "Chery",
+      "16385": "VAZ",
+      "16386": "GAZ",
+      "16387": "IZH",
+      "16388": "Moskvich",
+      "16389": "UAZ",
+      "16393": "Lifan",
+      "16394": "ZAZ",
+      "16396": "Abarth",
+      "16397": "Daimler",
+      "16398": "Reliant",
+      "16399": "Melex",
+      "16400": "Bedford",
+      "16401": "Changhe",
+      "16402": "Iso Rivolta",
+      "16403": "GEM",
+      "16404": "Tasso",
+      "16407": "Casalini",
+      "16408": "Zastava",
+      "16409": "Grecav",
+      "16410": "Martin Motors",
+      "16411": "CityEL",
+      "16415": "DS Automobiles",
+      "16416": "Bellier",
+      "16418": "Bolloré",
+      "16419": "Ariel Motor",
+      "16420": "Town Life",
+      "16421": "Giotti Victoria",
+      "16422": "VEM",
+      "16423": "De la Chapelle",
+      "16424": "Borgward",
+      "16426": "LDV",
+      "16427": "Artega",
+      "16429": "ACM",
+      "16431": "Aspid",
+      "16434": "Dangel",
+      "16435": "Mansory",
+      "16436": "Estrima",
+      "17": "Cadillac",
+      "19": "Chevrolet",
+      "20": "Chrysler",
+      "21": "Citroën",
+      "2120": "Triumph",
+      "2152": "Dodge",
+      "2153": "GMC",
+      "22": "Daewoo",
+      "23": "Daihatsu",
+      "27": "Ferrari",
+      "28": "Fiat",
+      "29": "Ford",
+      "31": "Honda",
+      "33": "Hyundai",
+      "35": "Isuzu",
+      "37": "Jaguar",
+      "38": "Jeep",
+      "39": "Kia",
+      "40": "Lada",
+      "41": "Lamborghini",
+      "42": "Lancia",
+      "43": "Lexus",
+      "44": "Lotus",
+      "45": "Maserati",
+      "46": "Mazda",
+      "47": "Mercedes-Benz",
+      "48": "MG",
+      "50": "Mitsubishi",
+      "50060": "KTM",
+      "50083": "PGO",
+      "50111": "NSU",
+      "51": "Morgan",
+      "51512": "Haima",
+      "51513": "Westfield",
+      "51519": "McLaren",
+      "51520": "Tesla",
+      "51534": "Hamann",
+      "51535": "TECHART",
+      "51536": "Ruf",
+      "51538": "SpeedArt",
+      "51539": "9ff",
+      "51540": "GEMBALLA",
+      "51542": "Gac Gonow",
+      "51543": "Fisker",
+      "51545": "Amphicar",
+      "51551": "Talbot",
+      "51552": "Dutton",
+      "51553": "Panther Westwinds",
+      "51554": "MP Lafer",
+      "51557": "Tazzari EV",
+      "51748": "Sunbeam",
+      "51749": "SWM",
+      "51766": "Minauto",
+      "51767": "Hurtan",
+      "51770": "Plymouth",
+      "51773": "DFSK",
+      "51774": "BAIC",
+      "51779": "De Tomaso",
+      "51780": "MAN",
+      "51781": "Koenigsegg",
+      "51782": "Mitsuoka",
+      "51788": "MPM Motors",
+      "51791": "Gillet",
+      "51793": "RAM",
+      "51794": "e.GO",
+      "51795": "StreetScooter",
+      "51796": "Alpine",
+      "51798": "Zhidou",
+      "51800": "Shuanghuan",
+      "51802": "CUPRA",
+      "51803": "Maxus",
+      "51807": "Zotye",
+      "51809": "Vanderhall",
+      "51812": "Regis",
+      "51813": "Goupil",
+      "51816": "Haval",
+      "51817": "Polestar",
+      "51827": "Sevic",
+      "51831": "EVO",
+      "51833": "Studebaker",
+      "51834": "Mercury",
+      "51835": "Econelo",
+      "51836": "Vanden Plas",
+      "51837": "Giana",
+      "51839": "Selvo",
+      "51849": "JAC",
+      "51852": "Wenckstern",
+      "51853": "Silence",
+      "51854": "LEVC",
+      "51859": "Delorean",
+      "51860": "XEV",
+      "51861": "Seres",
+      "51866": "Segway",
+      "51869": "XBus",
+      "51872": "Aiways",
+      "51873": "Weltmeister",
+      "51874": "Embuggy",
+      "51875": "Karma",
+      "51880": "Elaris",
+      "51881": "Holden",
+      "51883": "Linzda",
+      "51885": "Genesis",
+      "51895": "Bristol",
+      "51896": "Shelby",
+      "51897": "Militem",
+      "51900": "Boldmen",
+      "51901": "Austin-Healey",
+      "51902": "Mega",
+      "51903": "Minari",
+      "51905": "Edran",
+      "51906": "Martin",
+      "51907": "Gappy",
+      "51908": "Lorinser",
+      "51909": "Singer",
+      "51910": "Jensen",
+      "51912": "Carver",
+      "51913": "SGS",
+      "51914": "Lynk & Co",
+      "51915": "VinFast",
+      "51917": "Alba Mobility",
+      "51918": "Angelelli Automobili",
+      "51919": "Evetta",
+      "51920": "Devinci Cars",
+      "51921": "Lucid",
+      "51924": "EMC",
+      "51925": "Ineos",
+      "51926": "GTA",
+      "51928": "NIO",
+      "51929": "Aurus",
+      "51934": "Ora",
+      "51935": "Wey",
+      "51936": "Cenntro",
+      "51940": "Xpeng",
+      "51947": "Dallara",
+      "51948": "Aspark",
+      "51949": "Sportequipe",
+      "51950": "Togg",
+      "51955": "Matra",
+      "51959": "Skywell",
+      "51964": "Zeekr",
+      "51965": "Micro",
+      "51971": "Cirelli",
+      "51973": "Foton",
+      "51974": "Stormborn",
+      "51975": "KGM",
+      "51977": "Hiphi",
+      "51981": "GWM",
+      "51986": "Brute",
+      "51987": "Forthing",
+      "51988": "Hongqi",
+      "51991": "Omoda",
+      "51992": "ICH-X",
+      "51993": "Voyah",
+      "51999": "Jaecoo",
+      "52": "Nissan",
+      "52000": "Leapmotor",
+      "52003": "Livan",
+      "52004": "Mobilize",
+      "52006": "Invicta",
+      "52007": "Bestune",
+      "52008": "Ebro",
+      "52013": "Rivian",
+      "52016": "Dongfeng",
+      "52019": "Alvis",
+      "52031": "Xiaomi",
+      "52033": "Farizon",
+      "52038": "Tiger",
+      "52039": "Simplici",
+      "52045": "Bertone",
+      "52046": "Li",
+      "52050": "BAW",
+      "52054": "Denza",
+      "52055": "Aerfal",
+      "52058": "Changan",
+      "52060": "Geely",
+      "52061": "Lee Group",
+      "52064": "Chamonix",
+      "53": "Oldsmobile",
+      "53182": "DFM",
+      "53185": "firefly",
+      "53191": "Rimac",
+      "53192": "TYN-e",
+      "53196": "ARI",
+      "53439": "Linktour",
+      "53440": "Venucia",
+      "53441": "MHERO",
+      "53446": "Jetour",
+      "53447": "Devalliet",
+      "53448": "Bovensiepen",
+      "53488": "Lepas",
+      "53494": "Skyworth",
+      "53495": "Jinpeng",
+      "53517": "AION",
+      "53518": "Eli",
+      "53519": "KYBURZ",
+      "54": "Opel",
+      "55": "Peugeot",
+      "56": "Pontiac",
+      "57": "Porsche",
+      "6": "Alfa Romeo",
+      "60": "Renault",
+      "61": "Rolls-Royce",
+      "62": "Rover",
+      "63": "Saab",
+      "64": "SEAT",
+      "65": "Skoda",
+      "66": "SsangYong",
+      "67": "Subaru",
+      "68": "Suzuki",
+      "70": "Toyota",
+      "71": "TVR",
+      "73": "Volvo",
+      "74": "Volkswagen",
+      "8": "Aston Martin",
+      "9": "Audi"
+    },
+    "makes": {
+      "11": {
+        "label": "Bentley",
+        "value": 11
+      },
+      "13": {
+        "label": "BMW",
+        "value": 13
+      },
+      "14": {
+        "label": "Alpina",
+        "value": 14
+      },
+      "14882": {
+        "label": "Iveco",
+        "value": 14882
+      },
+      "14890": {
+        "label": "Lincoln",
+        "value": 14890
+      },
+      "14979": {
+        "label": "AC",
+        "value": 14979
+      },
+      "15": {
+        "label": "Bugatti",
+        "value": 15
+      },
+      "15525": {
+        "label": "smart",
+        "value": 15525
+      },
+      "15629": {
+        "label": "Innocenti",
+        "value": 15629
+      },
+      "15633": {
+        "label": "Trabant",
+        "value": 15633
+      },
+      "15636": {
+        "label": "Proton",
+        "value": 15636
+      },
+      "15641": {
+        "label": "Land Rover",
+        "value": 15641
+      },
+      "15643": {
+        "label": "Austin",
+        "value": 15643
+      },
+      "15644": {
+        "label": "Autobianchi",
+        "value": 15644
+      },
+      "15646": {
+        "label": "Puch",
+        "value": 15646
+      },
+      "15670": {
+        "label": "Oldtimer",
+        "value": 15670
+      },
+      "15672": {
+        "label": "Caravans-Wohnm",
+        "value": 15672
+      },
+      "15674": {
+        "label": "HUMMER",
+        "value": 15674
+      },
+      "16": {
+        "label": "Buick",
+        "value": 16
+      },
+      "16253": {
+        "label": "Trucks-Lkw",
+        "value": 16253
+      },
+      "16326": {
+        "label": "Trailer-Anhänger",
+        "value": 16326
+      },
+      "16327": {
+        "label": "Tata",
+        "value": 16327
+      },
+      "16328": {
+        "label": "Sonstige",
+        "value": 16328
+      },
+      "16333": {
+        "label": "DAF",
+        "value": 16333
+      },
+      "16335": {
+        "label": "Caterham",
+        "value": 16335
+      },
+      "16336": {
+        "label": "Wartburg",
+        "value": 16336
+      },
+      "16337": {
+        "label": "Galloper",
+        "value": 16337
+      },
+      "16338": {
+        "label": "MINI",
+        "value": 16338
+      },
+      "16339": {
+        "label": "Donkervoort",
+        "value": 16339
+      },
+      "16341": {
+        "label": "Pagani",
+        "value": 16341
+      },
+      "16348": {
+        "label": "Maybach",
+        "value": 16348
+      },
+      "16350": {
+        "label": "Piaggio",
+        "value": 16350
+      },
+      "16351": {
+        "label": "Wiesmann",
+        "value": 16351
+      },
+      "16352": {
+        "label": "Aixam",
+        "value": 16352
+      },
+      "16353": {
+        "label": "Ligier",
+        "value": 16353
+      },
+      "16355": {
+        "label": "Infiniti",
+        "value": 16355
+      },
+      "16356": {
+        "label": "Acura",
+        "value": 16356
+      },
+      "16357": {
+        "label": "Chatenet",
+        "value": 16357
+      },
+      "16359": {
+        "label": "Mahindra",
+        "value": 16359
+      },
+      "16360": {
+        "label": "Dacia",
+        "value": 16360
+      },
+      "16361": {
+        "label": "Microcar",
+        "value": 16361
+      },
+      "16367": {
+        "label": "Brilliance",
+        "value": 16367
+      },
+      "16369": {
+        "label": "Santana",
+        "value": 16369
+      },
+      "16377": {
+        "label": "Spyker",
+        "value": 16377
+      },
+      "16379": {
+        "label": "BYD",
+        "value": 16379
+      },
+      "16380": {
+        "label": "Corvette",
+        "value": 16380
+      },
+      "16382": {
+        "label": "Great Wall",
+        "value": 16382
+      },
+      "16383": {
+        "label": "DR Automobiles",
+        "value": 16383
+      },
+      "16384": {
+        "label": "Chery",
+        "value": 16384
+      },
+      "16385": {
+        "label": "VAZ",
+        "value": 16385
+      },
+      "16386": {
+        "label": "GAZ",
+        "value": 16386
+      },
+      "16387": {
+        "label": "IZH",
+        "value": 16387
+      },
+      "16388": {
+        "label": "Moskvich",
+        "value": 16388
+      },
+      "16389": {
+        "label": "UAZ",
+        "value": 16389
+      },
+      "16393": {
+        "label": "Lifan",
+        "value": 16393
+      },
+      "16394": {
+        "label": "ZAZ",
+        "value": 16394
+      },
+      "16396": {
+        "label": "Abarth",
+        "value": 16396
+      },
+      "16397": {
+        "label": "Daimler",
+        "value": 16397
+      },
+      "16398": {
+        "label": "Reliant",
+        "value": 16398
+      },
+      "16399": {
+        "label": "Melex",
+        "value": 16399
+      },
+      "16400": {
+        "label": "Bedford",
+        "value": 16400
+      },
+      "16401": {
+        "label": "Changhe",
+        "value": 16401
+      },
+      "16402": {
+        "label": "Iso Rivolta",
+        "value": 16402
+      },
+      "16403": {
+        "label": "GEM",
+        "value": 16403
+      },
+      "16404": {
+        "label": "Tasso",
+        "value": 16404
+      },
+      "16407": {
+        "label": "Casalini",
+        "value": 16407
+      },
+      "16408": {
+        "label": "Zastava",
+        "value": 16408
+      },
+      "16409": {
+        "label": "Grecav",
+        "value": 16409
+      },
+      "16410": {
+        "label": "Martin Motors",
+        "value": 16410
+      },
+      "16411": {
+        "label": "CityEL",
+        "value": 16411
+      },
+      "16415": {
+        "label": "DS Automobiles",
+        "value": 16415
+      },
+      "16416": {
+        "label": "Bellier",
+        "value": 16416
+      },
+      "16418": {
+        "label": "Bolloré",
+        "value": 16418
+      },
+      "16419": {
+        "label": "Ariel Motor",
+        "value": 16419
+      },
+      "16420": {
+        "label": "Town Life",
+        "value": 16420
+      },
+      "16421": {
+        "label": "Giotti Victoria",
+        "value": 16421
+      },
+      "16422": {
+        "label": "VEM",
+        "value": 16422
+      },
+      "16423": {
+        "label": "De la Chapelle",
+        "value": 16423
+      },
+      "16424": {
+        "label": "Borgward",
+        "value": 16424
+      },
+      "16426": {
+        "label": "LDV",
+        "value": 16426
+      },
+      "16427": {
+        "label": "Artega",
+        "value": 16427
+      },
+      "16429": {
+        "label": "ACM",
+        "value": 16429
+      },
+      "16431": {
+        "label": "Aspid",
+        "value": 16431
+      },
+      "16434": {
+        "label": "Dangel",
+        "value": 16434
+      },
+      "16435": {
+        "label": "Mansory",
+        "value": 16435
+      },
+      "16436": {
+        "label": "Estrima",
+        "value": 16436
+      },
+      "17": {
+        "label": "Cadillac",
+        "value": 17
+      },
+      "19": {
+        "label": "Chevrolet",
+        "value": 19
+      },
+      "20": {
+        "label": "Chrysler",
+        "value": 20
+      },
+      "21": {
+        "label": "Citroën",
+        "value": 21
+      },
+      "2120": {
+        "label": "Triumph",
+        "value": 2120
+      },
+      "2152": {
+        "label": "Dodge",
+        "value": 2152
+      },
+      "2153": {
+        "label": "GMC",
+        "value": 2153
+      },
+      "22": {
+        "label": "Daewoo",
+        "value": 22
+      },
+      "23": {
+        "label": "Daihatsu",
+        "value": 23
+      },
+      "27": {
+        "label": "Ferrari",
+        "value": 27
+      },
+      "28": {
+        "label": "Fiat",
+        "value": 28
+      },
+      "29": {
+        "label": "Ford",
+        "value": 29
+      },
+      "31": {
+        "label": "Honda",
+        "value": 31
+      },
+      "33": {
+        "label": "Hyundai",
+        "value": 33
+      },
+      "35": {
+        "label": "Isuzu",
+        "value": 35
+      },
+      "37": {
+        "label": "Jaguar",
+        "value": 37
+      },
+      "38": {
+        "label": "Jeep",
+        "value": 38
+      },
+      "39": {
+        "label": "Kia",
+        "value": 39
+      },
+      "40": {
+        "label": "Lada",
+        "value": 40
+      },
+      "41": {
+        "label": "Lamborghini",
+        "value": 41
+      },
+      "42": {
+        "label": "Lancia",
+        "value": 42
+      },
+      "43": {
+        "label": "Lexus",
+        "value": 43
+      },
+      "44": {
+        "label": "Lotus",
+        "value": 44
+      },
+      "45": {
+        "label": "Maserati",
+        "value": 45
+      },
+      "46": {
+        "label": "Mazda",
+        "value": 46
+      },
+      "47": {
+        "label": "Mercedes-Benz",
+        "value": 47
+      },
+      "48": {
+        "label": "MG",
+        "value": 48
+      },
+      "50": {
+        "label": "Mitsubishi",
+        "value": 50
+      },
+      "50060": {
+        "label": "KTM",
+        "value": 50060
+      },
+      "50083": {
+        "label": "PGO",
+        "value": 50083
+      },
+      "50111": {
+        "label": "NSU",
+        "value": 50111
+      },
+      "51": {
+        "label": "Morgan",
+        "value": 51
+      },
+      "51512": {
+        "label": "Haima",
+        "value": 51512
+      },
+      "51513": {
+        "label": "Westfield",
+        "value": 51513
+      },
+      "51519": {
+        "label": "McLaren",
+        "value": 51519
+      },
+      "51520": {
+        "label": "Tesla",
+        "value": 51520
+      },
+      "51534": {
+        "label": "Hamann",
+        "value": 51534
+      },
+      "51535": {
+        "label": "TECHART",
+        "value": 51535
+      },
+      "51536": {
+        "label": "Ruf",
+        "value": 51536
+      },
+      "51538": {
+        "label": "SpeedArt",
+        "value": 51538
+      },
+      "51539": {
+        "label": "9ff",
+        "value": 51539
+      },
+      "51540": {
+        "label": "GEMBALLA",
+        "value": 51540
+      },
+      "51542": {
+        "label": "Gac Gonow",
+        "value": 51542
+      },
+      "51543": {
+        "label": "Fisker",
+        "value": 51543
+      },
+      "51545": {
+        "label": "Amphicar",
+        "value": 51545
+      },
+      "51551": {
+        "label": "Talbot",
+        "value": 51551
+      },
+      "51552": {
+        "label": "Dutton",
+        "value": 51552
+      },
+      "51553": {
+        "label": "Panther Westwinds",
+        "value": 51553
+      },
+      "51554": {
+        "label": "MP Lafer",
+        "value": 51554
+      },
+      "51557": {
+        "label": "Tazzari EV",
+        "value": 51557
+      },
+      "51748": {
+        "label": "Sunbeam",
+        "value": 51748
+      },
+      "51749": {
+        "label": "SWM",
+        "value": 51749
+      },
+      "51766": {
+        "label": "Minauto",
+        "value": 51766
+      },
+      "51767": {
+        "label": "Hurtan",
+        "value": 51767
+      },
+      "51770": {
+        "label": "Plymouth",
+        "value": 51770
+      },
+      "51773": {
+        "label": "DFSK",
+        "value": 51773
+      },
+      "51774": {
+        "label": "BAIC",
+        "value": 51774
+      },
+      "51779": {
+        "label": "De Tomaso",
+        "value": 51779
+      },
+      "51780": {
+        "label": "MAN",
+        "value": 51780
+      },
+      "51781": {
+        "label": "Koenigsegg",
+        "value": 51781
+      },
+      "51782": {
+        "label": "Mitsuoka",
+        "value": 51782
+      },
+      "51788": {
+        "label": "MPM Motors",
+        "value": 51788
+      },
+      "51791": {
+        "label": "Gillet",
+        "value": 51791
+      },
+      "51793": {
+        "label": "RAM",
+        "value": 51793
+      },
+      "51794": {
+        "label": "e.GO",
+        "value": 51794
+      },
+      "51795": {
+        "label": "StreetScooter",
+        "value": 51795
+      },
+      "51796": {
+        "label": "Alpine",
+        "value": 51796
+      },
+      "51798": {
+        "label": "Zhidou",
+        "value": 51798
+      },
+      "51800": {
+        "label": "Shuanghuan",
+        "value": 51800
+      },
+      "51802": {
+        "label": "CUPRA",
+        "value": 51802
+      },
+      "51803": {
+        "label": "Maxus",
+        "value": 51803
+      },
+      "51807": {
+        "label": "Zotye",
+        "value": 51807
+      },
+      "51809": {
+        "label": "Vanderhall",
+        "value": 51809
+      },
+      "51812": {
+        "label": "Regis",
+        "value": 51812
+      },
+      "51813": {
+        "label": "Goupil",
+        "value": 51813
+      },
+      "51816": {
+        "label": "Haval",
+        "value": 51816
+      },
+      "51817": {
+        "label": "Polestar",
+        "value": 51817
+      },
+      "51827": {
+        "label": "Sevic",
+        "value": 51827
+      },
+      "51831": {
+        "label": "EVO",
+        "value": 51831
+      },
+      "51833": {
+        "label": "Studebaker",
+        "value": 51833
+      },
+      "51834": {
+        "label": "Mercury",
+        "value": 51834
+      },
+      "51835": {
+        "label": "Econelo",
+        "value": 51835
+      },
+      "51836": {
+        "label": "Vanden Plas",
+        "value": 51836
+      },
+      "51837": {
+        "label": "Giana",
+        "value": 51837
+      },
+      "51839": {
+        "label": "Selvo",
+        "value": 51839
+      },
+      "51849": {
+        "label": "JAC",
+        "value": 51849
+      },
+      "51852": {
+        "label": "Wenckstern",
+        "value": 51852
+      },
+      "51853": {
+        "label": "Silence",
+        "value": 51853
+      },
+      "51854": {
+        "label": "LEVC",
+        "value": 51854
+      },
+      "51859": {
+        "label": "Delorean",
+        "value": 51859
+      },
+      "51860": {
+        "label": "XEV",
+        "value": 51860
+      },
+      "51861": {
+        "label": "Seres",
+        "value": 51861
+      },
+      "51866": {
+        "label": "Segway",
+        "value": 51866
+      },
+      "51869": {
+        "label": "XBus",
+        "value": 51869
+      },
+      "51872": {
+        "label": "Aiways",
+        "value": 51872
+      },
+      "51873": {
+        "label": "Weltmeister",
+        "value": 51873
+      },
+      "51874": {
+        "label": "Embuggy",
+        "value": 51874
+      },
+      "51875": {
+        "label": "Karma",
+        "value": 51875
+      },
+      "51880": {
+        "label": "Elaris",
+        "value": 51880
+      },
+      "51881": {
+        "label": "Holden",
+        "value": 51881
+      },
+      "51883": {
+        "label": "Linzda",
+        "value": 51883
+      },
+      "51885": {
+        "label": "Genesis",
+        "value": 51885
+      },
+      "51895": {
+        "label": "Bristol",
+        "value": 51895
+      },
+      "51896": {
+        "label": "Shelby",
+        "value": 51896
+      },
+      "51897": {
+        "label": "Militem",
+        "value": 51897
+      },
+      "51900": {
+        "label": "Boldmen",
+        "value": 51900
+      },
+      "51901": {
+        "label": "Austin-Healey",
+        "value": 51901
+      },
+      "51902": {
+        "label": "Mega",
+        "value": 51902
+      },
+      "51903": {
+        "label": "Minari",
+        "value": 51903
+      },
+      "51905": {
+        "label": "Edran",
+        "value": 51905
+      },
+      "51906": {
+        "label": "Martin",
+        "value": 51906
+      },
+      "51907": {
+        "label": "Gappy",
+        "value": 51907
+      },
+      "51908": {
+        "label": "Lorinser",
+        "value": 51908
+      },
+      "51909": {
+        "label": "Singer",
+        "value": 51909
+      },
+      "51910": {
+        "label": "Jensen",
+        "value": 51910
+      },
+      "51912": {
+        "label": "Carver",
+        "value": 51912
+      },
+      "51913": {
+        "label": "SGS",
+        "value": 51913
+      },
+      "51914": {
+        "label": "Lynk & Co",
+        "value": 51914
+      },
+      "51915": {
+        "label": "VinFast",
+        "value": 51915
+      },
+      "51917": {
+        "label": "Alba Mobility",
+        "value": 51917
+      },
+      "51918": {
+        "label": "Angelelli Automobili",
+        "value": 51918
+      },
+      "51919": {
+        "label": "Evetta",
+        "value": 51919
+      },
+      "51920": {
+        "label": "Devinci Cars",
+        "value": 51920
+      },
+      "51921": {
+        "label": "Lucid",
+        "value": 51921
+      },
+      "51924": {
+        "label": "EMC",
+        "value": 51924
+      },
+      "51925": {
+        "label": "Ineos",
+        "value": 51925
+      },
+      "51926": {
+        "label": "GTA",
+        "value": 51926
+      },
+      "51928": {
+        "label": "NIO",
+        "value": 51928
+      },
+      "51929": {
+        "label": "Aurus",
+        "value": 51929
+      },
+      "51934": {
+        "label": "Ora",
+        "value": 51934
+      },
+      "51935": {
+        "label": "Wey",
+        "value": 51935
+      },
+      "51936": {
+        "label": "Cenntro",
+        "value": 51936
+      },
+      "51940": {
+        "label": "Xpeng",
+        "value": 51940
+      },
+      "51947": {
+        "label": "Dallara",
+        "value": 51947
+      },
+      "51948": {
+        "label": "Aspark",
+        "value": 51948
+      },
+      "51949": {
+        "label": "Sportequipe",
+        "value": 51949
+      },
+      "51950": {
+        "label": "Togg",
+        "value": 51950
+      },
+      "51955": {
+        "label": "Matra",
+        "value": 51955
+      },
+      "51959": {
+        "label": "Skywell",
+        "value": 51959
+      },
+      "51964": {
+        "label": "Zeekr",
+        "value": 51964
+      },
+      "51965": {
+        "label": "Micro",
+        "value": 51965
+      },
+      "51971": {
+        "label": "Cirelli",
+        "value": 51971
+      },
+      "51973": {
+        "label": "Foton",
+        "value": 51973
+      },
+      "51974": {
+        "label": "Stormborn",
+        "value": 51974
+      },
+      "51975": {
+        "label": "KGM",
+        "value": 51975
+      },
+      "51977": {
+        "label": "Hiphi",
+        "value": 51977
+      },
+      "51981": {
+        "label": "GWM",
+        "value": 51981
+      },
+      "51986": {
+        "label": "Brute",
+        "value": 51986
+      },
+      "51987": {
+        "label": "Forthing",
+        "value": 51987
+      },
+      "51988": {
+        "label": "Hongqi",
+        "value": 51988
+      },
+      "51991": {
+        "label": "Omoda",
+        "value": 51991
+      },
+      "51992": {
+        "label": "ICH-X",
+        "value": 51992
+      },
+      "51993": {
+        "label": "Voyah",
+        "value": 51993
+      },
+      "51999": {
+        "label": "Jaecoo",
+        "value": 51999
+      },
+      "52": {
+        "label": "Nissan",
+        "value": 52
+      },
+      "52000": {
+        "label": "Leapmotor",
+        "value": 52000
+      },
+      "52003": {
+        "label": "Livan",
+        "value": 52003
+      },
+      "52004": {
+        "label": "Mobilize",
+        "value": 52004
+      },
+      "52006": {
+        "label": "Invicta",
+        "value": 52006
+      },
+      "52007": {
+        "label": "Bestune",
+        "value": 52007
+      },
+      "52008": {
+        "label": "Ebro",
+        "value": 52008
+      },
+      "52013": {
+        "label": "Rivian",
+        "value": 52013
+      },
+      "52016": {
+        "label": "Dongfeng",
+        "value": 52016
+      },
+      "52019": {
+        "label": "Alvis",
+        "value": 52019
+      },
+      "52031": {
+        "label": "Xiaomi",
+        "value": 52031
+      },
+      "52033": {
+        "label": "Farizon",
+        "value": 52033
+      },
+      "52038": {
+        "label": "Tiger",
+        "value": 52038
+      },
+      "52039": {
+        "label": "Simplici",
+        "value": 52039
+      },
+      "52045": {
+        "label": "Bertone",
+        "value": 52045
+      },
+      "52046": {
+        "label": "Li",
+        "value": 52046
+      },
+      "52050": {
+        "label": "BAW",
+        "value": 52050
+      },
+      "52054": {
+        "label": "Denza",
+        "value": 52054
+      },
+      "52055": {
+        "label": "Aerfal",
+        "value": 52055
+      },
+      "52058": {
+        "label": "Changan",
+        "value": 52058
+      },
+      "52060": {
+        "label": "Geely",
+        "value": 52060
+      },
+      "52061": {
+        "label": "Lee Group",
+        "value": 52061
+      },
+      "52064": {
+        "label": "Chamonix",
+        "value": 52064
+      },
+      "53": {
+        "label": "Oldsmobile",
+        "value": 53
+      },
+      "53182": {
+        "label": "DFM",
+        "value": 53182
+      },
+      "53185": {
+        "label": "firefly",
+        "value": 53185
+      },
+      "53191": {
+        "label": "Rimac",
+        "value": 53191
+      },
+      "53192": {
+        "label": "TYN-e",
+        "value": 53192
+      },
+      "53196": {
+        "label": "ARI",
+        "value": 53196
+      },
+      "53439": {
+        "label": "Linktour",
+        "value": 53439
+      },
+      "53440": {
+        "label": "Venucia",
+        "value": 53440
+      },
+      "53441": {
+        "label": "MHERO",
+        "value": 53441
+      },
+      "53446": {
+        "label": "Jetour",
+        "value": 53446
+      },
+      "53447": {
+        "label": "Devalliet",
+        "value": 53447
+      },
+      "53448": {
+        "label": "Bovensiepen",
+        "value": 53448
+      },
+      "53488": {
+        "label": "Lepas",
+        "value": 53488
+      },
+      "53494": {
+        "label": "Skyworth",
+        "value": 53494
+      },
+      "53495": {
+        "label": "Jinpeng",
+        "value": 53495
+      },
+      "53517": {
+        "label": "AION",
+        "value": 53517
+      },
+      "53518": {
+        "label": "Eli",
+        "value": 53518
+      },
+      "53519": {
+        "label": "KYBURZ",
+        "value": 53519
+      },
+      "54": {
+        "label": "Opel",
+        "value": 54
+      },
+      "55": {
+        "label": "Peugeot",
+        "value": 55
+      },
+      "56": {
+        "label": "Pontiac",
+        "value": 56
+      },
+      "57": {
+        "label": "Porsche",
+        "value": 57
+      },
+      "6": {
+        "label": "Alfa Romeo",
+        "value": 6
+      },
+      "60": {
+        "label": "Renault",
+        "value": 60
+      },
+      "61": {
+        "label": "Rolls-Royce",
+        "value": 61
+      },
+      "62": {
+        "label": "Rover",
+        "value": 62
+      },
+      "63": {
+        "label": "Saab",
+        "value": 63
+      },
+      "64": {
+        "label": "SEAT",
+        "value": 64
+      },
+      "65": {
+        "label": "Skoda",
+        "value": 65
+      },
+      "66": {
+        "label": "SsangYong",
+        "value": 66
+      },
+      "67": {
+        "label": "Subaru",
+        "value": 67
+      },
+      "68": {
+        "label": "Suzuki",
+        "value": 68
+      },
+      "70": {
+        "label": "Toyota",
+        "value": 70
+      },
+      "71": {
+        "label": "TVR",
+        "value": 71
+      },
+      "73": {
+        "label": "Volvo",
+        "value": 73
+      },
+      "74": {
+        "label": "Volkswagen",
+        "value": 74
+      },
+      "8": {
+        "label": "Aston Martin",
+        "value": 8
+      },
+      "9": {
+        "label": "Audi",
+        "value": 9
+      }
+    },
+    "makesSorted": [
+      {
+        "label": "9ff",
+        "value": 51539
+      },
+      {
+        "label": "Abarth",
+        "value": 16396
+      },
+      {
+        "label": "AC",
+        "value": 14979
+      },
+      {
+        "label": "ACM",
+        "value": 16429
+      },
+      {
+        "label": "Acura",
+        "value": 16356
+      },
+      {
+        "label": "Aerfal",
+        "value": 52055
+      },
+      {
+        "label": "AION",
+        "value": 53517
+      },
+      {
+        "label": "Aiways",
+        "value": 51872
+      },
+      {
+        "label": "Aixam",
+        "value": 16352
+      },
+      {
+        "label": "Alba Mobility",
+        "value": 51917
+      },
+      {
+        "label": "Alfa Romeo",
+        "value": 6
+      },
+      {
+        "label": "Alpina",
+        "value": 14
+      },
+      {
+        "label": "Alpine",
+        "value": 51796
+      },
+      {
+        "label": "Alvis",
+        "value": 52019
+      },
+      {
+        "label": "Amphicar",
+        "value": 51545
+      },
+      {
+        "label": "Angelelli Automobili",
+        "value": 51918
+      },
+      {
+        "label": "ARI",
+        "value": 53196
+      },
+      {
+        "label": "Ariel Motor",
+        "value": 16419
+      },
+      {
+        "label": "Artega",
+        "value": 16427
+      },
+      {
+        "label": "Aspark",
+        "value": 51948
+      },
+      {
+        "label": "Aspid",
+        "value": 16431
+      },
+      {
+        "label": "Aston Martin",
+        "value": 8
+      },
+      {
+        "label": "Audi",
+        "value": 9
+      },
+      {
+        "label": "Aurus",
+        "value": 51929
+      },
+      {
+        "label": "Austin",
+        "value": 15643
+      },
+      {
+        "label": "Austin-Healey",
+        "value": 51901
+      },
+      {
+        "label": "Autobianchi",
+        "value": 15644
+      },
+      {
+        "label": "BAIC",
+        "value": 51774
+      },
+      {
+        "label": "BAW",
+        "value": 52050
+      },
+      {
+        "label": "Bedford",
+        "value": 16400
+      },
+      {
+        "label": "Bellier",
+        "value": 16416
+      },
+      {
+        "label": "Bentley",
+        "value": 11
+      },
+      {
+        "label": "Bertone",
+        "value": 52045
+      },
+      {
+        "label": "Bestune",
+        "value": 52007
+      },
+      {
+        "label": "BMW",
+        "value": 13
+      },
+      {
+        "label": "Boldmen",
+        "value": 51900
+      },
+      {
+        "label": "Bolloré",
+        "value": 16418
+      },
+      {
+        "label": "Borgward",
+        "value": 16424
+      },
+      {
+        "label": "Bovensiepen",
+        "value": 53448
+      },
+      {
+        "label": "Brilliance",
+        "value": 16367
+      },
+      {
+        "label": "Bristol",
+        "value": 51895
+      },
+      {
+        "label": "Brute",
+        "value": 51986
+      },
+      {
+        "label": "Bugatti",
+        "value": 15
+      },
+      {
+        "label": "Buick",
+        "value": 16
+      },
+      {
+        "label": "BYD",
+        "value": 16379
+      },
+      {
+        "label": "Cadillac",
+        "value": 17
+      },
+      {
+        "label": "Caravans-Wohnm",
+        "value": 15672
+      },
+      {
+        "label": "Carver",
+        "value": 51912
+      },
+      {
+        "label": "Casalini",
+        "value": 16407
+      },
+      {
+        "label": "Caterham",
+        "value": 16335
+      },
+      {
+        "label": "Cenntro",
+        "value": 51936
+      },
+      {
+        "label": "Chamonix",
+        "value": 52064
+      },
+      {
+        "label": "Changan",
+        "value": 52058
+      },
+      {
+        "label": "Changhe",
+        "value": 16401
+      },
+      {
+        "label": "Chatenet",
+        "value": 16357
+      },
+      {
+        "label": "Chery",
+        "value": 16384
+      },
+      {
+        "label": "Chevrolet",
+        "value": 19
+      },
+      {
+        "label": "Chrysler",
+        "value": 20
+      },
+      {
+        "label": "Cirelli",
+        "value": 51971
+      },
+      {
+        "label": "Citroën",
+        "value": 21
+      },
+      {
+        "label": "CityEL",
+        "value": 16411
+      },
+      {
+        "label": "Corvette",
+        "value": 16380
+      },
+      {
+        "label": "CUPRA",
+        "value": 51802
+      },
+      {
+        "label": "Dacia",
+        "value": 16360
+      },
+      {
+        "label": "Daewoo",
+        "value": 22
+      },
+      {
+        "label": "DAF",
+        "value": 16333
+      },
+      {
+        "label": "Daihatsu",
+        "value": 23
+      },
+      {
+        "label": "Daimler",
+        "value": 16397
+      },
+      {
+        "label": "Dallara",
+        "value": 51947
+      },
+      {
+        "label": "Dangel",
+        "value": 16434
+      },
+      {
+        "label": "De la Chapelle",
+        "value": 16423
+      },
+      {
+        "label": "De Tomaso",
+        "value": 51779
+      },
+      {
+        "label": "Delorean",
+        "value": 51859
+      },
+      {
+        "label": "Denza",
+        "value": 52054
+      },
+      {
+        "label": "Devalliet",
+        "value": 53447
+      },
+      {
+        "label": "Devinci Cars",
+        "value": 51920
+      },
+      {
+        "label": "DFM",
+        "value": 53182
+      },
+      {
+        "label": "DFSK",
+        "value": 51773
+      },
+      {
+        "label": "Dodge",
+        "value": 2152
+      },
+      {
+        "label": "Dongfeng",
+        "value": 52016
+      },
+      {
+        "label": "Donkervoort",
+        "value": 16339
+      },
+      {
+        "label": "DR Automobiles",
+        "value": 16383
+      },
+      {
+        "label": "DS Automobiles",
+        "value": 16415
+      },
+      {
+        "label": "Dutton",
+        "value": 51552
+      },
+      {
+        "label": "e.GO",
+        "value": 51794
+      },
+      {
+        "label": "Ebro",
+        "value": 52008
+      },
+      {
+        "label": "Econelo",
+        "value": 51835
+      },
+      {
+        "label": "Edran",
+        "value": 51905
+      },
+      {
+        "label": "Elaris",
+        "value": 51880
+      },
+      {
+        "label": "Eli",
+        "value": 53518
+      },
+      {
+        "label": "Embuggy",
+        "value": 51874
+      },
+      {
+        "label": "EMC",
+        "value": 51924
+      },
+      {
+        "label": "Estrima",
+        "value": 16436
+      },
+      {
+        "label": "Evetta",
+        "value": 51919
+      },
+      {
+        "label": "EVO",
+        "value": 51831
+      },
+      {
+        "label": "Farizon",
+        "value": 52033
+      },
+      {
+        "label": "Ferrari",
+        "value": 27
+      },
+      {
+        "label": "Fiat",
+        "value": 28
+      },
+      {
+        "label": "firefly",
+        "value": 53185
+      },
+      {
+        "label": "Fisker",
+        "value": 51543
+      },
+      {
+        "label": "Ford",
+        "value": 29
+      },
+      {
+        "label": "Forthing",
+        "value": 51987
+      },
+      {
+        "label": "Foton",
+        "value": 51973
+      },
+      {
+        "label": "Gac Gonow",
+        "value": 51542
+      },
+      {
+        "label": "Galloper",
+        "value": 16337
+      },
+      {
+        "label": "Gappy",
+        "value": 51907
+      },
+      {
+        "label": "GAZ",
+        "value": 16386
+      },
+      {
+        "label": "Geely",
+        "value": 52060
+      },
+      {
+        "label": "GEM",
+        "value": 16403
+      },
+      {
+        "label": "GEMBALLA",
+        "value": 51540
+      },
+      {
+        "label": "Genesis",
+        "value": 51885
+      },
+      {
+        "label": "Giana",
+        "value": 51837
+      },
+      {
+        "label": "Gillet",
+        "value": 51791
+      },
+      {
+        "label": "Giotti Victoria",
+        "value": 16421
+      },
+      {
+        "label": "GMC",
+        "value": 2153
+      },
+      {
+        "label": "Goupil",
+        "value": 51813
+      },
+      {
+        "label": "Great Wall",
+        "value": 16382
+      },
+      {
+        "label": "Grecav",
+        "value": 16409
+      },
+      {
+        "label": "GTA",
+        "value": 51926
+      },
+      {
+        "label": "GWM",
+        "value": 51981
+      },
+      {
+        "label": "Haima",
+        "value": 51512
+      },
+      {
+        "label": "Hamann",
+        "value": 51534
+      },
+      {
+        "label": "Haval",
+        "value": 51816
+      },
+      {
+        "label": "Hiphi",
+        "value": 51977
+      },
+      {
+        "label": "Holden",
+        "value": 51881
+      },
+      {
+        "label": "Honda",
+        "value": 31
+      },
+      {
+        "label": "Hongqi",
+        "value": 51988
+      },
+      {
+        "label": "HUMMER",
+        "value": 15674
+      },
+      {
+        "label": "Hurtan",
+        "value": 51767
+      },
+      {
+        "label": "Hyundai",
+        "value": 33
+      },
+      {
+        "label": "ICH-X",
+        "value": 51992
+      },
+      {
+        "label": "Ineos",
+        "value": 51925
+      },
+      {
+        "label": "Infiniti",
+        "value": 16355
+      },
+      {
+        "label": "Innocenti",
+        "value": 15629
+      },
+      {
+        "label": "Invicta",
+        "value": 52006
+      },
+      {
+        "label": "Iso Rivolta",
+        "value": 16402
+      },
+      {
+        "label": "Isuzu",
+        "value": 35
+      },
+      {
+        "label": "Iveco",
+        "value": 14882
+      },
+      {
+        "label": "IZH",
+        "value": 16387
+      },
+      {
+        "label": "JAC",
+        "value": 51849
+      },
+      {
+        "label": "Jaecoo",
+        "value": 51999
+      },
+      {
+        "label": "Jaguar",
+        "value": 37
+      },
+      {
+        "label": "Jeep",
+        "value": 38
+      },
+      {
+        "label": "Jensen",
+        "value": 51910
+      },
+      {
+        "label": "Jetour",
+        "value": 53446
+      },
+      {
+        "label": "Jinpeng",
+        "value": 53495
+      },
+      {
+        "label": "Karma",
+        "value": 51875
+      },
+      {
+        "label": "KGM",
+        "value": 51975
+      },
+      {
+        "label": "Kia",
+        "value": 39
+      },
+      {
+        "label": "Koenigsegg",
+        "value": 51781
+      },
+      {
+        "label": "KTM",
+        "value": 50060
+      },
+      {
+        "label": "KYBURZ",
+        "value": 53519
+      },
+      {
+        "label": "Lada",
+        "value": 40
+      },
+      {
+        "label": "Lamborghini",
+        "value": 41
+      },
+      {
+        "label": "Lancia",
+        "value": 42
+      },
+      {
+        "label": "Land Rover",
+        "value": 15641
+      },
+      {
+        "label": "LDV",
+        "value": 16426
+      },
+      {
+        "label": "Leapmotor",
+        "value": 52000
+      },
+      {
+        "label": "Lee Group",
+        "value": 52061
+      },
+      {
+        "label": "Lepas",
+        "value": 53488
+      },
+      {
+        "label": "LEVC",
+        "value": 51854
+      },
+      {
+        "label": "Lexus",
+        "value": 43
+      },
+      {
+        "label": "Li",
+        "value": 52046
+      },
+      {
+        "label": "Lifan",
+        "value": 16393
+      },
+      {
+        "label": "Ligier",
+        "value": 16353
+      },
+      {
+        "label": "Lincoln",
+        "value": 14890
+      },
+      {
+        "label": "Linktour",
+        "value": 53439
+      },
+      {
+        "label": "Linzda",
+        "value": 51883
+      },
+      {
+        "label": "Livan",
+        "value": 52003
+      },
+      {
+        "label": "Lorinser",
+        "value": 51908
+      },
+      {
+        "label": "Lotus",
+        "value": 44
+      },
+      {
+        "label": "Lucid",
+        "value": 51921
+      },
+      {
+        "label": "Lynk & Co",
+        "value": 51914
+      },
+      {
+        "label": "Mahindra",
+        "value": 16359
+      },
+      {
+        "label": "MAN",
+        "value": 51780
+      },
+      {
+        "label": "Mansory",
+        "value": 16435
+      },
+      {
+        "label": "Martin",
+        "value": 51906
+      },
+      {
+        "label": "Martin Motors",
+        "value": 16410
+      },
+      {
+        "label": "Maserati",
+        "value": 45
+      },
+      {
+        "label": "Matra",
+        "value": 51955
+      },
+      {
+        "label": "Maxus",
+        "value": 51803
+      },
+      {
+        "label": "Maybach",
+        "value": 16348
+      },
+      {
+        "label": "Mazda",
+        "value": 46
+      },
+      {
+        "label": "McLaren",
+        "value": 51519
+      },
+      {
+        "label": "Mega",
+        "value": 51902
+      },
+      {
+        "label": "Melex",
+        "value": 16399
+      },
+      {
+        "label": "Mercedes-Benz",
+        "value": 47
+      },
+      {
+        "label": "Mercury",
+        "value": 51834
+      },
+      {
+        "label": "MG",
+        "value": 48
+      },
+      {
+        "label": "MHERO",
+        "value": 53441
+      },
+      {
+        "label": "Micro",
+        "value": 51965
+      },
+      {
+        "label": "Microcar",
+        "value": 16361
+      },
+      {
+        "label": "Militem",
+        "value": 51897
+      },
+      {
+        "label": "Minari",
+        "value": 51903
+      },
+      {
+        "label": "Minauto",
+        "value": 51766
+      },
+      {
+        "label": "MINI",
+        "value": 16338
+      },
+      {
+        "label": "Mitsubishi",
+        "value": 50
+      },
+      {
+        "label": "Mitsuoka",
+        "value": 51782
+      },
+      {
+        "label": "Mobilize",
+        "value": 52004
+      },
+      {
+        "label": "Morgan",
+        "value": 51
+      },
+      {
+        "label": "Moskvich",
+        "value": 16388
+      },
+      {
+        "label": "MP Lafer",
+        "value": 51554
+      },
+      {
+        "label": "MPM Motors",
+        "value": 51788
+      },
+      {
+        "label": "NIO",
+        "value": 51928
+      },
+      {
+        "label": "Nissan",
+        "value": 52
+      },
+      {
+        "label": "NSU",
+        "value": 50111
+      },
+      {
+        "label": "Oldsmobile",
+        "value": 53
+      },
+      {
+        "label": "Oldtimer",
+        "value": 15670
+      },
+      {
+        "label": "Omoda",
+        "value": 51991
+      },
+      {
+        "label": "Opel",
+        "value": 54
+      },
+      {
+        "label": "Ora",
+        "value": 51934
+      },
+      {
+        "label": "Pagani",
+        "value": 16341
+      },
+      {
+        "label": "Panther Westwinds",
+        "value": 51553
+      },
+      {
+        "label": "Peugeot",
+        "value": 55
+      },
+      {
+        "label": "PGO",
+        "value": 50083
+      },
+      {
+        "label": "Piaggio",
+        "value": 16350
+      },
+      {
+        "label": "Plymouth",
+        "value": 51770
+      },
+      {
+        "label": "Polestar",
+        "value": 51817
+      },
+      {
+        "label": "Pontiac",
+        "value": 56
+      },
+      {
+        "label": "Porsche",
+        "value": 57
+      },
+      {
+        "label": "Proton",
+        "value": 15636
+      },
+      {
+        "label": "Puch",
+        "value": 15646
+      },
+      {
+        "label": "RAM",
+        "value": 51793
+      },
+      {
+        "label": "Regis",
+        "value": 51812
+      },
+      {
+        "label": "Reliant",
+        "value": 16398
+      },
+      {
+        "label": "Renault",
+        "value": 60
+      },
+      {
+        "label": "Rimac",
+        "value": 53191
+      },
+      {
+        "label": "Rivian",
+        "value": 52013
+      },
+      {
+        "label": "Rolls-Royce",
+        "value": 61
+      },
+      {
+        "label": "Rover",
+        "value": 62
+      },
+      {
+        "label": "Ruf",
+        "value": 51536
+      },
+      {
+        "label": "Saab",
+        "value": 63
+      },
+      {
+        "label": "Santana",
+        "value": 16369
+      },
+      {
+        "label": "SEAT",
+        "value": 64
+      },
+      {
+        "label": "Segway",
+        "value": 51866
+      },
+      {
+        "label": "Selvo",
+        "value": 51839
+      },
+      {
+        "label": "Seres",
+        "value": 51861
+      },
+      {
+        "label": "Sevic",
+        "value": 51827
+      },
+      {
+        "label": "SGS",
+        "value": 51913
+      },
+      {
+        "label": "Shelby",
+        "value": 51896
+      },
+      {
+        "label": "Shuanghuan",
+        "value": 51800
+      },
+      {
+        "label": "Silence",
+        "value": 51853
+      },
+      {
+        "label": "Simplici",
+        "value": 52039
+      },
+      {
+        "label": "Singer",
+        "value": 51909
+      },
+      {
+        "label": "Skoda",
+        "value": 65
+      },
+      {
+        "label": "Skywell",
+        "value": 51959
+      },
+      {
+        "label": "Skyworth",
+        "value": 53494
+      },
+      {
+        "label": "smart",
+        "value": 15525
+      },
+      {
+        "label": "Sonstige",
+        "value": 16328
+      },
+      {
+        "label": "SpeedArt",
+        "value": 51538
+      },
+      {
+        "label": "Sportequipe",
+        "value": 51949
+      },
+      {
+        "label": "Spyker",
+        "value": 16377
+      },
+      {
+        "label": "SsangYong",
+        "value": 66
+      },
+      {
+        "label": "Stormborn",
+        "value": 51974
+      },
+      {
+        "label": "StreetScooter",
+        "value": 51795
+      },
+      {
+        "label": "Studebaker",
+        "value": 51833
+      },
+      {
+        "label": "Subaru",
+        "value": 67
+      },
+      {
+        "label": "Sunbeam",
+        "value": 51748
+      },
+      {
+        "label": "Suzuki",
+        "value": 68
+      },
+      {
+        "label": "SWM",
+        "value": 51749
+      },
+      {
+        "label": "Talbot",
+        "value": 51551
+      },
+      {
+        "label": "Tasso",
+        "value": 16404
+      },
+      {
+        "label": "Tata",
+        "value": 16327
+      },
+      {
+        "label": "Tazzari EV",
+        "value": 51557
+      },
+      {
+        "label": "TECHART",
+        "value": 51535
+      },
+      {
+        "label": "Tesla",
+        "value": 51520
+      },
+      {
+        "label": "Tiger",
+        "value": 52038
+      },
+      {
+        "label": "Togg",
+        "value": 51950
+      },
+      {
+        "label": "Town Life",
+        "value": 16420
+      },
+      {
+        "label": "Toyota",
+        "value": 70
+      },
+      {
+        "label": "Trabant",
+        "value": 15633
+      },
+      {
+        "label": "Trailer-Anhänger",
+        "value": 16326
+      },
+      {
+        "label": "Triumph",
+        "value": 2120
+      },
+      {
+        "label": "Trucks-Lkw",
+        "value": 16253
+      },
+      {
+        "label": "TVR",
+        "value": 71
+      },
+      {
+        "label": "TYN-e",
+        "value": 53192
+      },
+      {
+        "label": "UAZ",
+        "value": 16389
+      },
+      {
+        "label": "Vanden Plas",
+        "value": 51836
+      },
+      {
+        "label": "Vanderhall",
+        "value": 51809
+      },
+      {
+        "label": "VAZ",
+        "value": 16385
+      },
+      {
+        "label": "VEM",
+        "value": 16422
+      },
+      {
+        "label": "Venucia",
+        "value": 53440
+      },
+      {
+        "label": "VinFast",
+        "value": 51915
+      },
+      {
+        "label": "Volkswagen",
+        "value": 74
+      },
+      {
+        "label": "Volvo",
+        "value": 73
+      },
+      {
+        "label": "Voyah",
+        "value": 51993
+      },
+      {
+        "label": "Wartburg",
+        "value": 16336
+      },
+      {
+        "label": "Weltmeister",
+        "value": 51873
+      },
+      {
+        "label": "Wenckstern",
+        "value": 51852
+      },
+      {
+        "label": "Westfield",
+        "value": 51513
+      },
+      {
+        "label": "Wey",
+        "value": 51935
+      },
+      {
+        "label": "Wiesmann",
+        "value": 16351
+      },
+      {
+        "label": "XBus",
+        "value": 51869
+      },
+      {
+        "label": "XEV",
+        "value": 51860
+      },
+      {
+        "label": "Xiaomi",
+        "value": 52031
+      },
+      {
+        "label": "Xpeng",
+        "value": 51940
+      },
+      {
+        "label": "Zastava",
+        "value": 16408
+      },
+      {
+        "label": "ZAZ",
+        "value": 16394
+      },
+      {
+        "label": "Zeekr",
+        "value": 51964
+      },
+      {
+        "label": "Zhidou",
+        "value": 51798
+      },
+      {
+        "label": "Zotye",
+        "value": 51807
+      }
+    ],
+    "mileageFrom": [
+      {
+        "label": "2.500",
+        "value": 2500
+      },
+      {
+        "label": "5.000",
+        "value": 5000
+      },
+      {
+        "label": "10.000",
+        "value": 10000
+      },
+      {
+        "label": "20.000",
+        "value": 20000
+      },
+      {
+        "label": "30.000",
+        "value": 30000
+      },
+      {
+        "label": "40.000",
+        "value": 40000
+      },
+      {
+        "label": "50.000",
+        "value": 50000
+      },
+      {
+        "label": "60.000",
+        "value": 60000
+      },
+      {
+        "label": "70.000",
+        "value": 70000
+      },
+      {
+        "label": "80.000",
+        "value": 80000
+      },
+      {
+        "label": "90.000",
+        "value": 90000
+      },
+      {
+        "label": "100.000",
+        "value": 100000
+      },
+      {
+        "label": "125.000",
+        "value": 125000
+      },
+      {
+        "label": "150.000",
+        "value": 150000
+      },
+      {
+        "label": "175.000",
+        "value": 175000
+      },
+      {
+        "label": "200.000",
+        "value": 200000
+      }
+    ],
+    "mileageTo": [
+      {
+        "label": "2.500",
+        "value": 2500
+      },
+      {
+        "label": "5.000",
+        "value": 5000
+      },
+      {
+        "label": "10.000",
+        "value": 10000
+      },
+      {
+        "label": "20.000",
+        "value": 20000
+      },
+      {
+        "label": "30.000",
+        "value": 30000
+      },
+      {
+        "label": "40.000",
+        "value": 40000
+      },
+      {
+        "label": "50.000",
+        "value": 50000
+      },
+      {
+        "label": "60.000",
+        "value": 60000
+      },
+      {
+        "label": "70.000",
+        "value": 70000
+      },
+      {
+        "label": "80.000",
+        "value": 80000
+      },
+      {
+        "label": "90.000",
+        "value": 90000
+      },
+      {
+        "label": "100.000",
+        "value": 100000
+      },
+      {
+        "label": "125.000",
+        "value": 125000
+      },
+      {
+        "label": "150.000",
+        "value": 150000
+      },
+      {
+        "label": "175.000",
+        "value": 175000
+      },
+      {
+        "label": "200.000",
+        "value": 200000
+      }
+    ],
+    "modelGenerations": {},
+    "modelGroupLabels": {},
+    "modelGroups": {
+      "13": [
+        {
+          "label": "1er",
+          "makeId": 13,
+          "value": 100037
+        },
+        {
+          "label": "2er",
+          "makeId": 13,
+          "value": 100098
+        },
+        {
+          "label": "2002",
+          "makeId": 13,
+          "value": 2163
+        },
+        {
+          "label": "3er",
+          "makeId": 13,
+          "value": 100038
+        },
+        {
+          "label": "4er",
+          "makeId": 13,
+          "value": 100097
+        },
+        {
+          "label": "5er",
+          "makeId": 13,
+          "value": 100039
+        },
+        {
+          "label": "6er",
+          "makeId": 13,
+          "value": 100040
+        },
+        {
+          "label": "7er",
+          "makeId": 13,
+          "value": 100041
+        },
+        {
+          "label": "8er",
+          "makeId": 13,
+          "value": 100042
+        },
+        {
+          "label": "i3",
+          "makeId": 13,
+          "value": 20319
+        },
+        {
+          "label": "i4",
+          "makeId": 13,
+          "value": 75941
+        },
+        {
+          "label": "i5",
+          "makeId": 13,
+          "value": 76505
+        },
+        {
+          "label": "i7",
+          "makeId": 13,
+          "value": 76318
+        },
+        {
+          "label": "i8",
+          "makeId": 13,
+          "value": 20320
+        },
+        {
+          "label": "iX",
+          "makeId": 13,
+          "value": 75942
+        },
+        {
+          "label": "iX1",
+          "makeId": 13,
+          "value": 76324
+        },
+        {
+          "label": "iX2",
+          "makeId": 13,
+          "value": 76601
+        },
+        {
+          "label": "iX3",
+          "makeId": 13,
+          "value": 75603
+        },
+        {
+          "label": "iX4",
+          "makeId": 13,
+          "value": 203344
+        },
+        {
+          "label": "iX5",
+          "makeId": 13,
+          "value": 203345
+        },
+        {
+          "label": "M2",
+          "makeId": 13,
+          "value": 202606
+        },
+        {
+          "label": "M3",
+          "makeId": 13,
+          "value": 202607
+        },
+        {
+          "label": "M4",
+          "makeId": 13,
+          "value": 202608
+        },
+        {
+          "label": "M5",
+          "makeId": 13,
+          "value": 202609
+        },
+        {
+          "label": "M6",
+          "makeId": 13,
+          "value": 202684
+        },
+        {
+          "label": "M8",
+          "makeId": 13,
+          "value": 202610
+        },
+        {
+          "label": "Sonstige",
+          "makeId": 13,
+          "value": 21073
+        },
+        {
+          "label": "X1",
+          "makeId": 13,
+          "value": 19242
+        },
+        {
+          "label": "X2",
+          "makeId": 13,
+          "value": 74769
+        },
+        {
+          "label": "X3",
+          "makeId": 13,
+          "value": 18387
+        },
+        {
+          "label": "X4",
+          "makeId": 13,
+          "value": 20364
+        },
+        {
+          "label": "X5",
+          "makeId": 13,
+          "value": 16406
+        },
+        {
+          "label": "X6",
+          "makeId": 13,
+          "value": 19110
+        },
+        {
+          "label": "X7",
+          "makeId": 13,
+          "value": 75189
+        },
+        {
+          "label": "XM",
+          "makeId": 13,
+          "value": 76372
+        },
+        {
+          "label": "Z1",
+          "makeId": 13,
+          "value": 1666
+        },
+        {
+          "label": "Z3",
+          "makeId": 13,
+          "value": 1665
+        },
+        {
+          "label": "Z4",
+          "makeId": 13,
+          "value": 18308
+        },
+        {
+          "label": "Z8",
+          "makeId": 13,
+          "value": 16402
+        }
+      ]
+    },
+    "modelLabels": {},
+    "modelLineLabels": {},
+    "modelLines": {
+      "13": [
+        {
+          "id": 37,
+          "label": "1er (alle)",
+          "makeId": 13,
+          "name": "1-Series",
+          "vehicleTypeId": "C"
+        },
+        {
+          "id": 38,
+          "label": "3er (alle)",
+          "makeId": 13,
+          "name": "3-Series",
+          "vehicleTypeId": "C"
+        },
+        {
+          "id": 39,
+          "label": "5er (alle)",
+          "makeId": 13,
+          "name": "5-Series",
+          "vehicleTypeId": "C"
+        },
+        {
+          "id": 40,
+          "label": "6er (alle)",
+          "makeId": 13,
+          "name": "6-Series",
+          "vehicleTypeId": "C"
+        },
+        {
+          "id": 41,
+          "label": "7er (alle)",
+          "makeId": 13,
+          "name": "7-Series",
+          "vehicleTypeId": "C"
+        },
+        {
+          "id": 42,
+          "label": "8er (alle)",
+          "makeId": 13,
+          "name": "8-Series",
+          "vehicleTypeId": "C"
+        },
+        {
+          "id": 43,
+          "label": "M-Reihe (alle)",
+          "makeId": 13,
+          "name": "M-Series",
+          "vehicleTypeId": "C"
+        },
+        {
+          "id": 44,
+          "label": "X-Klasse (alle)",
+          "makeId": 13,
+          "name": "X-Series",
+          "vehicleTypeId": "C"
+        },
+        {
+          "id": 45,
+          "label": "Z-Reihe (alle)",
+          "makeId": 13,
+          "name": "Z-Series",
+          "vehicleTypeId": "C"
+        },
+        {
+          "id": 97,
+          "label": "4er (alle)",
+          "makeId": 13,
+          "name": "4-Series",
+          "vehicleTypeId": "C"
+        },
+        {
+          "id": 98,
+          "label": "2er (alle)",
+          "makeId": 13,
+          "name": "2-Series",
+          "vehicleTypeId": "C"
+        }
+      ]
+    },
+    "modelVariants": {},
+    "modelYearFrom": [
+      2027,
+      2026,
+      2025,
+      2024,
+      2023,
+      2022,
+      2021,
+      2020,
+      2019,
+      2018,
+      2017,
+      2016,
+      2015,
+      2014,
+      2013,
+      2012,
+      2011,
+      2010,
+      2009,
+      2008,
+      2007,
+      2006,
+      2005,
+      2004,
+      2003,
+      2002,
+      2001,
+      2000,
+      1999,
+      1998,
+      1997,
+      1996,
+      1995,
+      1994,
+      1993,
+      1992,
+      1991,
+      1990,
+      1989,
+      1988,
+      1987,
+      1986,
+      1985,
+      1984,
+      1983,
+      1982,
+      1981,
+      1980,
+      1979,
+      1978,
+      1977,
+      1976,
+      1975,
+      1974,
+      1973,
+      1972,
+      1971,
+      1970,
+      1969,
+      1968,
+      1967,
+      1966,
+      1965,
+      1964,
+      1963,
+      1962,
+      1961,
+      1960,
+      1959,
+      1958,
+      1957,
+      1956,
+      1955,
+      1954,
+      1953,
+      1952,
+      1951,
+      1950,
+      1949,
+      1948,
+      1947,
+      1946,
+      1945,
+      1944,
+      1943,
+      1942,
+      1941,
+      1940,
+      1939,
+      1938,
+      1937,
+      1936,
+      1935,
+      1934,
+      1933,
+      1932,
+      1931,
+      1930,
+      1929,
+      1928,
+      1927,
+      1926,
+      1925,
+      1924,
+      1923,
+      1922,
+      1921,
+      1920,
+      1919,
+      1918,
+      1917,
+      1916,
+      1915,
+      1914,
+      1913,
+      1912,
+      1911,
+      1910,
+      1909,
+      1908,
+      1907,
+      1906,
+      1905,
+      1904,
+      1903,
+      1902,
+      1901,
+      1900
+    ],
+    "modelYearTo": [
+      2027,
+      2026,
+      2025,
+      2024,
+      2023,
+      2022,
+      2021,
+      2020,
+      2019,
+      2018,
+      2017,
+      2016,
+      2015,
+      2014,
+      2013,
+      2012,
+      2011,
+      2010,
+      2009,
+      2008,
+      2007,
+      2006,
+      2005,
+      2004,
+      2003,
+      2002,
+      2001,
+      2000,
+      1999,
+      1998,
+      1997,
+      1996,
+      1995,
+      1994,
+      1993,
+      1992,
+      1991,
+      1990,
+      1989,
+      1988,
+      1987,
+      1986,
+      1985,
+      1984,
+      1983,
+      1982,
+      1981,
+      1980,
+      1979,
+      1978,
+      1977,
+      1976,
+      1975,
+      1974,
+      1973,
+      1972,
+      1971,
+      1970,
+      1969,
+      1968,
+      1967,
+      1966,
+      1965,
+      1964,
+      1963,
+      1962,
+      1961,
+      1960,
+      1959,
+      1958,
+      1957,
+      1956,
+      1955,
+      1954,
+      1953,
+      1952,
+      1951,
+      1950,
+      1949,
+      1948,
+      1947,
+      1946,
+      1945,
+      1944,
+      1943,
+      1942,
+      1941,
+      1940,
+      1939,
+      1938,
+      1937,
+      1936,
+      1935,
+      1934,
+      1933,
+      1932,
+      1931,
+      1930,
+      1929,
+      1928,
+      1927,
+      1926,
+      1925,
+      1924,
+      1923,
+      1922,
+      1921,
+      1920,
+      1919,
+      1918,
+      1917,
+      1916,
+      1915,
+      1914,
+      1913,
+      1912,
+      1911,
+      1910,
+      1909,
+      1908,
+      1907,
+      1906,
+      1905,
+      1904,
+      1903,
+      1902,
+      1901,
+      1900
+    ],
+    "models": {
+      "13": [
+        {
+          "label": "316",
+          "makeId": 13,
+          "modelLineId": 38,
+          "value": 1639
+        },
+        {
+          "label": "318",
+          "makeId": 13,
+          "modelLineId": 38,
+          "value": 1640
+        },
+        {
+          "label": "320",
+          "makeId": 13,
+          "modelLineId": 38,
+          "value": 1641
+        },
+        {
+          "label": "323",
+          "makeId": 13,
+          "modelLineId": 38,
+          "value": 1642
+        },
+        {
+          "label": "324",
+          "makeId": 13,
+          "modelLineId": 38,
+          "value": 1643
+        },
+        {
+          "label": "325",
+          "makeId": 13,
+          "modelLineId": 38,
+          "value": 1644
+        },
+        {
+          "label": "328",
+          "makeId": 13,
+          "modelLineId": 38,
+          "value": 1645
+        },
+        {
+          "label": "M3",
+          "makeId": 13,
+          "modelLineId": 43,
+          "value": 1646
+        },
+        {
+          "label": "518",
+          "makeId": 13,
+          "modelLineId": 39,
+          "value": 1647
+        },
+        {
+          "label": "520",
+          "makeId": 13,
+          "modelLineId": 39,
+          "value": 1648
+        },
+        {
+          "label": "523",
+          "makeId": 13,
+          "modelLineId": 39,
+          "value": 1649
+        },
+        {
+          "label": "524",
+          "makeId": 13,
+          "modelLineId": 39,
+          "value": 1650
+        },
+        {
+          "label": "525",
+          "makeId": 13,
+          "modelLineId": 39,
+          "value": 1651
+        },
+        {
+          "label": "530",
+          "makeId": 13,
+          "modelLineId": 39,
+          "value": 1652
+        },
+        {
+          "label": "535",
+          "makeId": 13,
+          "modelLineId": 39,
+          "value": 1653
+        },
+        {
+          "label": "540",
+          "makeId": 13,
+          "modelLineId": 39,
+          "value": 1654
+        },
+        {
+          "label": "M5",
+          "makeId": 13,
+          "modelLineId": 43,
+          "value": 1655
+        },
+        {
+          "label": "635",
+          "makeId": 13,
+          "modelLineId": 40,
+          "value": 1656
+        },
+        {
+          "label": "725",
+          "makeId": 13,
+          "modelLineId": 41,
+          "value": 1657
+        },
+        {
+          "label": "728",
+          "makeId": 13,
+          "modelLineId": 41,
+          "value": 1658
+        },
+        {
+          "label": "730",
+          "makeId": 13,
+          "modelLineId": 41,
+          "value": 1659
+        },
+        {
+          "label": "735",
+          "makeId": 13,
+          "modelLineId": 41,
+          "value": 1660
+        },
+        {
+          "label": "740",
+          "makeId": 13,
+          "modelLineId": 41,
+          "value": 1661
+        },
+        {
+          "label": "750",
+          "makeId": 13,
+          "modelLineId": 41,
+          "value": 1662
+        },
+        {
+          "label": "840",
+          "makeId": 13,
+          "modelLineId": 42,
+          "value": 1663
+        },
+        {
+          "label": "850",
+          "makeId": 13,
+          "modelLineId": 42,
+          "value": 1664
+        },
+        {
+          "label": "Z3",
+          "makeId": 13,
+          "modelLineId": 45,
+          "value": 1665
+        },
+        {
+          "label": "Z1",
+          "makeId": 13,
+          "modelLineId": 45,
+          "value": 1666
+        },
+        {
+          "label": "M1",
+          "makeId": 13,
+          "modelLineId": 43,
+          "value": 1667
+        },
+        {
+          "label": "528",
+          "makeId": 13,
+          "modelLineId": 39,
+          "value": 2145
+        },
+        {
+          "label": "2002",
+          "makeId": 13,
+          "modelLineId": null,
+          "value": 2163
+        },
+        {
+          "label": "330",
+          "makeId": 13,
+          "modelLineId": 38,
+          "value": 15779
+        },
+        {
+          "label": "628",
+          "makeId": 13,
+          "modelLineId": 40,
+          "value": 15780
+        },
+        {
+          "label": "732",
+          "makeId": 13,
+          "modelLineId": 41,
+          "value": 15953
+        },
+        {
+          "label": "Z8",
+          "makeId": 13,
+          "modelLineId": 45,
+          "value": 16402
+        },
+        {
+          "label": "X5",
+          "makeId": 13,
+          "modelLineId": 44,
+          "value": 16406
+        },
+        {
+          "label": "633",
+          "makeId": 13,
+          "modelLineId": 40,
+          "value": 16436
+        },
+        {
+          "label": "315",
+          "makeId": 13,
+          "modelLineId": 38,
+          "value": 16558
+        },
+        {
+          "label": "745",
+          "makeId": 13,
+          "modelLineId": 41,
+          "value": 16598
+        },
+        {
+          "label": "Z4",
+          "makeId": 13,
+          "modelLineId": 45,
+          "value": 18308
+        },
+        {
+          "label": "760",
+          "makeId": 13,
+          "modelLineId": 41,
+          "value": 18327
+        },
+        {
+          "label": "545",
+          "makeId": 13,
+          "modelLineId": 39,
+          "value": 18383
+        },
+        {
+          "label": "X3",
+          "makeId": 13,
+          "modelLineId": 44,
+          "value": 18387
+        },
+        {
+          "label": "645",
+          "makeId": 13,
+          "modelLineId": 40,
+          "value": 18400
+        },
+        {
+          "label": "116",
+          "makeId": 13,
+          "modelLineId": 37,
+          "value": 18480
+        },
+        {
+          "label": "118",
+          "makeId": 13,
+          "modelLineId": 37,
+          "value": 18481
+        },
+        {
+          "label": "120",
+          "makeId": 13,
+          "modelLineId": 37,
+          "value": 18482
+        },
+        {
+          "label": "630",
+          "makeId": 13,
+          "modelLineId": 40,
+          "value": 18491
+        },
+        {
+          "label": "M6",
+          "makeId": 13,
+          "modelLineId": 43,
+          "value": 18577
+        },
+        {
+          "label": "130",
+          "makeId": 13,
+          "modelLineId": 37,
+          "value": 18588
+        },
+        {
+          "label": "650",
+          "makeId": 13,
+          "modelLineId": 40,
+          "value": 18709
+        },
+        {
+          "label": "550",
+          "makeId": 13,
+          "modelLineId": 39,
+          "value": 18710
+        },
+        {
+          "label": "335",
+          "makeId": 13,
+          "modelLineId": 38,
+          "value": 18805
+        },
+        {
+          "label": "123",
+          "makeId": 13,
+          "modelLineId": 37,
+          "value": 19078
+        },
+        {
+          "label": "135",
+          "makeId": 13,
+          "modelLineId": 37,
+          "value": 19079
+        },
+        {
+          "label": "125",
+          "makeId": 13,
+          "modelLineId": 37,
+          "value": 19084
+        },
+        {
+          "label": "X6",
+          "makeId": 13,
+          "modelLineId": 44,
+          "value": 19110
+        },
+        {
+          "label": "X1",
+          "makeId": 13,
+          "modelLineId": 44,
+          "value": 19242
+        },
+        {
+          "label": "Active Hybrid 7",
+          "makeId": 13,
+          "modelLineId": 41,
+          "value": 19541
+        },
+        {
+          "label": "Z4 M",
+          "makeId": 13,
+          "modelLineId": 45,
+          "value": 19617
+        },
+        {
+          "label": "640",
+          "makeId": 13,
+          "modelLineId": 40,
+          "value": 19714
+        },
+        {
+          "label": "1er M Coupé",
+          "makeId": 13,
+          "modelLineId": 43,
+          "value": 19741
+        },
+        {
+          "label": "Active Hybrid 5",
+          "makeId": 13,
+          "modelLineId": 39,
+          "value": 20027
+        },
+        {
+          "label": "114",
+          "makeId": 13,
+          "modelLineId": 37,
+          "value": 20149
+        },
+        {
+          "label": "X5 M",
+          "makeId": 13,
+          "modelLineId": 44,
+          "value": 20174
+        },
+        {
+          "label": "X6 M",
+          "makeId": 13,
+          "modelLineId": 44,
+          "value": 20175
+        },
+        {
+          "label": "Active Hybrid 3",
+          "makeId": 13,
+          "modelLineId": 38,
+          "value": 20187
+        },
+        {
+          "label": "Z3 M",
+          "makeId": 13,
+          "modelLineId": 45,
+          "value": 20223
+        },
+        {
+          "label": "428",
+          "makeId": 13,
+          "modelLineId": 97,
+          "value": 20287
+        },
+        {
+          "label": "435",
+          "makeId": 13,
+          "modelLineId": 97,
+          "value": 20288
+        },
+        {
+          "label": "420",
+          "makeId": 13,
+          "modelLineId": 97,
+          "value": 20289
+        },
+        {
+          "label": "i3",
+          "makeId": 13,
+          "modelLineId": null,
+          "value": 20319
+        },
+        {
+          "label": "i8",
+          "makeId": 13,
+          "modelLineId": null,
+          "value": 20320
+        },
+        {
+          "label": "220",
+          "makeId": 13,
+          "modelLineId": 98,
+          "value": 20326
+        },
+        {
+          "label": "218",
+          "makeId": 13,
+          "modelLineId": 98,
+          "value": 20327
+        },
+        {
+          "label": "225",
+          "makeId": 13,
+          "modelLineId": 98,
+          "value": 20328
+        },
+        {
+          "label": "235",
+          "makeId": 13,
+          "modelLineId": 98,
+          "value": 20329
+        },
+        {
+          "label": "430",
+          "makeId": 13,
+          "modelLineId": 97,
+          "value": 20330
+        },
+        {
+          "label": "X4",
+          "makeId": 13,
+          "modelLineId": 44,
+          "value": 20364
+        },
+        {
+          "label": "M4",
+          "makeId": 13,
+          "modelLineId": 43,
+          "value": 20393
+        },
+        {
+          "label": "216",
+          "makeId": 13,
+          "modelLineId": 98,
+          "value": 20397
+        },
+        {
+          "label": "418",
+          "makeId": 13,
+          "modelLineId": 97,
+          "value": 20398
+        },
+        {
+          "label": "425",
+          "makeId": 13,
+          "modelLineId": 97,
+          "value": 20399
+        },
+        {
+          "label": "228",
+          "makeId": 13,
+          "modelLineId": 98,
+          "value": 20481
+        },
+        {
+          "label": "214",
+          "makeId": 13,
+          "modelLineId": 98,
+          "value": 20958
+        },
+        {
+          "label": "Sonstige",
+          "makeId": 13,
+          "modelLineId": null,
+          "value": 21073
+        },
+        {
+          "label": "340",
+          "makeId": 13,
+          "modelLineId": 38,
+          "value": 21097
+        },
+        {
+          "label": "830",
+          "makeId": 13,
+          "modelLineId": 42,
+          "value": 21100
+        },
+        {
+          "label": "M2",
+          "makeId": 13,
+          "modelLineId": 43,
+          "value": 21157
+        },
+        {
+          "label": "X4 M",
+          "makeId": 13,
+          "modelLineId": 44,
+          "value": 74322
+        },
+        {
+          "label": "440",
+          "makeId": 13,
+          "modelLineId": 97,
+          "value": 74335
+        },
+        {
+          "label": "140",
+          "makeId": 13,
+          "modelLineId": 37,
+          "value": 74386
+        },
+        {
+          "label": "230",
+          "makeId": 13,
+          "modelLineId": 98,
+          "value": 74387
+        },
+        {
+          "label": "240",
+          "makeId": 13,
+          "modelLineId": 98,
+          "value": 74388
+        },
+        {
+          "label": "X2",
+          "makeId": 13,
+          "modelLineId": 44,
+          "value": 74769
+        },
+        {
+          "label": "620",
+          "makeId": 13,
+          "modelLineId": 40,
+          "value": 74993
+        },
+        {
+          "label": "Active Hybrid X6",
+          "makeId": 13,
+          "modelLineId": 44,
+          "value": 75109
+        },
+        {
+          "label": "X7",
+          "makeId": 13,
+          "modelLineId": 44,
+          "value": 75189
+        },
+        {
+          "label": "X7 M",
+          "makeId": 13,
+          "modelLineId": 44,
+          "value": 75190
+        },
+        {
+          "label": "X2 M",
+          "makeId": 13,
+          "modelLineId": 44,
+          "value": 75278
+        },
+        {
+          "label": "X3 M",
+          "makeId": 13,
+          "modelLineId": 44,
+          "value": 75279
+        },
+        {
+          "label": "M850",
+          "makeId": 13,
+          "modelLineId": 43,
+          "value": 75280
+        },
+        {
+          "label": "M8",
+          "makeId": 13,
+          "modelLineId": 43,
+          "value": 75281
+        },
+        {
+          "label": "iX3",
+          "makeId": 13,
+          "modelLineId": null,
+          "value": 75603
+        },
+        {
+          "label": "128",
+          "makeId": 13,
+          "modelLineId": 37,
+          "value": 75736
+        },
+        {
+          "label": "i4",
+          "makeId": 13,
+          "modelLineId": null,
+          "value": 75941
+        },
+        {
+          "label": "iX",
+          "makeId": 13,
+          "modelLineId": null,
+          "value": 75942
+        },
+        {
+          "label": "223",
+          "makeId": 13,
+          "modelLineId": 98,
+          "value": 76192
+        },
+        {
+          "label": "i7",
+          "makeId": 13,
+          "modelLineId": null,
+          "value": 76318
+        },
+        {
+          "label": "iX1",
+          "makeId": 13,
+          "modelLineId": null,
+          "value": 76324
+        },
+        {
+          "label": "XM",
+          "makeId": 13,
+          "modelLineId": 44,
+          "value": 76372
+        },
+        {
+          "label": "M550",
+          "makeId": 13,
+          "modelLineId": 43,
+          "value": 76389
+        },
+        {
+          "label": "i5",
+          "makeId": 13,
+          "modelLineId": null,
+          "value": 76505
+        },
+        {
+          "label": "iX2",
+          "makeId": 13,
+          "modelLineId": null,
+          "value": 76601
+        },
+        {
+          "label": "iX4",
+          "makeId": 13,
+          "modelLineId": null,
+          "value": 80132
+        },
+        {
+          "label": "iX5",
+          "makeId": 13,
+          "modelLineId": null,
+          "value": 80133
+        },
+        {
+          "label": "M350",
+          "makeId": 13,
+          "modelLineId": null,
+          "value": 80134
+        },
+        {
+          "label": "733",
+          "makeId": 13,
+          "modelLineId": 41,
+          "value": 80162
+        }
+      ]
+    },
+    "motorTypes": {},
+    "numberOfAxles": [],
+    "numberOfBeds": [
+      {
+        "label": 1,
+        "value": 1
+      },
+      {
+        "label": 2,
+        "value": 2
+      },
+      {
+        "label": 3,
+        "value": 3
+      },
+      {
+        "label": 4,
+        "value": 4
+      },
+      {
+        "label": 5,
+        "value": 5
+      },
+      {
+        "label": 6,
+        "value": 6
+      },
+      {
+        "label": 7,
+        "value": 7
+      },
+      {
+        "label": 8,
+        "value": 8
+      },
+      {
+        "label": 9,
+        "value": 9
+      },
+      {
+        "label": 10,
+        "value": 10
+      }
+    ],
+    "offer": [
+      {
+        "label": "Neu",
+        "value": "N"
+      },
+      {
+        "label": "Gebraucht",
+        "value": "U"
+      },
+      {
+        "label": "Jahreswagen",
+        "value": "J"
+      },
+      {
+        "label": "Oldtimer",
+        "value": "O"
+      },
+      {
+        "label": "Vorführfahrzeug",
+        "value": "D"
+      },
+      {
+        "label": "Tageszulassung",
+        "value": "S"
+      }
+    ],
+    "onlineSince": [
+      {
+        "label": "1 Tag",
+        "value": 1
+      },
+      {
+        "label": "2 Tagen",
+        "value": 2
+      },
+      {
+        "label": "3 Tagen",
+        "value": 3
+      },
+      {
+        "label": "4 Tagen",
+        "value": 4
+      },
+      {
+        "label": "5 Tagen",
+        "value": 5
+      },
+      {
+        "label": "6 Tagen",
+        "value": 6
+      },
+      {
+        "label": "1 Woche",
+        "value": 7
+      },
+      {
+        "label": "2 Wochen",
+        "value": 14
+      }
+    ],
+    "otherMakes": [
+      {
+        "label": "9ff",
+        "value": 51539
+      },
+      {
+        "label": "Abarth",
+        "value": 16396
+      },
+      {
+        "label": "AC",
+        "value": 14979
+      },
+      {
+        "label": "ACM",
+        "value": 16429
+      },
+      {
+        "label": "Acura",
+        "value": 16356
+      },
+      {
+        "label": "Aerfal",
+        "value": 52055
+      },
+      {
+        "label": "AION",
+        "value": 53517
+      },
+      {
+        "label": "Aiways",
+        "value": 51872
+      },
+      {
+        "label": "Aixam",
+        "value": 16352
+      },
+      {
+        "label": "Alba Mobility",
+        "value": 51917
+      },
+      {
+        "label": "Alfa Romeo",
+        "value": 6
+      },
+      {
+        "label": "Alpina",
+        "value": 14
+      },
+      {
+        "label": "Alpine",
+        "value": 51796
+      },
+      {
+        "label": "Alvis",
+        "value": 52019
+      },
+      {
+        "label": "Amphicar",
+        "value": 51545
+      },
+      {
+        "label": "Angelelli Automobili",
+        "value": 51918
+      },
+      {
+        "label": "ARI",
+        "value": 53196
+      },
+      {
+        "label": "Ariel Motor",
+        "value": 16419
+      },
+      {
+        "label": "Artega",
+        "value": 16427
+      },
+      {
+        "label": "Aspark",
+        "value": 51948
+      },
+      {
+        "label": "Aspid",
+        "value": 16431
+      },
+      {
+        "label": "Aston Martin",
+        "value": 8
+      },
+      {
+        "label": "Aurus",
+        "value": 51929
+      },
+      {
+        "label": "Austin",
+        "value": 15643
+      },
+      {
+        "label": "Austin-Healey",
+        "value": 51901
+      },
+      {
+        "label": "Autobianchi",
+        "value": 15644
+      },
+      {
+        "label": "BAIC",
+        "value": 51774
+      },
+      {
+        "label": "BAW",
+        "value": 52050
+      },
+      {
+        "label": "Bedford",
+        "value": 16400
+      },
+      {
+        "label": "Bellier",
+        "value": 16416
+      },
+      {
+        "label": "Bentley",
+        "value": 11
+      },
+      {
+        "label": "Bertone",
+        "value": 52045
+      },
+      {
+        "label": "Bestune",
+        "value": 52007
+      },
+      {
+        "label": "Boldmen",
+        "value": 51900
+      },
+      {
+        "label": "Bolloré",
+        "value": 16418
+      },
+      {
+        "label": "Borgward",
+        "value": 16424
+      },
+      {
+        "label": "Bovensiepen",
+        "value": 53448
+      },
+      {
+        "label": "Brilliance",
+        "value": 16367
+      },
+      {
+        "label": "Bristol",
+        "value": 51895
+      },
+      {
+        "label": "Brute",
+        "value": 51986
+      },
+      {
+        "label": "Bugatti",
+        "value": 15
+      },
+      {
+        "label": "Buick",
+        "value": 16
+      },
+      {
+        "label": "BYD",
+        "value": 16379
+      },
+      {
+        "label": "Cadillac",
+        "value": 17
+      },
+      {
+        "label": "Caravans-Wohnm",
+        "value": 15672
+      },
+      {
+        "label": "Carver",
+        "value": 51912
+      },
+      {
+        "label": "Casalini",
+        "value": 16407
+      },
+      {
+        "label": "Caterham",
+        "value": 16335
+      },
+      {
+        "label": "Cenntro",
+        "value": 51936
+      },
+      {
+        "label": "Chamonix",
+        "value": 52064
+      },
+      {
+        "label": "Changan",
+        "value": 52058
+      },
+      {
+        "label": "Changhe",
+        "value": 16401
+      },
+      {
+        "label": "Chatenet",
+        "value": 16357
+      },
+      {
+        "label": "Chery",
+        "value": 16384
+      },
+      {
+        "label": "Chevrolet",
+        "value": 19
+      },
+      {
+        "label": "Chrysler",
+        "value": 20
+      },
+      {
+        "label": "Cirelli",
+        "value": 51971
+      },
+      {
+        "label": "Citroën",
+        "value": 21
+      },
+      {
+        "label": "CityEL",
+        "value": 16411
+      },
+      {
+        "label": "Corvette",
+        "value": 16380
+      },
+      {
+        "label": "CUPRA",
+        "value": 51802
+      },
+      {
+        "label": "Dacia",
+        "value": 16360
+      },
+      {
+        "label": "Daewoo",
+        "value": 22
+      },
+      {
+        "label": "DAF",
+        "value": 16333
+      },
+      {
+        "label": "Daihatsu",
+        "value": 23
+      },
+      {
+        "label": "Daimler",
+        "value": 16397
+      },
+      {
+        "label": "Dallara",
+        "value": 51947
+      },
+      {
+        "label": "Dangel",
+        "value": 16434
+      },
+      {
+        "label": "De la Chapelle",
+        "value": 16423
+      },
+      {
+        "label": "De Tomaso",
+        "value": 51779
+      },
+      {
+        "label": "Delorean",
+        "value": 51859
+      },
+      {
+        "label": "Denza",
+        "value": 52054
+      },
+      {
+        "label": "Devalliet",
+        "value": 53447
+      },
+      {
+        "label": "Devinci Cars",
+        "value": 51920
+      },
+      {
+        "label": "DFM",
+        "value": 53182
+      },
+      {
+        "label": "DFSK",
+        "value": 51773
+      },
+      {
+        "label": "Dodge",
+        "value": 2152
+      },
+      {
+        "label": "Dongfeng",
+        "value": 52016
+      },
+      {
+        "label": "Donkervoort",
+        "value": 16339
+      },
+      {
+        "label": "DR Automobiles",
+        "value": 16383
+      },
+      {
+        "label": "DS Automobiles",
+        "value": 16415
+      },
+      {
+        "label": "Dutton",
+        "value": 51552
+      },
+      {
+        "label": "e.GO",
+        "value": 51794
+      },
+      {
+        "label": "Ebro",
+        "value": 52008
+      },
+      {
+        "label": "Econelo",
+        "value": 51835
+      },
+      {
+        "label": "Edran",
+        "value": 51905
+      },
+      {
+        "label": "Elaris",
+        "value": 51880
+      },
+      {
+        "label": "Eli",
+        "value": 53518
+      },
+      {
+        "label": "Embuggy",
+        "value": 51874
+      },
+      {
+        "label": "EMC",
+        "value": 51924
+      },
+      {
+        "label": "Estrima",
+        "value": 16436
+      },
+      {
+        "label": "Evetta",
+        "value": 51919
+      },
+      {
+        "label": "EVO",
+        "value": 51831
+      },
+      {
+        "label": "Farizon",
+        "value": 52033
+      },
+      {
+        "label": "Ferrari",
+        "value": 27
+      },
+      {
+        "label": "Fiat",
+        "value": 28
+      },
+      {
+        "label": "firefly",
+        "value": 53185
+      },
+      {
+        "label": "Fisker",
+        "value": 51543
+      },
+      {
+        "label": "Forthing",
+        "value": 51987
+      },
+      {
+        "label": "Foton",
+        "value": 51973
+      },
+      {
+        "label": "Gac Gonow",
+        "value": 51542
+      },
+      {
+        "label": "Galloper",
+        "value": 16337
+      },
+      {
+        "label": "Gappy",
+        "value": 51907
+      },
+      {
+        "label": "GAZ",
+        "value": 16386
+      },
+      {
+        "label": "Geely",
+        "value": 52060
+      },
+      {
+        "label": "GEM",
+        "value": 16403
+      },
+      {
+        "label": "GEMBALLA",
+        "value": 51540
+      },
+      {
+        "label": "Genesis",
+        "value": 51885
+      },
+      {
+        "label": "Giana",
+        "value": 51837
+      },
+      {
+        "label": "Gillet",
+        "value": 51791
+      },
+      {
+        "label": "Giotti Victoria",
+        "value": 16421
+      },
+      {
+        "label": "GMC",
+        "value": 2153
+      },
+      {
+        "label": "Goupil",
+        "value": 51813
+      },
+      {
+        "label": "Great Wall",
+        "value": 16382
+      },
+      {
+        "label": "Grecav",
+        "value": 16409
+      },
+      {
+        "label": "GTA",
+        "value": 51926
+      },
+      {
+        "label": "GWM",
+        "value": 51981
+      },
+      {
+        "label": "Haima",
+        "value": 51512
+      },
+      {
+        "label": "Hamann",
+        "value": 51534
+      },
+      {
+        "label": "Haval",
+        "value": 51816
+      },
+      {
+        "label": "Hiphi",
+        "value": 51977
+      },
+      {
+        "label": "Holden",
+        "value": 51881
+      },
+      {
+        "label": "Honda",
+        "value": 31
+      },
+      {
+        "label": "Hongqi",
+        "value": 51988
+      },
+      {
+        "label": "HUMMER",
+        "value": 15674
+      },
+      {
+        "label": "Hurtan",
+        "value": 51767
+      },
+      {
+        "label": "ICH-X",
+        "value": 51992
+      },
+      {
+        "label": "Ineos",
+        "value": 51925
+      },
+      {
+        "label": "Infiniti",
+        "value": 16355
+      },
+      {
+        "label": "Innocenti",
+        "value": 15629
+      },
+      {
+        "label": "Invicta",
+        "value": 52006
+      },
+      {
+        "label": "Iso Rivolta",
+        "value": 16402
+      },
+      {
+        "label": "Isuzu",
+        "value": 35
+      },
+      {
+        "label": "Iveco",
+        "value": 14882
+      },
+      {
+        "label": "IZH",
+        "value": 16387
+      },
+      {
+        "label": "JAC",
+        "value": 51849
+      },
+      {
+        "label": "Jaecoo",
+        "value": 51999
+      },
+      {
+        "label": "Jaguar",
+        "value": 37
+      },
+      {
+        "label": "Jeep",
+        "value": 38
+      },
+      {
+        "label": "Jensen",
+        "value": 51910
+      },
+      {
+        "label": "Jetour",
+        "value": 53446
+      },
+      {
+        "label": "Jinpeng",
+        "value": 53495
+      },
+      {
+        "label": "Karma",
+        "value": 51875
+      },
+      {
+        "label": "KGM",
+        "value": 51975
+      },
+      {
+        "label": "Kia",
+        "value": 39
+      },
+      {
+        "label": "Koenigsegg",
+        "value": 51781
+      },
+      {
+        "label": "KTM",
+        "value": 50060
+      },
+      {
+        "label": "KYBURZ",
+        "value": 53519
+      },
+      {
+        "label": "Lada",
+        "value": 40
+      },
+      {
+        "label": "Lamborghini",
+        "value": 41
+      },
+      {
+        "label": "Lancia",
+        "value": 42
+      },
+      {
+        "label": "Land Rover",
+        "value": 15641
+      },
+      {
+        "label": "LDV",
+        "value": 16426
+      },
+      {
+        "label": "Leapmotor",
+        "value": 52000
+      },
+      {
+        "label": "Lee Group",
+        "value": 52061
+      },
+      {
+        "label": "Lepas",
+        "value": 53488
+      },
+      {
+        "label": "LEVC",
+        "value": 51854
+      },
+      {
+        "label": "Lexus",
+        "value": 43
+      },
+      {
+        "label": "Li",
+        "value": 52046
+      },
+      {
+        "label": "Lifan",
+        "value": 16393
+      },
+      {
+        "label": "Ligier",
+        "value": 16353
+      },
+      {
+        "label": "Lincoln",
+        "value": 14890
+      },
+      {
+        "label": "Linktour",
+        "value": 53439
+      },
+      {
+        "label": "Linzda",
+        "value": 51883
+      },
+      {
+        "label": "Livan",
+        "value": 52003
+      },
+      {
+        "label": "Lorinser",
+        "value": 51908
+      },
+      {
+        "label": "Lotus",
+        "value": 44
+      },
+      {
+        "label": "Lucid",
+        "value": 51921
+      },
+      {
+        "label": "Lynk & Co",
+        "value": 51914
+      },
+      {
+        "label": "Mahindra",
+        "value": 16359
+      },
+      {
+        "label": "MAN",
+        "value": 51780
+      },
+      {
+        "label": "Mansory",
+        "value": 16435
+      },
+      {
+        "label": "Martin",
+        "value": 51906
+      },
+      {
+        "label": "Martin Motors",
+        "value": 16410
+      },
+      {
+        "label": "Maserati",
+        "value": 45
+      },
+      {
+        "label": "Matra",
+        "value": 51955
+      },
+      {
+        "label": "Maxus",
+        "value": 51803
+      },
+      {
+        "label": "Maybach",
+        "value": 16348
+      },
+      {
+        "label": "Mazda",
+        "value": 46
+      },
+      {
+        "label": "McLaren",
+        "value": 51519
+      },
+      {
+        "label": "Mega",
+        "value": 51902
+      },
+      {
+        "label": "Melex",
+        "value": 16399
+      },
+      {
+        "label": "Mercury",
+        "value": 51834
+      },
+      {
+        "label": "MG",
+        "value": 48
+      },
+      {
+        "label": "MHERO",
+        "value": 53441
+      },
+      {
+        "label": "Micro",
+        "value": 51965
+      },
+      {
+        "label": "Microcar",
+        "value": 16361
+      },
+      {
+        "label": "Militem",
+        "value": 51897
+      },
+      {
+        "label": "Minari",
+        "value": 51903
+      },
+      {
+        "label": "Minauto",
+        "value": 51766
+      },
+      {
+        "label": "MINI",
+        "value": 16338
+      },
+      {
+        "label": "Mitsubishi",
+        "value": 50
+      },
+      {
+        "label": "Mitsuoka",
+        "value": 51782
+      },
+      {
+        "label": "Mobilize",
+        "value": 52004
+      },
+      {
+        "label": "Morgan",
+        "value": 51
+      },
+      {
+        "label": "Moskvich",
+        "value": 16388
+      },
+      {
+        "label": "MP Lafer",
+        "value": 51554
+      },
+      {
+        "label": "MPM Motors",
+        "value": 51788
+      },
+      {
+        "label": "NIO",
+        "value": 51928
+      },
+      {
+        "label": "Nissan",
+        "value": 52
+      },
+      {
+        "label": "NSU",
+        "value": 50111
+      },
+      {
+        "label": "Oldsmobile",
+        "value": 53
+      },
+      {
+        "label": "Oldtimer",
+        "value": 15670
+      },
+      {
+        "label": "Omoda",
+        "value": 51991
+      },
+      {
+        "label": "Ora",
+        "value": 51934
+      },
+      {
+        "label": "Pagani",
+        "value": 16341
+      },
+      {
+        "label": "Panther Westwinds",
+        "value": 51553
+      },
+      {
+        "label": "Peugeot",
+        "value": 55
+      },
+      {
+        "label": "PGO",
+        "value": 50083
+      },
+      {
+        "label": "Piaggio",
+        "value": 16350
+      },
+      {
+        "label": "Plymouth",
+        "value": 51770
+      },
+      {
+        "label": "Polestar",
+        "value": 51817
+      },
+      {
+        "label": "Pontiac",
+        "value": 56
+      },
+      {
+        "label": "Proton",
+        "value": 15636
+      },
+      {
+        "label": "Puch",
+        "value": 15646
+      },
+      {
+        "label": "RAM",
+        "value": 51793
+      },
+      {
+        "label": "Regis",
+        "value": 51812
+      },
+      {
+        "label": "Reliant",
+        "value": 16398
+      },
+      {
+        "label": "Renault",
+        "value": 60
+      },
+      {
+        "label": "Rimac",
+        "value": 53191
+      },
+      {
+        "label": "Rivian",
+        "value": 52013
+      },
+      {
+        "label": "Rolls-Royce",
+        "value": 61
+      },
+      {
+        "label": "Rover",
+        "value": 62
+      },
+      {
+        "label": "Ruf",
+        "value": 51536
+      },
+      {
+        "label": "Saab",
+        "value": 63
+      },
+      {
+        "label": "Santana",
+        "value": 16369
+      },
+      {
+        "label": "SEAT",
+        "value": 64
+      },
+      {
+        "label": "Segway",
+        "value": 51866
+      },
+      {
+        "label": "Selvo",
+        "value": 51839
+      },
+      {
+        "label": "Seres",
+        "value": 51861
+      },
+      {
+        "label": "Sevic",
+        "value": 51827
+      },
+      {
+        "label": "SGS",
+        "value": 51913
+      },
+      {
+        "label": "Shelby",
+        "value": 51896
+      },
+      {
+        "label": "Shuanghuan",
+        "value": 51800
+      },
+      {
+        "label": "Silence",
+        "value": 51853
+      },
+      {
+        "label": "Simplici",
+        "value": 52039
+      },
+      {
+        "label": "Singer",
+        "value": 51909
+      },
+      {
+        "label": "Skywell",
+        "value": 51959
+      },
+      {
+        "label": "Skyworth",
+        "value": 53494
+      },
+      {
+        "label": "smart",
+        "value": 15525
+      },
+      {
+        "label": "Sonstige",
+        "value": 16328
+      },
+      {
+        "label": "SpeedArt",
+        "value": 51538
+      },
+      {
+        "label": "Sportequipe",
+        "value": 51949
+      },
+      {
+        "label": "Spyker",
+        "value": 16377
+      },
+      {
+        "label": "SsangYong",
+        "value": 66
+      },
+      {
+        "label": "Stormborn",
+        "value": 51974
+      },
+      {
+        "label": "StreetScooter",
+        "value": 51795
+      },
+      {
+        "label": "Studebaker",
+        "value": 51833
+      },
+      {
+        "label": "Subaru",
+        "value": 67
+      },
+      {
+        "label": "Sunbeam",
+        "value": 51748
+      },
+      {
+        "label": "Suzuki",
+        "value": 68
+      },
+      {
+        "label": "SWM",
+        "value": 51749
+      },
+      {
+        "label": "Talbot",
+        "value": 51551
+      },
+      {
+        "label": "Tasso",
+        "value": 16404
+      },
+      {
+        "label": "Tata",
+        "value": 16327
+      },
+      {
+        "label": "Tazzari EV",
+        "value": 51557
+      },
+      {
+        "label": "TECHART",
+        "value": 51535
+      },
+      {
+        "label": "Tesla",
+        "value": 51520
+      },
+      {
+        "label": "Tiger",
+        "value": 52038
+      },
+      {
+        "label": "Togg",
+        "value": 51950
+      },
+      {
+        "label": "Town Life",
+        "value": 16420
+      },
+      {
+        "label": "Trabant",
+        "value": 15633
+      },
+      {
+        "label": "Trailer-Anhänger",
+        "value": 16326
+      },
+      {
+        "label": "Triumph",
+        "value": 2120
+      },
+      {
+        "label": "Trucks-Lkw",
+        "value": 16253
+      },
+      {
+        "label": "TVR",
+        "value": 71
+      },
+      {
+        "label": "TYN-e",
+        "value": 53192
+      },
+      {
+        "label": "UAZ",
+        "value": 16389
+      },
+      {
+        "label": "Vanden Plas",
+        "value": 51836
+      },
+      {
+        "label": "Vanderhall",
+        "value": 51809
+      },
+      {
+        "label": "VAZ",
+        "value": 16385
+      },
+      {
+        "label": "VEM",
+        "value": 16422
+      },
+      {
+        "label": "Venucia",
+        "value": 53440
+      },
+      {
+        "label": "VinFast",
+        "value": 51915
+      },
+      {
+        "label": "Volvo",
+        "value": 73
+      },
+      {
+        "label": "Voyah",
+        "value": 51993
+      },
+      {
+        "label": "Wartburg",
+        "value": 16336
+      },
+      {
+        "label": "Weltmeister",
+        "value": 51873
+      },
+      {
+        "label": "Wenckstern",
+        "value": 51852
+      },
+      {
+        "label": "Westfield",
+        "value": 51513
+      },
+      {
+        "label": "Wey",
+        "value": 51935
+      },
+      {
+        "label": "Wiesmann",
+        "value": 16351
+      },
+      {
+        "label": "XBus",
+        "value": 51869
+      },
+      {
+        "label": "XEV",
+        "value": 51860
+      },
+      {
+        "label": "Xiaomi",
+        "value": 52031
+      },
+      {
+        "label": "Xpeng",
+        "value": 51940
+      },
+      {
+        "label": "Zastava",
+        "value": 16408
+      },
+      {
+        "label": "ZAZ",
+        "value": 16394
+      },
+      {
+        "label": "Zeekr",
+        "value": 51964
+      },
+      {
+        "label": "Zhidou",
+        "value": 51798
+      },
+      {
+        "label": "Zotye",
+        "value": 51807
+      }
+    ],
+    "powerType": [
+      {
+        "label": "PS",
+        "value": "hp"
+      },
+      {
+        "label": "kW",
+        "value": "kw"
+      }
+    ],
+    "previousOwnersId": [
+      {
+        "label": "1",
+        "value": 1
+      },
+      {
+        "label": "2",
+        "value": 2
+      },
+      {
+        "label": "3",
+        "value": 3
+      },
+      {
+        "label": "4+",
+        "value": 4
+      }
+    ],
+    "priceEvaluation": [
+      {
+        "label": "Sehr guter Preis",
+        "value": 1
+      },
+      {
+        "label": "Guter Preis",
+        "value": 2
+      },
+      {
+        "label": "Fairer Preis",
+        "value": 3
+      },
+      {
+        "label": "Erhöhter Preis",
+        "value": 4
+      },
+      {
+        "label": "Hoher Preis",
+        "value": 5
+      },
+      {
+        "label": "Keine Angabe",
+        "value": 99
+      }
+    ],
+    "priceFrom": [
+      {
+        "label": "500 €",
+        "value": 500
+      },
+      {
+        "label": "1.000 €",
+        "value": 1000
+      },
+      {
+        "label": "1.500 €",
+        "value": 1500
+      },
+      {
+        "label": "2.000 €",
+        "value": 2000
+      },
+      {
+        "label": "2.500 €",
+        "value": 2500
+      },
+      {
+        "label": "3.000 €",
+        "value": 3000
+      },
+      {
+        "label": "4.000 €",
+        "value": 4000
+      },
+      {
+        "label": "5.000 €",
+        "value": 5000
+      },
+      {
+        "label": "6.000 €",
+        "value": 6000
+      },
+      {
+        "label": "7.000 €",
+        "value": 7000
+      },
+      {
+        "label": "8.000 €",
+        "value": 8000
+      },
+      {
+        "label": "9.000 €",
+        "value": 9000
+      },
+      {
+        "label": "10.000 €",
+        "value": 10000
+      },
+      {
+        "label": "12.500 €",
+        "value": 12500
+      },
+      {
+        "label": "15.000 €",
+        "value": 15000
+      },
+      {
+        "label": "17.500 €",
+        "value": 17500
+      },
+      {
+        "label": "20.000 €",
+        "value": 20000
+      },
+      {
+        "label": "25.000 €",
+        "value": 25000
+      },
+      {
+        "label": "30.000 €",
+        "value": 30000
+      },
+      {
+        "label": "40.000 €",
+        "value": 40000
+      },
+      {
+        "label": "50.000 €",
+        "value": 50000
+      },
+      {
+        "label": "75.000 €",
+        "value": 75000
+      },
+      {
+        "label": "100.000 €",
+        "value": 100000
+      }
+    ],
+    "priceTo": [
+      {
+        "label": "500 €",
+        "value": 500
+      },
+      {
+        "label": "1.000 €",
+        "value": 1000
+      },
+      {
+        "label": "1.500 €",
+        "value": 1500
+      },
+      {
+        "label": "2.000 €",
+        "value": 2000
+      },
+      {
+        "label": "2.500 €",
+        "value": 2500
+      },
+      {
+        "label": "3.000 €",
+        "value": 3000
+      },
+      {
+        "label": "4.000 €",
+        "value": 4000
+      },
+      {
+        "label": "5.000 €",
+        "value": 5000
+      },
+      {
+        "label": "6.000 €",
+        "value": 6000
+      },
+      {
+        "label": "7.000 €",
+        "value": 7000
+      },
+      {
+        "label": "8.000 €",
+        "value": 8000
+      },
+      {
+        "label": "9.000 €",
+        "value": 9000
+      },
+      {
+        "label": "10.000 €",
+        "value": 10000
+      },
+      {
+        "label": "12.500 €",
+        "value": 12500
+      },
+      {
+        "label": "15.000 €",
+        "value": 15000
+      },
+      {
+        "label": "17.500 €",
+        "value": 17500
+      },
+      {
+        "label": "20.000 €",
+        "value": 20000
+      },
+      {
+        "label": "25.000 €",
+        "value": 25000
+      },
+      {
+        "label": "30.000 €",
+        "value": 30000
+      },
+      {
+        "label": "40.000 €",
+        "value": 40000
+      },
+      {
+        "label": "50.000 €",
+        "value": 50000
+      },
+      {
+        "label": "75.000 €",
+        "value": 75000
+      },
+      {
+        "label": "100.000 €",
+        "value": 100000
+      }
+    ],
+    "priceType": [
+      {
+        "label": "Privat",
+        "value": "private"
+      },
+      {
+        "label": "Händler",
+        "value": "dealer"
+      }
+    ],
+    "radius": [
+      10,
+      20,
+      50,
+      100,
+      150,
+      200,
+      250,
+      300,
+      400
+    ],
+    "seals": [
+      {
+        "culture": "de-DE",
+        "info": "https://www.autoscout24.de/seal-popup/83/de/current/seal_83.aspx.html",
+        "label": "Dekra Siegel",
+        "makes": null,
+        "value": 83
+      },
+      {
+        "culture": "de-DE",
+        "info": "https://www.autoscout24.de/seal-popup/102/de/current/seal_102.aspx.html",
+        "label": "Audi Gebrauchtwagen:plus",
+        "makes": [
+          {
+            "id": 9
+          }
+        ],
+        "value": 102
+      },
+      {
+        "culture": "de-DE",
+        "info": "https://www.autoscout24.de/seal-popup/117/de/current/seal_117.aspx.html",
+        "label": "LexusSelect",
+        "makes": [
+          {
+            "id": 43
+          }
+        ],
+        "value": 117
+      },
+      {
+        "culture": "de-DE",
+        "info": "https://www.autoscout24.de/seal-popups/127/rzpEIiXO9J36A5w8GkWm65ISNCxW0WRT/index.html",
+        "label": "BMW Premium Selection",
+        "makes": [
+          {
+            "id": 13
+          }
+        ],
+        "value": 127
+      },
+      {
+        "culture": "de-DE",
+        "info": "https://www.autoscout24.de/seal-popups/140/8dARLPec8BaPbYFjrUVdFpPJxuqQSrmL/index.html",
+        "label": "MINI NEXT",
+        "makes": [
+          {
+            "id": 16338
+          }
+        ],
+        "value": 140
+      },
+      {
+        "culture": "de-DE",
+        "info": "https://www.autoscout24.de/seal-popup/141/de/current/seal_141.aspx.html",
+        "label": "Renault 7 Sterne",
+        "makes": [
+          {
+            "id": 60
+          }
+        ],
+        "value": 141
+      },
+      {
+        "culture": "de-DE",
+        "info": "https://www.autoscout24.de/seal-popup/144/de/current/seal_144.aspx.html",
+        "label": "Mercedes-Benz Junge Sterne",
+        "makes": [
+          {
+            "id": 47
+          }
+        ],
+        "value": 144
+      },
+      {
+        "culture": "de-DE",
+        "info": "https://www.autoscout24.de/seal-popups/160/jAWLdmAvp43ui5ZEZAcnHq6Hb26nPocP/index.html",
+        "label": "VOLVO SELEKT",
+        "makes": [
+          {
+            "id": 73
+          }
+        ],
+        "value": 160
+      },
+      {
+        "culture": "de-DE",
+        "info": "https://www.autoscout24.de/seal-popup/196/de/current/seal_196.aspx.html",
+        "label": "jung@smart",
+        "makes": [
+          {
+            "id": 15525
+          }
+        ],
+        "value": 196
+      },
+      {
+        "culture": "de-DE",
+        "info": "https://www.autoscout24.de/seal-popups/218/Y6aYhDFsMFLADJ2MMKIeoGdj0VHgeTaC/index.html",
+        "label": "Certified by Bentley",
+        "makes": [
+          {
+            "id": 11
+          }
+        ],
+        "value": 218
+      },
+      {
+        "culture": "de-DE",
+        "info": "https://www.mercedes-benz.de/vans/buy/used-vans.html/mercedesbenzcertified",
+        "label": "Mercedes-Benz Junge Sterne Transporter",
+        "makes": [
+          {
+            "id": 47
+          }
+        ],
+        "value": 244
+      },
+      {
+        "culture": "de-DE",
+        "info": "https://www.autoscout24.de/seal-popup/256/de/current/seal_256.aspx.html",
+        "label": "NISSANCOLLECTION",
+        "makes": [
+          {
+            "id": 52
+          }
+        ],
+        "value": 256
+      },
+      {
+        "culture": "de-DE",
+        "info": "https://www.autoscout24.de/seal-popup/257/de/current/seal_257.aspx.html",
+        "label": "Aston Martin Timeless",
+        "makes": [
+          {
+            "id": 8
+          }
+        ],
+        "value": 257
+      },
+      {
+        "culture": "de-DE",
+        "info": "https://www.skoda-auto.de/angebote/skoda-plus",
+        "label": "Skoda Plus",
+        "makes": [
+          {
+            "id": 65
+          }
+        ],
+        "value": 275
+      },
+      {
+        "culture": "de-DE",
+        "info": "https://www.autoscout24.de/seal-popups/292/PApF4gbVKPRF4aIQ7L9Gthr1WU1HXS36/index.html",
+        "label": "Hyundai Promise ",
+        "makes": [
+          {
+            "id": 33
+          }
+        ],
+        "value": 292
+      },
+      {
+        "culture": "de-DE",
+        "info": "https://www.autoscout24.de/seal-popups/293/Tzs5dh1GBJEoqSbC8Pjqrdv38mrJY2ff/index.html",
+        "label": "Lamborghini Certified Pre-Owned",
+        "makes": [
+          {
+            "id": 41
+          }
+        ],
+        "value": 293
+      },
+      {
+        "culture": "de-DE",
+        "info": "https://www.autoscout24.de/seal-popups/322/CeUMpEOdUHTpvF3iydmJVtvSOtlg3hYn/index.html",
+        "label": "SPOTICAR",
+        "makes": [
+          {
+            "id": 54
+          },
+          {
+            "id": 55
+          },
+          {
+            "id": 21
+          },
+          {
+            "id": 28
+          },
+          {
+            "id": 38
+          }
+        ],
+        "value": 322
+      },
+      {
+        "culture": "de-DE",
+        "info": "https://www.autoscout24.de/seal-popups/331/kVNJwugYtQAHuxaM7mvgz7YtAFvO6ZHL/index.html",
+        "label": "Volkswagen Zertifizierte Gebrauchtwagen",
+        "makes": [
+          {
+            "id": 74
+          }
+        ],
+        "value": 331
+      },
+      {
+        "culture": "de-DE",
+        "info": "https://www.autoscout24.de/seal-popups/337/xKv6ibfpPwSphxzLjkvOxSTe59ehxKzz/index.html",
+        "label": "Toyota Geprüfte Gebrauchtwagen",
+        "makes": [
+          {
+            "id": 70
+          }
+        ],
+        "value": 337
+      },
+      {
+        "culture": "de-DE",
+        "info": "https://www.autoscout24.de/seal-popups/388/cAlctjAoljldmtIrBmd60MdJ5Z6cC2EQ/index.html",
+        "label": "Polestar Certified Pre-owned",
+        "makes": [
+          {
+            "id": 51817
+          }
+        ],
+        "value": 388
+      },
+      {
+        "culture": "de-DE",
+        "info": "https://www.autoscout24.de/seal-popups/392/fw0fiRvbjZeCzkN8EvOizKrGXdI6gXzt/index.html",
+        "label": "SPOTICAR Premium",
+        "makes": [
+          {
+            "id": 6
+          },
+          {
+            "id": 16415
+          }
+        ],
+        "value": 392
+      }
+    ],
+    "seatsFrom": [
+      {
+        "label": 1,
+        "value": 1
+      },
+      {
+        "label": 2,
+        "value": 2
+      },
+      {
+        "label": 3,
+        "value": 3
+      },
+      {
+        "label": 4,
+        "value": 4
+      },
+      {
+        "label": 5,
+        "value": 5
+      },
+      {
+        "label": 6,
+        "value": 6
+      },
+      {
+        "label": 7,
+        "value": 7
+      },
+      {
+        "label": 8,
+        "value": 8
+      },
+      {
+        "label": 9,
+        "value": 9
+      },
+      {
+        "label": 10,
+        "value": 10
+      },
+      {
+        "label": 11,
+        "value": 11
+      },
+      {
+        "label": 12,
+        "value": 12
+      }
+    ],
+    "seatsTo": [
+      {
+        "label": 1,
+        "value": 1
+      },
+      {
+        "label": 2,
+        "value": 2
+      },
+      {
+        "label": 3,
+        "value": 3
+      },
+      {
+        "label": 4,
+        "value": 4
+      },
+      {
+        "label": 5,
+        "value": 5
+      },
+      {
+        "label": 6,
+        "value": 6
+      },
+      {
+        "label": 7,
+        "value": 7
+      },
+      {
+        "label": 8,
+        "value": 8
+      },
+      {
+        "label": 9,
+        "value": 9
+      },
+      {
+        "label": 10,
+        "value": 10
+      },
+      {
+        "label": 11,
+        "value": 11
+      },
+      {
+        "label": 12,
+        "value": 12
+      }
+    ],
+    "slideOutCount": [
+      {
+        "label": 1,
+        "value": 1
+      },
+      {
+        "label": 2,
+        "value": 2
+      },
+      {
+        "label": 3,
+        "value": 3
+      },
+      {
+        "label": 4,
+        "value": 4
+      },
+      {
+        "label": 5,
+        "value": 5
+      },
+      {
+        "label": 6,
+        "value": 6
+      },
+      {
+        "label": 7,
+        "value": 7
+      },
+      {
+        "label": 8,
+        "value": 8
+      },
+      {
+        "label": 9,
+        "value": 9
+      },
+      {
+        "label": 10,
+        "value": 10
+      }
+    ],
+    "sortingKeys": [
+      {
+        "label": "Preis",
+        "value": "price"
+      },
+      {
+        "label": "Finanzierungsrate",
+        "value": "financerate"
+      },
+      {
+        "label": "Marke/Modell",
+        "value": "make"
+      },
+      {
+        "label": "Leasingrate",
+        "value": "leasing_rate"
+      },
+      {
+        "label": "Erstzulassung",
+        "value": "year"
+      },
+      {
+        "label": "Kilometerstand",
+        "value": "mileage"
+      },
+      {
+        "label": "Leistung",
+        "value": "power"
+      },
+      {
+        "label": "Neueste Angebote zuerst",
+        "value": "age"
+      },
+      {
+        "label": "Beste Ergebnisse",
+        "value": "standard"
+      },
+      {
+        "label": "Nach Entfernung",
+        "value": "distance"
+      }
+    ],
+    "topMakeIds": [
+      47,
+      74,
+      13,
+      9,
+      29,
+      65,
+      54,
+      57,
+      70,
+      33
+    ],
+    "topMakes": [
+      {
+        "label": "Audi",
+        "value": 9
+      },
+      {
+        "label": "BMW",
+        "value": 13
+      },
+      {
+        "label": "Ford",
+        "value": 29
+      },
+      {
+        "label": "Hyundai",
+        "value": 33
+      },
+      {
+        "label": "Mercedes-Benz",
+        "value": 47
+      },
+      {
+        "label": "Opel",
+        "value": 54
+      },
+      {
+        "label": "Porsche",
+        "value": 57
+      },
+      {
+        "label": "Skoda",
+        "value": 65
+      },
+      {
+        "label": "Toyota",
+        "value": 70
+      },
+      {
+        "label": "Volkswagen",
+        "value": 74
+      }
+    ],
+    "topModels": {
+      "13": [
+        {
+          "label": "X2 M",
+          "value": 75278
+        },
+        {
+          "label": "320",
+          "value": 1641
+        },
+        {
+          "label": "X3",
+          "value": 18387
+        },
+        {
+          "label": "X2",
+          "value": 74769
+        },
+        {
+          "label": "X1",
+          "value": 19242
+        },
+        {
+          "label": "X5",
+          "value": 16406
+        },
+        {
+          "label": "330",
+          "value": 15779
+        },
+        {
+          "label": "530",
+          "value": 1652
+        },
+        {
+          "label": "520",
+          "value": 1648
+        }
+      ]
+    },
+    "trimLines": {},
+    "upholstery": [
+      {
+        "label": "Alcantara",
+        "value": "AL"
+      },
+      {
+        "label": "Stoff",
+        "value": "CL"
+      },
+      {
+        "label": "Vollleder",
+        "value": "FL"
+      },
+      {
+        "label": "Sonstige",
+        "value": "OT"
+      },
+      {
+        "label": "Teilleder",
+        "value": "PL"
+      },
+      {
+        "label": "Velours",
+        "value": "VL"
+      }
+    ]
+  },
+  "latency_ms": 479,
+  "market": "de",
+  "source_url": "https://www.autoscout24.de/lst/bmw?atype=C&cy=D&desc=0&sort=standard"
+}

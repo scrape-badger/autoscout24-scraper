@@ -1,0 +1,68 @@
+{
+  "markets": [
+    {
+      "code": "de",
+      "name": "Germany",
+      "domain": "www.autoscout24.de",
+      "country_code": "DE",
+      "language": "de",
+      "currency": "EUR"
+    },
+    {
+      "code": "at",
+      "name": "Austria",
+      "domain": "www.autoscout24.at",
+      "country_code": "AT",
+      "language": "de",
+      "currency": "EUR"
+    },
+    {
+      "code": "be",
+      "name": "Belgium",
+      "domain": "www.autoscout24.be",
+      "country_code": "BE",
+      "language": "fr",
+      "currency": "EUR"
+    },
+    {
+      "code": "es",
+      "name": "Spain",
+      "domain": "www.autoscout24.es",
+      "country_code": "ES",
+      "language": "es",
+      "currency": "EUR"
+    },
+    {
+      "code": "fr",
+      "name": "France",
+      "domain": "www.autoscout24.fr",
+      "country_code": "FR",
+      "language": "fr",
+      "currency": "EUR"
+    },
+    {
+      "code": "it",
+      "name": "Italy",
+      "domain": "www.autoscout24.it",
+      "country_code": "IT",
+      "language": "it",
+      "currency": "EUR"
+    },
+    {
+      "code": "lu",
+      "name": "Luxembourg",
+      "domain": "www.autoscout24.lu",
+      "country_code": "LU",
+      "language": "fr",
+      "currency": "EUR"
+    },
+    {
+      "code": "nl",
+      "name": "Netherlands",
+      "domain": "www.autoscout24.nl",
+      "country_code": "NL",
+      "language": "nl",
+      "currency": "EUR"
+    }
+  ]
+}
