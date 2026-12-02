@@ -1,5 +1,5 @@
 {
-  "latency_ms": 794,
+  "latency_ms": 699,
   "listing": {
     "ad_tier": "T50",
     "applied_ad_tier": "T50",
@@ -317,366 +317,28 @@
       ]
     },
     "financing_and_insurance": {
-      "buttonWithFinance": [
+      "financing": [
         {
-          "id": null,
-          "location": "Stage",
-          "overlay": {
-            "automobileLiability": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "balloon": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "bank": {
-              "value": null
-            },
-            "buttons": null,
-            "check24Disclaimer": {
-              "link": {
-                "caption": null,
-                "text": null,
-                "tracking": {
-                  "linkGroup": {
-                    "click": null,
-                    "impr": null
-                  },
-                  "linkId": null
-                },
-                "url": null
-              },
-              "text": {
-                "value": null
-              }
-            },
-            "creditAmount": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "debitInterest": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "deposit": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "disclaimer": {
-              "value": null
-            },
-            "duration": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "durations": null,
-            "extendedDisclaimer": {
-              "link": {
-                "caption": null,
-                "text": null,
-                "tracking": {
-                  "linkGroup": {
-                    "click": null,
-                    "impr": null
-                  },
-                  "linkId": null
-                },
-                "url": null
-              },
-              "text": {
-                "value": null
-              }
-            },
-            "finalInstallment": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "financingDisclaimer": null,
-            "firstInstallment": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "fullyComprehensive": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "hasLowestInterestRate": null,
-            "interest": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "jsonData": null,
-            "loanThreshold": null,
-            "offerDuration": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "pageTitle": {
-              "value": "FINANZIAMENTO"
-            },
-            "partiallyComprehensive": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "price": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "proxyOffering": null,
-            "rate": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "serviceFee": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "stage": {
-              "link": {
-                "caption": null,
-                "text": null,
-                "tracking": {
-                  "linkGroup": {
-                    "click": null,
-                    "impr": null
-                  },
-                  "linkId": null
-                },
-                "url": null
-              },
-              "rate": null
-            },
-            "staticTexts": [
-              {
-                "value": "Oltre 9 milioni di finanziamenti"
-              },
-              {
-                "value": "Realizza i tuoi sogni"
-              },
-              {
-                "value": "Prestiti veloci"
-              }
-            ],
-            "totalAmount": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            }
-          },
-          "productType": "Agos",
-          "stage": {
-            "link": {
-              "caption": "",
-              "text": "Richiesta di finanziamento",
-              "tracking": {
-                "linkGroup": {
-                  "click": "dp-finance-click",
-                  "impr": "dp-finance-impr"
-                },
-                "linkId": "agos-fb-stage-widget"
-              },
-              "url": "https://agos.commander1.com/c3/?tcs=2498&chn=partners&src=Qualifier&cmp=Qualifier-3Q&pub=&med=banner&fmt=&brk=3Q&adgrp=1&aff_id=&aff_name=&url=https://finanziamenti.agos.it/form/start/422d4025-364f-4c42-af3e-f29f4e235c1b?broker=3Q&utm_source=display&utm_medium=cpl&utm_campaign=3Q_1"
-            },
-            "rate": null
-          }
-        },
-        {
-          "id": null,
-          "location": "Slice",
-          "overlay": {
-            "automobileLiability": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "balloon": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "bank": {
-              "value": null
-            },
-            "buttons": null,
-            "check24Disclaimer": {
-              "link": {
-                "caption": null,
-                "text": null,
-                "tracking": {
-                  "linkGroup": {
-                    "click": null,
-                    "impr": null
-                  },
-                  "linkId": null
-                },
-                "url": null
-              },
-              "text": {
-                "value": null
-              }
-            },
-            "creditAmount": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "debitInterest": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "deposit": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "disclaimer": {
-              "value": null
-            },
-            "duration": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "durations": null,
-            "extendedDisclaimer": {
-              "link": {
-                "caption": null,
-                "text": null,
-                "tracking": {
-                  "linkGroup": {
-                    "click": null,
-                    "impr": null
-                  },
-                  "linkId": null
-                },
-                "url": null
-              },
-              "text": {
-                "value": null
-              }
-            },
-            "finalInstallment": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "financingDisclaimer": null,
-            "firstInstallment": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "fullyComprehensive": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "hasLowestInterestRate": null,
-            "interest": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "jsonData": null,
-            "loanThreshold": null,
-            "offerDuration": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "pageTitle": {
-              "value": "FINANZIAMENTO"
-            },
-            "partiallyComprehensive": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "price": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "proxyOffering": null,
-            "rate": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "serviceFee": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            },
-            "stage": {
-              "link": {
-                "caption": null,
-                "text": null,
-                "tracking": {
-                  "linkGroup": {
-                    "click": null,
-                    "impr": null
-                  },
-                  "linkId": null
-                },
-                "url": null
-              },
-              "rate": null
-            },
-            "staticTexts": [
-              {
-                "value": "Oltre 9 milioni di finanziamenti"
-              },
-              {
-                "value": "Realizza i tuoi sogni"
-              },
-              {
-                "value": "Prestiti veloci"
-              }
-            ],
-            "totalAmount": {
-              "formatted": null,
-              "raw": null,
-              "translation": null
-            }
-          },
-          "productType": "Agos",
-          "stage": {
-            "link": {
-              "caption": "",
-              "text": "Richiesta di finanziamento",
-              "tracking": {
-                "linkGroup": {
-                  "click": "dp-finance-click",
-                  "impr": "dp-finance-impr"
-                },
-                "linkId": "agos-fb-slice-widget"
-              },
-              "url": "https://agos.commander1.com/c3/?tcs=2498&chn=display&src=Performedia&brk=7B&cmp=P.Target_autoscout&pub=Autoscout&med=ron&fmt=Widget&adgrp=Agos&aff_id=&aff_name=&url=https://finanziamenti.agos.it/form/start/f8b2c466-0e3c-42e8-baed-16de5af6e61a?broker=7B&utm_source=display&utm_medium=cpl&utm_campaign=tsct-widget"
-            },
-            "rate": null
-          }
+          "bank": null,
+          "cash_price": null,
+          "credit_amount": null,
+          "disclaimer": null,
+          "down_payment": null,
+          "duration_months": null,
+          "effective_interest_rate": null,
+          "final_installment": null,
+          "financing_type": null,
+          "first_installment": null,
+          "monthly_rate": null,
+          "nominal_interest_rate": null,
+          "partner": "Agos",
+          "service_fee": null,
+          "title": "FINANZIAMENTO",
+          "total_amount": null
         }
       ],
-      "buttonWithInsurance": [],
-      "buttonWithLeasing": []
+      "insurance": [],
+      "leasing": []
     },
     "financing_flags": {
       "showStageFinancingAmvLegendSpain": false
@@ -739,9 +401,7 @@
     "mileage_km": 56000,
     "model": "X3",
     "net_price": null,
-    "online_purchase": {
-      "__typename": "NotOcs"
-    },
+    "online_purchase": null,
     "partner_integrations": [
       {
         "partnerName": "Carfax",
@@ -929,7 +589,7 @@
         "nationwideListingsData": null,
         "openingHours": {
           "department": "Via Arcangelo Corelli , 29 20134 Milano ",
-          "infoLabel": "Apre alle 9:00 mer.",
+          "infoLabel": "Apre alle 9:00",
           "state": "closed",
           "statusLabel": "Chiuso"
         },

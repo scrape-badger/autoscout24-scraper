@@ -12,7 +12,7 @@
     "mmmv": "13|18387||",
     "powertype": "kw",
     "pricetype": "public",
-    "query_id": "18lvxiig228",
+    "query_id": "27lymkexlac",
     "show_nfm": "true",
     "sort": "standard",
     "tier_rotation": "true",
@@ -7725,7 +7725,7 @@
     ]
   },
   "has_next_page": true,
-  "latency_ms": 1641,
+  "latency_ms": 613,
   "market": "it",
   "next_page": 2,
   "page": 1,
@@ -7909,377 +7909,6 @@
       "available_at": null,
       "available_now": true,
       "available_utc": null,
-      "cross_reference_id": "982e7595-f58a-40e2-9949-1f0139b19487",
-      "currency": "EUR",
-      "displacement_cc": 1998,
-      "electric_vehicle_banner": {
-        "label": "Ibrida",
-        "type": "hybrid"
-      },
-      "first_registration": "2024-09",
-      "fuel": "Elettrica/Benzina",
-      "fuel_type": "hybrid_petrol",
-      "has_360_image": null,
-      "has_video": null,
-      "id": "6318a764-5634-422e-80b0-cc8a534e3fd5",
-      "images": [
-        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_604e4a08-0779-4e81-bf99-67cda995760e.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_84a86cc9-41f9-4394-96f0-f25f4d690576.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_f798882e-6a0e-47bc-abbb-7088d8e17952.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_ae85fc2b-917a-499a-a7f1-6f967819ceb0.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_e28fda8e-c891-49c1-99bc-b607edf2cd63.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_e58dbf24-7a67-4154-a611-1a6b009bf5fd.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_8b4f077b-0240-40ae-9611-ee4ede663159.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_554ba620-d36c-4fff-acef-f0b850325498.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_a2f82dc6-56c8-41d5-8fb8-9abd9e3fd892.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_bbd9af99-1e49-40c5-9162-89db5768963f.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_b1c4b516-df4f-4f52-b207-b33820e724ea.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_7b94cecb-405e-4a8f-a1d7-e8e98803ac4f.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_a0662c03-9704-436f-b3fc-244e0a9d5187.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_bd769076-9642-40c5-945f-85731fd5bb7f.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_020a82b9-487b-47a6-b37f-0b49a4a91ab7.jpg/250x188.webp"
-      ],
-      "interest_level": "Many",
-      "is_conditional_price": false,
-      "is_damaged": null,
-      "is_deliverable": null,
-      "is_super_deal": false,
-      "is_trending": null,
-      "leasing": null,
-      "location": {
-        "city": "Cusago - Milano - MI",
-        "countryCode": "IT",
-        "distanceToSearchLocationInKm": 12,
-        "street": "Via Baggio, 38/40",
-        "zip": "20047"
-      },
-      "make": "BMW",
-      "mileage_km": 34000,
-      "model": "X3",
-      "model_group": "X3",
-      "model_id": 18387,
-      "motor_type": "xDrive20i",
-      "offer_type": "U",
-      "old_price_formatted": null,
-      "online_purchase": null,
-      "online_purchase_images": [],
-      "position": 2,
-      "power_hp": 184,
-      "power_kw": 135,
-      "price": 38999,
-      "price_details": {
-        "isConditionalPrice": false,
-        "isPriceEvaluationEnabled": true,
-        "isVatLabelLegallyRequired": false,
-        "priceEvaluation": 1,
-        "priceFormatted": "€ 38.999",
-        "priceRaw": 38999
-      },
-      "price_evaluation": 1,
-      "price_evaluation_enabled": true,
-      "price_formatted": "€ 38.999",
-      "rating": 4.5,
-      "rating_count": 86,
-      "ratings_enabled": true,
-      "registration_month": 9,
-      "registration_year": 2024,
-      "result_section": "Main",
-      "result_type": "Organic",
-      "seals": [],
-      "seller": {
-        "companyName": "Cambio Auto FG",
-        "contactName": "consulente commerciale",
-        "dealer": {
-          "culture": "it-IT",
-          "isFreespeeCallTrackingEnabled": true,
-          "maxImages": 50
-        },
-        "id": "45425387",
-        "links": {
-          "imprint": "https://www.autoscout24.it/concessionari/cambio-auto-fg/informazioni",
-          "infoPage": "https://www.autoscout24.it/concessionari/cambio-auto-fg?atype=C"
-        },
-        "logo": {
-          "small": {
-            "href": "https://prod.pictures.autoscout24.net/dealer-info/45425387-original-c09560e3-ad39-4759-b29f-26be58161a97.jpg/resize/100x50%3E/quality/90"
-          }
-        },
-        "phones": [
-          {
-            "callTo": "+3902124127092",
-            "formattedNumber": "+39 021 - 24127092",
-            "phoneType": "Office"
-          },
-          {
-            "callTo": null,
-            "formattedNumber": "+39 02 - 82396936",
-            "phoneType": "Whatsapp"
-          }
-        ],
-        "type": "Dealer"
-      },
-      "special_conditions": [],
-      "subtitle": "AUTO SOTTOPOSTA A PROMOZIONE CONTATTECI PER INFO!",
-      "title": "BMW X3",
-      "transmission": "Semiautomatico",
-      "url": "https://www.autoscout24.it/annunci/bmw-x3-xdrive20i-mhev-48v-auto-elettrica-benzina-bianco-cat_ma13mo18387-6318a764-5634-422e-80b0-cc8a534e3fd5",
-      "variant": "X3",
-      "vat_label_required": false,
-      "vehicle": {
-        "articleType": "Car",
-        "engineDisplacementInCCM": "1.998 cm³",
-        "fuel": "Elettrica/Benzina",
-        "make": "BMW",
-        "mileageInKm": "34.000 km",
-        "model": "X3",
-        "modelGroup": "X3",
-        "modelId": 18387,
-        "modelVersionCustom": null,
-        "modelVersionInput": "xdrive20i mhev 48V auto",
-        "motorTypeName": "xDrive20i",
-        "offerType": "U",
-        "subtitle": "AUTO SOTTOPOSTA A PROMOZIONE CONTATTECI PER INFO!",
-        "transmission": "Semiautomatico",
-        "type": "Car",
-        "variant": "X3"
-      },
-      "vehicle_details": [
-        {
-          "ariaLabel": "Chilometraggio",
-          "data": "34.000 km",
-          "iconName": "mileage_odometer"
-        },
-        {
-          "ariaLabel": "Cambio",
-          "data": "Semiautomatico",
-          "iconName": "gearbox"
-        },
-        {
-          "ariaLabel": "Anno",
-          "data": "09/2024",
-          "iconName": "calendar"
-        },
-        {
-          "ariaLabel": "Carburante",
-          "data": "Elettrica/Benzina",
-          "iconName": "gas_pump"
-        },
-        {
-          "ariaLabel": "Potenza",
-          "data": "135 kW (184 CV)",
-          "iconName": "speedometer"
-        }
-      ],
-      "version": "xdrive20i mhev 48V auto",
-      "wltp_values": []
-    },
-    {
-      "ad_tier": "T50",
-      "article_type": "Car",
-      "availability_in_days": null,
-      "available_at": null,
-      "available_now": true,
-      "available_utc": null,
-      "cross_reference_id": "1000785843",
-      "currency": "EUR",
-      "displacement_cc": 1998,
-      "electric_vehicle_banner": {
-        "label": "Ibrida",
-        "type": "hybrid"
-      },
-      "first_registration": "2023-10",
-      "fuel": "Elettrica/Benzina",
-      "fuel_type": "hybrid_petrol",
-      "has_360_image": null,
-      "has_video": null,
-      "id": "205bdfa7-3a01-4f1a-abe1-3c8d36325238",
-      "images": [
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_886c347c-b069-4d06-b53f-8a3ab32a7c43.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_b6d8d3eb-68c8-4c24-a740-057fb308cc3e.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_d6b6e19d-fc45-4828-bdd2-dd0bfa5b0ed8.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_962cd590-ff7e-4142-b633-761316550bbf.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_958f6073-4fe5-4570-bb92-37a5e160acfc.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_e8959c0f-6ae2-46f7-80c5-87b5109e066a.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_1f1d8d6f-8596-4454-9c16-af2d9f055f6b.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_1ff91976-82e0-4b7c-8d6b-5e66167447cf.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_8bdcdf87-fb99-4b66-b25a-590351a00646.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_29ae399b-ba0b-41c0-9ed8-797167ebee68.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_f54ab99a-48f8-444d-9c5e-9adeecf8d36c.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_2f4c35d1-8155-4fbe-926b-982d46469e39.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_6b1d1595-1f5f-43b9-9847-7574bc345f04.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_2e3627cb-beb1-411c-9b49-a657454fd3f0.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_41768f8a-f38b-48d2-b121-4fd32be45c07.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_f690182b-ac6f-4784-a824-4838d351c920.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_146c201a-c403-4d2c-920e-3b71ae204f47.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_e7a31a82-6bf7-41f6-bac5-d5d43017b520.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_a108d6c7-6044-4167-ab67-077270b5b895.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_fa028cdd-8546-4cbd-b59e-de7c5c92250d.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_a1d7789a-25ed-4ce8-b358-3789b159c8e1.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_162537fa-3da0-4980-bda8-4c5f1f53a7db.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_529758d9-6415-4393-9630-b0becd9f9a0d.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_e96c5a51-f80c-46c7-82f6-c7e5662fb796.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_e487af71-387a-4037-b15f-0ce18d5255b8.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_a6930682-3ef4-48e7-aa1d-55bb6af73695.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_9b7d01c3-ffc9-4285-9ec5-46d971532891.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_e791b542-24dc-4f36-b237-5325250378c5.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_d951b2a5-8631-4726-843b-9da1adfc8014.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_fefb8e57-f20d-4d9b-b78a-290077ddebd0.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_c29c1d35-1987-48fc-9c6b-e4a1c4d09a33.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_675605fe-dfce-4c40-9bfe-cc003b414645.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_786bb1a0-cfcd-408e-bd54-42abd740158d.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_3ae03ccd-e4b4-4449-9f8a-43e0586bcecb.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/205bdfa7-3a01-4f1a-abe1-3c8d36325238_29b71d7b-b485-4a74-8a19-a1f8df397f13.jpg/250x188.webp"
-      ],
-      "interest_level": "Many",
-      "is_conditional_price": false,
-      "is_damaged": null,
-      "is_deliverable": null,
-      "is_super_deal": false,
-      "is_trending": null,
-      "leasing": null,
-      "location": {
-        "city": "Giussano",
-        "countryCode": "IT",
-        "distanceToSearchLocationInKm": 27,
-        "street": "Via Viganò, 105",
-        "zip": "20833"
-      },
-      "make": "BMW",
-      "mileage_km": 65400,
-      "model": "X3",
-      "model_group": "X3",
-      "model_id": 18387,
-      "motor_type": "xDrive30e",
-      "offer_type": "U",
-      "old_price_formatted": null,
-      "online_purchase": null,
-      "online_purchase_images": [],
-      "position": 3,
-      "power_hp": 184,
-      "power_kw": 135,
-      "price": 35900,
-      "price_details": {
-        "isConditionalPrice": false,
-        "isPriceEvaluationEnabled": true,
-        "isVatLabelLegallyRequired": false,
-        "priceEvaluation": 1,
-        "priceFormatted": "€ 35.900",
-        "priceRaw": 35900,
-        "priceSuperscriptString": "1"
-      },
-      "price_evaluation": 1,
-      "price_evaluation_enabled": true,
-      "price_formatted": "€ 35.900",
-      "rating": 5,
-      "rating_count": 73,
-      "ratings_enabled": true,
-      "registration_month": 10,
-      "registration_year": 2023,
-      "result_section": "Main",
-      "result_type": "Organic",
-      "seals": [],
-      "seller": {
-        "companyName": "478 Rent srl",
-        "contactName": "478 Rent",
-        "dealer": {
-          "culture": "it-IT",
-          "isFreespeeCallTrackingEnabled": true,
-          "maxImages": 50
-        },
-        "id": "48575086",
-        "links": {
-          "imprint": "https://www.autoscout24.it/concessionari/478-rent-srl-giussano/informazioni",
-          "infoPage": "https://www.autoscout24.it/concessionari/478-rent-srl-giussano?atype=C"
-        },
-        "logo": {
-          "small": {
-            "href": "https://prod.pictures.autoscout24.net/dealer-info/48575086-original-37d6521d-d653-4011-be38-21484ccdcda3.jpeg/resize/100x50%3E/quality/90"
-          }
-        },
-        "phones": [
-          {
-            "callTo": "+3903621600294",
-            "formattedNumber": "+39 036 - 21600294",
-            "phoneType": "Office"
-          },
-          {
-            "callTo": "+393387133356",
-            "formattedNumber": "+39 338 - 7133356",
-            "phoneType": "Mobile"
-          },
-          {
-            "callTo": null,
-            "formattedNumber": "+39 338 - 7133356",
-            "phoneType": "Whatsapp"
-          }
-        ],
-        "type": "Dealer"
-      },
-      "special_conditions": [],
-      "subtitle": "OFFERTA ESCLUSIVA",
-      "title": "BMW X3",
-      "transmission": "Automatico",
-      "url": "https://www.autoscout24.it/annunci/bmw-x3-x3-xdrive30e-msport-auto-elettrica-benzina-nero-cat_ma13mo18387-205bdfa7-3a01-4f1a-abe1-3c8d36325238",
-      "variant": "X3",
-      "vat_label_required": false,
-      "vehicle": {
-        "articleType": "Car",
-        "engineDisplacementInCCM": "1.998 cm³",
-        "fuel": "Elettrica/Benzina",
-        "make": "BMW",
-        "mileageInKm": "65.400 km",
-        "model": "X3",
-        "modelGroup": "X3",
-        "modelId": 18387,
-        "modelVersionCustom": null,
-        "modelVersionInput": "X3 xdrive30e Msport auto",
-        "motorTypeName": "xDrive30e",
-        "offerType": "U",
-        "subtitle": "OFFERTA ESCLUSIVA",
-        "transmission": "Automatico",
-        "type": "Car",
-        "variant": "X3"
-      },
-      "vehicle_details": [
-        {
-          "ariaLabel": "Chilometraggio",
-          "data": "65.400 km",
-          "iconName": "mileage_odometer"
-        },
-        {
-          "ariaLabel": "Cambio",
-          "data": "Automatico",
-          "iconName": "gearbox"
-        },
-        {
-          "ariaLabel": "Anno",
-          "data": "10/2023",
-          "iconName": "calendar"
-        },
-        {
-          "ariaLabel": "Carburante",
-          "data": "Elettrica/Benzina",
-          "iconName": "gas_pump"
-        },
-        {
-          "ariaLabel": "Potenza",
-          "data": "135 kW (184 CV)",
-          "iconName": "speedometer"
-        }
-      ],
-      "version": "X3 xdrive30e Msport auto",
-      "wltp_values": [
-        "- (l/100 km)",
-        "- (g/km)"
-      ]
-    },
-    {
-      "ad_tier": "T50",
-      "article_type": "Car",
-      "availability_in_days": null,
-      "available_at": null,
-      "available_now": true,
-      "available_utc": null,
       "cross_reference_id": "177430",
       "currency": "EUR",
       "displacement_cc": 1998,
@@ -8334,7 +7963,7 @@
       "old_price_formatted": null,
       "online_purchase": null,
       "online_purchase_images": [],
-      "position": 4,
+      "position": 2,
       "power_hp": 184,
       "power_kw": 135,
       "price": 25500,
@@ -8513,7 +8142,7 @@
       "old_price_formatted": "€ 39.990,-",
       "online_purchase": null,
       "online_purchase_images": [],
-      "position": 5,
+      "position": 3,
       "power_hp": 292,
       "power_kw": 215,
       "price": 36990,
@@ -8637,178 +8266,6 @@
       "available_at": null,
       "available_now": true,
       "available_utc": null,
-      "cross_reference_id": "1389442",
-      "currency": "EUR",
-      "displacement_cc": 1998,
-      "electric_vehicle_banner": {
-        "label": "Ibrida",
-        "type": "hybrid"
-      },
-      "first_registration": "2024-01",
-      "fuel": "Elettrica/Benzina",
-      "fuel_type": "hybrid_petrol",
-      "has_360_image": null,
-      "has_video": null,
-      "id": "d9ea80d4-58ad-400f-91e9-d36ed5575450",
-      "images": [
-        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_12149891-1ff6-4dd8-8cb6-971c87f3d3af.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_2c35d46f-04c4-4897-a76d-ab9a1a220133.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_37319e9e-e64e-4ea4-8de9-abbcc7f85ab3.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_f17b9c77-c7d8-46b4-874b-82ccce4880dc.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_97446132-5d7e-4b3d-acb2-67f6452533f4.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_de9b6d8f-f1ac-4086-9a6b-dbd79f3b55b9.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_9b81af3e-6c11-43bd-9413-aebeab74e5cd.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_55de0bb9-bb18-4a6b-9775-4b04c2949002.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_2f5cb35d-5f77-44f9-a2bb-b9316d000864.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_3d3a22fd-04e8-46d1-8007-90ed362284ad.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_fea44431-6fe8-4e7a-899b-bbe739334242.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_54701049-4895-4c7d-8fc5-c8fb3b927c08.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_295ea860-be18-4163-af75-46df17fcfeb5.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_3c109f37-cecb-40f8-ab7e-71fb213e37ae.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_703a96f0-795f-4061-adf1-72e49be68c43.jpg/250x188.webp"
-      ],
-      "interest_level": "Zero",
-      "is_conditional_price": false,
-      "is_damaged": null,
-      "is_deliverable": null,
-      "is_super_deal": false,
-      "is_trending": false,
-      "leasing": null,
-      "location": {
-        "city": "San Donato Milanese - Milano - MI",
-        "countryCode": "IT",
-        "distanceToSearchLocationInKm": 9,
-        "street": "Via Zavattini, 4",
-        "zip": "20097"
-      },
-      "make": "BMW",
-      "mileage_km": 34857,
-      "model": "X3",
-      "model_group": "X3",
-      "model_id": 18387,
-      "motor_type": "xDrive20i",
-      "offer_type": "U",
-      "old_price_formatted": null,
-      "online_purchase": null,
-      "online_purchase_images": [],
-      "position": 6,
-      "power_hp": 184,
-      "power_kw": 135,
-      "price": 41000,
-      "price_details": {
-        "isConditionalPrice": false,
-        "isPriceEvaluationEnabled": true,
-        "isVatLabelLegallyRequired": false,
-        "priceEvaluation": 2,
-        "priceFormatted": "€ 41.000",
-        "priceRaw": 41000,
-        "priceSuperscriptString": "1"
-      },
-      "price_evaluation": 2,
-      "price_evaluation_enabled": true,
-      "price_formatted": "€ 41.000",
-      "rating": 4.5,
-      "rating_count": 856,
-      "ratings_enabled": true,
-      "registration_month": 1,
-      "registration_year": 2024,
-      "result_section": "Main",
-      "result_type": "Organic",
-      "seals": [],
-      "seller": {
-        "companyName": "BYmyCAR Milano",
-        "contactName": "BYmyCAR Sedi: Milano - San Donato Milanese",
-        "dealer": {
-          "culture": "it-IT",
-          "isFreespeeCallTrackingEnabled": true,
-          "maxImages": 50
-        },
-        "id": "12158",
-        "links": {
-          "imprint": "https://www.autoscout24.it/concessionari/bymycar-milano-san-donato-milanese-milano-mi/informazioni",
-          "infoPage": "https://www.autoscout24.it/concessionari/bymycar-milano-san-donato-milanese-milano-mi?atype=C"
-        },
-        "logo": {
-          "small": {
-            "href": "https://prod.pictures.autoscout24.net/dealer-info/12158-original-f7f70fb8-c677-4532-89d2-db09a51cef17.png/resize/100x50%3E/quality/90"
-          }
-        },
-        "phones": [
-          {
-            "callTo": "+390230452624",
-            "formattedNumber": "+39 023 - 0452624",
-            "phoneType": "Office"
-          },
-          {
-            "callTo": "+390281260430",
-            "formattedNumber": "+39 02 - 81260430",
-            "phoneType": "Office"
-          }
-        ],
-        "type": "Dealer"
-      },
-      "special_conditions": [],
-      "subtitle": "Sedili sportivi, Trazione integrale, Fari LED, Sistema antibloccaggio dei freni, Specchietti laterali elettrici, Chiusura centralizzata, Regolatore di velocità, Airbag testa",
-      "title": "BMW X3",
-      "transmission": "Automatico",
-      "url": "https://www.autoscout24.it/annunci/bmw-x3-xdrive20i-mhev-48v-msport-auto-elettrica-benzina-nero-cat_ma13mo18387-d9ea80d4-58ad-400f-91e9-d36ed5575450",
-      "variant": "X3",
-      "vat_label_required": false,
-      "vehicle": {
-        "articleType": "Car",
-        "engineDisplacementInCCM": "1.998 cm³",
-        "fuel": "Elettrica/Benzina",
-        "make": "BMW",
-        "mileageInKm": "34.857 km",
-        "model": "X3",
-        "modelGroup": "X3",
-        "modelId": 18387,
-        "modelVersionCustom": null,
-        "modelVersionInput": "xdrive20i mhev 48V Msport auto",
-        "motorTypeName": "xDrive20i",
-        "offerType": "U",
-        "subtitle": "Sedili sportivi, Trazione integrale, Fari LED, Sistema antibloccaggio dei freni, Specchietti laterali elettrici, Chiusura centralizzata, Regolatore di velocità, Airbag testa",
-        "transmission": "Automatico",
-        "type": "Car",
-        "variant": "X3"
-      },
-      "vehicle_details": [
-        {
-          "ariaLabel": "Chilometraggio",
-          "data": "34.857 km",
-          "iconName": "mileage_odometer"
-        },
-        {
-          "ariaLabel": "Cambio",
-          "data": "Automatico",
-          "iconName": "gearbox"
-        },
-        {
-          "ariaLabel": "Anno",
-          "data": "01/2024",
-          "iconName": "calendar"
-        },
-        {
-          "ariaLabel": "Carburante",
-          "data": "Elettrica/Benzina",
-          "iconName": "gas_pump"
-        },
-        {
-          "ariaLabel": "Potenza",
-          "data": "135 kW (184 CV)",
-          "iconName": "speedometer"
-        }
-      ],
-      "version": "xdrive20i mhev 48V Msport auto",
-      "wltp_values": []
-    },
-    {
-      "ad_tier": "T50",
-      "article_type": "Car",
-      "availability_in_days": null,
-      "available_at": null,
-      "available_now": true,
-      "available_utc": null,
       "cross_reference_id": "166607",
       "currency": "EUR",
       "displacement_cc": 1998,
@@ -8858,7 +8315,7 @@
       "old_price_formatted": null,
       "online_purchase": null,
       "online_purchase_images": [],
-      "position": 7,
+      "position": 4,
       "power_hp": 184,
       "power_kw": 135,
       "price": 27900,
@@ -8976,6 +8433,178 @@
       "available_at": null,
       "available_now": true,
       "available_utc": null,
+      "cross_reference_id": "1389442",
+      "currency": "EUR",
+      "displacement_cc": 1998,
+      "electric_vehicle_banner": {
+        "label": "Ibrida",
+        "type": "hybrid"
+      },
+      "first_registration": "2024-01",
+      "fuel": "Elettrica/Benzina",
+      "fuel_type": "hybrid_petrol",
+      "has_360_image": null,
+      "has_video": null,
+      "id": "d9ea80d4-58ad-400f-91e9-d36ed5575450",
+      "images": [
+        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_12149891-1ff6-4dd8-8cb6-971c87f3d3af.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_2c35d46f-04c4-4897-a76d-ab9a1a220133.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_37319e9e-e64e-4ea4-8de9-abbcc7f85ab3.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_f17b9c77-c7d8-46b4-874b-82ccce4880dc.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_97446132-5d7e-4b3d-acb2-67f6452533f4.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_de9b6d8f-f1ac-4086-9a6b-dbd79f3b55b9.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_9b81af3e-6c11-43bd-9413-aebeab74e5cd.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_55de0bb9-bb18-4a6b-9775-4b04c2949002.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_2f5cb35d-5f77-44f9-a2bb-b9316d000864.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_3d3a22fd-04e8-46d1-8007-90ed362284ad.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_fea44431-6fe8-4e7a-899b-bbe739334242.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_54701049-4895-4c7d-8fc5-c8fb3b927c08.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_295ea860-be18-4163-af75-46df17fcfeb5.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_3c109f37-cecb-40f8-ab7e-71fb213e37ae.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/d9ea80d4-58ad-400f-91e9-d36ed5575450_703a96f0-795f-4061-adf1-72e49be68c43.jpg/250x188.webp"
+      ],
+      "interest_level": "Zero",
+      "is_conditional_price": false,
+      "is_damaged": null,
+      "is_deliverable": null,
+      "is_super_deal": false,
+      "is_trending": false,
+      "leasing": null,
+      "location": {
+        "city": "San Donato Milanese - Milano - MI",
+        "countryCode": "IT",
+        "distanceToSearchLocationInKm": 9,
+        "street": "Via Zavattini, 4",
+        "zip": "20097"
+      },
+      "make": "BMW",
+      "mileage_km": 34857,
+      "model": "X3",
+      "model_group": "X3",
+      "model_id": 18387,
+      "motor_type": "xDrive20i",
+      "offer_type": "U",
+      "old_price_formatted": null,
+      "online_purchase": null,
+      "online_purchase_images": [],
+      "position": 5,
+      "power_hp": 184,
+      "power_kw": 135,
+      "price": 41000,
+      "price_details": {
+        "isConditionalPrice": false,
+        "isPriceEvaluationEnabled": true,
+        "isVatLabelLegallyRequired": false,
+        "priceEvaluation": 2,
+        "priceFormatted": "€ 41.000",
+        "priceRaw": 41000,
+        "priceSuperscriptString": "1"
+      },
+      "price_evaluation": 2,
+      "price_evaluation_enabled": true,
+      "price_formatted": "€ 41.000",
+      "rating": 4.5,
+      "rating_count": 856,
+      "ratings_enabled": true,
+      "registration_month": 1,
+      "registration_year": 2024,
+      "result_section": "Main",
+      "result_type": "Organic",
+      "seals": [],
+      "seller": {
+        "companyName": "BYmyCAR Milano",
+        "contactName": "BYmyCAR Sedi: Milano - San Donato Milanese",
+        "dealer": {
+          "culture": "it-IT",
+          "isFreespeeCallTrackingEnabled": true,
+          "maxImages": 50
+        },
+        "id": "12158",
+        "links": {
+          "imprint": "https://www.autoscout24.it/concessionari/bymycar-milano-san-donato-milanese-milano-mi/informazioni",
+          "infoPage": "https://www.autoscout24.it/concessionari/bymycar-milano-san-donato-milanese-milano-mi?atype=C"
+        },
+        "logo": {
+          "small": {
+            "href": "https://prod.pictures.autoscout24.net/dealer-info/12158-original-f7f70fb8-c677-4532-89d2-db09a51cef17.png/resize/100x50%3E/quality/90"
+          }
+        },
+        "phones": [
+          {
+            "callTo": "+390230452624",
+            "formattedNumber": "+39 023 - 0452624",
+            "phoneType": "Office"
+          },
+          {
+            "callTo": "+390281260430",
+            "formattedNumber": "+39 02 - 81260430",
+            "phoneType": "Office"
+          }
+        ],
+        "type": "Dealer"
+      },
+      "special_conditions": [],
+      "subtitle": "Sedili sportivi, Trazione integrale, Fari LED, Sistema antibloccaggio dei freni, Specchietti laterali elettrici, Chiusura centralizzata, Regolatore di velocità, Airbag testa",
+      "title": "BMW X3",
+      "transmission": "Automatico",
+      "url": "https://www.autoscout24.it/annunci/bmw-x3-xdrive20i-mhev-48v-msport-auto-elettrica-benzina-nero-cat_ma13mo18387-d9ea80d4-58ad-400f-91e9-d36ed5575450",
+      "variant": "X3",
+      "vat_label_required": false,
+      "vehicle": {
+        "articleType": "Car",
+        "engineDisplacementInCCM": "1.998 cm³",
+        "fuel": "Elettrica/Benzina",
+        "make": "BMW",
+        "mileageInKm": "34.857 km",
+        "model": "X3",
+        "modelGroup": "X3",
+        "modelId": 18387,
+        "modelVersionCustom": null,
+        "modelVersionInput": "xdrive20i mhev 48V Msport auto",
+        "motorTypeName": "xDrive20i",
+        "offerType": "U",
+        "subtitle": "Sedili sportivi, Trazione integrale, Fari LED, Sistema antibloccaggio dei freni, Specchietti laterali elettrici, Chiusura centralizzata, Regolatore di velocità, Airbag testa",
+        "transmission": "Automatico",
+        "type": "Car",
+        "variant": "X3"
+      },
+      "vehicle_details": [
+        {
+          "ariaLabel": "Chilometraggio",
+          "data": "34.857 km",
+          "iconName": "mileage_odometer"
+        },
+        {
+          "ariaLabel": "Cambio",
+          "data": "Automatico",
+          "iconName": "gearbox"
+        },
+        {
+          "ariaLabel": "Anno",
+          "data": "01/2024",
+          "iconName": "calendar"
+        },
+        {
+          "ariaLabel": "Carburante",
+          "data": "Elettrica/Benzina",
+          "iconName": "gas_pump"
+        },
+        {
+          "ariaLabel": "Potenza",
+          "data": "135 kW (184 CV)",
+          "iconName": "speedometer"
+        }
+      ],
+      "version": "xdrive20i mhev 48V Msport auto",
+      "wltp_values": []
+    },
+    {
+      "ad_tier": "T50",
+      "article_type": "Car",
+      "availability_in_days": null,
+      "available_at": null,
+      "available_now": true,
+      "available_utc": null,
       "cross_reference_id": "175991",
       "currency": "EUR",
       "displacement_cc": 1998,
@@ -9029,7 +8658,7 @@
       "old_price_formatted": null,
       "online_purchase": null,
       "online_purchase_images": [],
-      "position": 8,
+      "position": 6,
       "power_hp": 184,
       "power_kw": 135,
       "price": 28500,
@@ -9208,7 +8837,7 @@
       "old_price_formatted": null,
       "online_purchase": null,
       "online_purchase_images": [],
-      "position": 9,
+      "position": 7,
       "power_hp": 184,
       "power_kw": 135,
       "price": 37500,
@@ -9315,183 +8944,6 @@
       "wltp_values": []
     },
     {
-      "ad_tier": "T30",
-      "article_type": "Car",
-      "availability_in_days": null,
-      "available_at": null,
-      "available_now": true,
-      "available_utc": null,
-      "cross_reference_id": null,
-      "currency": "EUR",
-      "displacement_cc": 1998,
-      "electric_vehicle_banner": {
-        "label": "Ibrida",
-        "type": "hybrid"
-      },
-      "first_registration": "2024-07",
-      "fuel": "Elettrica/Benzina",
-      "fuel_type": "hybrid_petrol",
-      "has_360_image": null,
-      "has_video": null,
-      "id": "eaead7ff-6776-4b23-8096-a9594f1e8cdb",
-      "images": [
-        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_93a9836c-046b-4110-b8e6-314fc5e81036.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_e8c448b7-0cfe-4a06-84c7-e1219a6c1e57.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_01a3efd7-04ad-4dc5-bb17-1c352454f716.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_d34deb6e-4bcc-41e9-bd45-e5c6c2f46af1.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_f6058ad0-7312-40a7-ae9f-50771f24a74e.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_12dadd7a-a355-4131-82a9-e8a9ae508179.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_17fce79a-6e09-4d8c-934f-94f8403d6470.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_edbd117b-f267-4834-aa7a-88b3b329bfe8.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_de9bcc57-6241-44b5-981e-384d16644769.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_29465846-a957-43f8-9605-6172567dec8b.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_7bba29ae-b95a-47e3-84b7-ccf1a40c29bd.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_94cc3429-f6f3-4683-b928-f8f4d94abe13.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_7efb95a5-f286-45ae-8fdc-412d09af9d27.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_f3f7ea70-0089-4982-af53-4a277ed59a8e.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_7e5eae27-5b97-4aa7-9d6b-ca1aa04e5d45.jpg/250x188.webp"
-      ],
-      "interest_level": "Some",
-      "is_conditional_price": true,
-      "is_damaged": null,
-      "is_deliverable": null,
-      "is_super_deal": false,
-      "is_trending": false,
-      "leasing": null,
-      "location": {
-        "city": "Monza MB",
-        "countryCode": "IT",
-        "distanceToSearchLocationInKm": 16,
-        "street": "Viale Sicilia, 64",
-        "zip": "20900"
-      },
-      "make": "BMW",
-      "mileage_km": 28900,
-      "model": "X3",
-      "model_group": "X3",
-      "model_id": 18387,
-      "motor_type": "xDrive20i",
-      "offer_type": "U",
-      "old_price_formatted": null,
-      "online_purchase": null,
-      "online_purchase_images": [],
-      "position": 10,
-      "power_hp": 184,
-      "power_kw": 135,
-      "price": 44890,
-      "price_details": {
-        "isConditionalPrice": true,
-        "isPriceEvaluationEnabled": true,
-        "isVatLabelLegallyRequired": false,
-        "priceEvaluation": 2,
-        "priceFormatted": "€ 44.890",
-        "priceRaw": 44890,
-        "priceSuperscriptString": "1"
-      },
-      "price_evaluation": 2,
-      "price_evaluation_enabled": true,
-      "price_formatted": "€ 44.890",
-      "rating": 5,
-      "rating_count": 210,
-      "ratings_enabled": true,
-      "registration_month": 7,
-      "registration_year": 2024,
-      "result_section": "Main",
-      "result_type": "Organic",
-      "seals": [],
-      "seller": {
-        "companyName": "Parisi Dakar",
-        "contactName": "Responsabile Vendite",
-        "dealer": {
-          "culture": "it-IT",
-          "isFreespeeCallTrackingEnabled": true,
-          "maxImages": 15
-        },
-        "id": "22390404",
-        "links": {
-          "imprint": "https://www.autoscout24.it/concessionari/parisi-dakar/informazioni",
-          "infoPage": "https://www.autoscout24.it/concessionari/parisi-dakar?atype=C"
-        },
-        "logo": {
-          "small": {
-            "href": "https://prod.pictures.autoscout24.net/dealer-info/22390404-original-db5972ef-e268-439b-a2f1-e6313fd258f3.jpg/resize/100x50%3E/quality/90"
-          }
-        },
-        "phones": [
-          {
-            "callTo": "+390399301909",
-            "formattedNumber": "+39 039 - 9301909",
-            "phoneType": "Office"
-          },
-          {
-            "callTo": "+390399052425",
-            "formattedNumber": "+39 039 - 9052425",
-            "phoneType": "Office"
-          },
-          {
-            "callTo": null,
-            "formattedNumber": "+39 366 - 3159233",
-            "phoneType": "Whatsapp"
-          }
-        ],
-        "type": "Dealer"
-      },
-      "special_conditions": [],
-      "subtitle": "**PROMO PARISI GROUP**",
-      "title": "BMW X3",
-      "transmission": "Automatico",
-      "url": "https://www.autoscout24.it/annunci/bmw-x3-xdrive-20i-48v-msport-promo-parisi-group-elettrica-benzina-grigio-cat_ma13mo18387-eaead7ff-6776-4b23-8096-a9594f1e8cdb",
-      "variant": "X3",
-      "vat_label_required": false,
-      "vehicle": {
-        "articleType": "Car",
-        "engineDisplacementInCCM": "1.998 cm³",
-        "fuel": "Elettrica/Benzina",
-        "make": "BMW",
-        "mileageInKm": "28.900 km",
-        "model": "X3",
-        "modelGroup": "X3",
-        "modelId": 18387,
-        "modelVersionCustom": null,
-        "modelVersionInput": "xDrive 20i 48V Msport *PROMO PARISI GROUP*",
-        "motorTypeName": "xDrive20i",
-        "offerType": "U",
-        "subtitle": "**PROMO PARISI GROUP**",
-        "transmission": "Automatico",
-        "type": "Car",
-        "variant": "X3"
-      },
-      "vehicle_details": [
-        {
-          "ariaLabel": "Chilometraggio",
-          "data": "28.900 km",
-          "iconName": "mileage_odometer"
-        },
-        {
-          "ariaLabel": "Cambio",
-          "data": "Automatico",
-          "iconName": "gearbox"
-        },
-        {
-          "ariaLabel": "Anno",
-          "data": "07/2024",
-          "iconName": "calendar"
-        },
-        {
-          "ariaLabel": "Carburante",
-          "data": "Elettrica/Benzina",
-          "iconName": "gas_pump"
-        },
-        {
-          "ariaLabel": "Potenza",
-          "data": "135 kW (184 CV)",
-          "iconName": "speedometer"
-        }
-      ],
-      "version": "xDrive 20i 48V Msport *PROMO PARISI GROUP*",
-      "wltp_values": []
-    },
-    {
       "ad_tier": "T50",
       "article_type": "Car",
       "availability_in_days": null,
@@ -9575,7 +9027,7 @@
       "old_price_formatted": null,
       "online_purchase": null,
       "online_purchase_images": [],
-      "position": 11,
+      "position": 8,
       "power_hp": 190,
       "power_kw": 140,
       "price": 68900,
@@ -9692,6 +9144,183 @@
       "wltp_values": []
     },
     {
+      "ad_tier": "T30",
+      "article_type": "Car",
+      "availability_in_days": null,
+      "available_at": null,
+      "available_now": true,
+      "available_utc": null,
+      "cross_reference_id": null,
+      "currency": "EUR",
+      "displacement_cc": 1998,
+      "electric_vehicle_banner": {
+        "label": "Ibrida",
+        "type": "hybrid"
+      },
+      "first_registration": "2024-07",
+      "fuel": "Elettrica/Benzina",
+      "fuel_type": "hybrid_petrol",
+      "has_360_image": null,
+      "has_video": null,
+      "id": "eaead7ff-6776-4b23-8096-a9594f1e8cdb",
+      "images": [
+        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_93a9836c-046b-4110-b8e6-314fc5e81036.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_e8c448b7-0cfe-4a06-84c7-e1219a6c1e57.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_01a3efd7-04ad-4dc5-bb17-1c352454f716.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_d34deb6e-4bcc-41e9-bd45-e5c6c2f46af1.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_f6058ad0-7312-40a7-ae9f-50771f24a74e.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_12dadd7a-a355-4131-82a9-e8a9ae508179.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_17fce79a-6e09-4d8c-934f-94f8403d6470.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_edbd117b-f267-4834-aa7a-88b3b329bfe8.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_de9bcc57-6241-44b5-981e-384d16644769.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_29465846-a957-43f8-9605-6172567dec8b.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_7bba29ae-b95a-47e3-84b7-ccf1a40c29bd.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_94cc3429-f6f3-4683-b928-f8f4d94abe13.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_7efb95a5-f286-45ae-8fdc-412d09af9d27.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_f3f7ea70-0089-4982-af53-4a277ed59a8e.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/eaead7ff-6776-4b23-8096-a9594f1e8cdb_7e5eae27-5b97-4aa7-9d6b-ca1aa04e5d45.jpg/250x188.webp"
+      ],
+      "interest_level": "Some",
+      "is_conditional_price": true,
+      "is_damaged": null,
+      "is_deliverable": null,
+      "is_super_deal": false,
+      "is_trending": false,
+      "leasing": null,
+      "location": {
+        "city": "Monza MB",
+        "countryCode": "IT",
+        "distanceToSearchLocationInKm": 16,
+        "street": "Viale Sicilia, 64",
+        "zip": "20900"
+      },
+      "make": "BMW",
+      "mileage_km": 28900,
+      "model": "X3",
+      "model_group": "X3",
+      "model_id": 18387,
+      "motor_type": "xDrive20i",
+      "offer_type": "U",
+      "old_price_formatted": null,
+      "online_purchase": null,
+      "online_purchase_images": [],
+      "position": 9,
+      "power_hp": 184,
+      "power_kw": 135,
+      "price": 44890,
+      "price_details": {
+        "isConditionalPrice": true,
+        "isPriceEvaluationEnabled": true,
+        "isVatLabelLegallyRequired": false,
+        "priceEvaluation": 2,
+        "priceFormatted": "€ 44.890",
+        "priceRaw": 44890,
+        "priceSuperscriptString": "1"
+      },
+      "price_evaluation": 2,
+      "price_evaluation_enabled": true,
+      "price_formatted": "€ 44.890",
+      "rating": 5,
+      "rating_count": 210,
+      "ratings_enabled": true,
+      "registration_month": 7,
+      "registration_year": 2024,
+      "result_section": "Main",
+      "result_type": "Organic",
+      "seals": [],
+      "seller": {
+        "companyName": "Parisi Dakar",
+        "contactName": "Responsabile Vendite",
+        "dealer": {
+          "culture": "it-IT",
+          "isFreespeeCallTrackingEnabled": true,
+          "maxImages": 15
+        },
+        "id": "22390404",
+        "links": {
+          "imprint": "https://www.autoscout24.it/concessionari/parisi-dakar/informazioni",
+          "infoPage": "https://www.autoscout24.it/concessionari/parisi-dakar?atype=C"
+        },
+        "logo": {
+          "small": {
+            "href": "https://prod.pictures.autoscout24.net/dealer-info/22390404-original-db5972ef-e268-439b-a2f1-e6313fd258f3.jpg/resize/100x50%3E/quality/90"
+          }
+        },
+        "phones": [
+          {
+            "callTo": "+390399301909",
+            "formattedNumber": "+39 039 - 9301909",
+            "phoneType": "Office"
+          },
+          {
+            "callTo": "+390399052425",
+            "formattedNumber": "+39 039 - 9052425",
+            "phoneType": "Office"
+          },
+          {
+            "callTo": null,
+            "formattedNumber": "+39 366 - 3159233",
+            "phoneType": "Whatsapp"
+          }
+        ],
+        "type": "Dealer"
+      },
+      "special_conditions": [],
+      "subtitle": "**PROMO PARISI GROUP**",
+      "title": "BMW X3",
+      "transmission": "Automatico",
+      "url": "https://www.autoscout24.it/annunci/bmw-x3-xdrive-20i-48v-msport-promo-parisi-group-elettrica-benzina-grigio-cat_ma13mo18387-eaead7ff-6776-4b23-8096-a9594f1e8cdb",
+      "variant": "X3",
+      "vat_label_required": false,
+      "vehicle": {
+        "articleType": "Car",
+        "engineDisplacementInCCM": "1.998 cm³",
+        "fuel": "Elettrica/Benzina",
+        "make": "BMW",
+        "mileageInKm": "28.900 km",
+        "model": "X3",
+        "modelGroup": "X3",
+        "modelId": 18387,
+        "modelVersionCustom": null,
+        "modelVersionInput": "xDrive 20i 48V Msport *PROMO PARISI GROUP*",
+        "motorTypeName": "xDrive20i",
+        "offerType": "U",
+        "subtitle": "**PROMO PARISI GROUP**",
+        "transmission": "Automatico",
+        "type": "Car",
+        "variant": "X3"
+      },
+      "vehicle_details": [
+        {
+          "ariaLabel": "Chilometraggio",
+          "data": "28.900 km",
+          "iconName": "mileage_odometer"
+        },
+        {
+          "ariaLabel": "Cambio",
+          "data": "Automatico",
+          "iconName": "gearbox"
+        },
+        {
+          "ariaLabel": "Anno",
+          "data": "07/2024",
+          "iconName": "calendar"
+        },
+        {
+          "ariaLabel": "Carburante",
+          "data": "Elettrica/Benzina",
+          "iconName": "gas_pump"
+        },
+        {
+          "ariaLabel": "Potenza",
+          "data": "135 kW (184 CV)",
+          "iconName": "speedometer"
+        }
+      ],
+      "version": "xDrive 20i 48V Msport *PROMO PARISI GROUP*",
+      "wltp_values": []
+    },
+    {
       "ad_tier": "T10",
       "article_type": "Car",
       "availability_in_days": null,
@@ -9750,7 +9379,7 @@
       "old_price_formatted": null,
       "online_purchase": null,
       "online_purchase_images": [],
-      "position": 12,
+      "position": 10,
       "power_hp": 184,
       "power_kw": 135,
       "price": 19600,
@@ -9856,176 +9485,6 @@
       "available_at": null,
       "available_now": true,
       "available_utc": null,
-      "cross_reference_id": "1000978761",
-      "currency": "EUR",
-      "displacement_cc": 1998,
-      "electric_vehicle_banner": {
-        "label": "Ibrida",
-        "type": "hybrid"
-      },
-      "first_registration": "2022-08",
-      "fuel": "Elettrica/Benzina",
-      "fuel_type": "hybrid_petrol",
-      "has_360_image": null,
-      "has_video": null,
-      "id": "2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7",
-      "images": [
-        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_1d15ba90-f316-43e5-995c-ffdc733067cd.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_b256b1f5-6082-4a12-898e-56424d58bac4.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_e15157fd-e230-4427-84c1-a80fd0611ece.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_45e477ea-054c-4b00-aabe-9762a67ff382.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_19c604b9-c83e-45a6-8c20-45fa4a1bc5b0.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_11921492-dbb0-4352-a97b-6195cfa7e03e.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_4f145431-621f-4d21-befc-7f75ed23ec1f.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_7448892e-2f82-4709-a4e6-23aabcc5c410.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_92a21acb-28d5-46e9-b974-dbddc96d7c47.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_478c2c13-d830-4700-b886-68bf16788f16.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_c77b5966-1adb-418d-be77-75d47c6655e4.png/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_dbfd4fe2-e3e8-4f45-b6ca-5f18461a1f13.png/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_55ba4f56-7f25-443d-acee-2cacbf2c3522.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_b8b8933d-1a7d-4a2d-84e2-04c379e85db1.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_f5cfba67-52b9-43a6-bfb2-ca52f674486b.jpg/250x188.webp"
-      ],
-      "interest_level": "Zero",
-      "is_conditional_price": false,
-      "is_damaged": null,
-      "is_deliverable": null,
-      "is_super_deal": false,
-      "is_trending": false,
-      "leasing": null,
-      "location": {
-        "city": "Vaiano Cremasco - Cremona - CR",
-        "countryCode": "IT",
-        "distanceToSearchLocationInKm": 34,
-        "street": "Via Ugo Stringa,57",
-        "zip": "26010"
-      },
-      "make": "BMW",
-      "mileage_km": 56000,
-      "model": "X3",
-      "model_group": "X3",
-      "model_id": 18387,
-      "motor_type": "xDrive30e",
-      "offer_type": "U",
-      "old_price_formatted": null,
-      "online_purchase": null,
-      "online_purchase_images": [],
-      "position": 13,
-      "power_hp": 184,
-      "power_kw": 135,
-      "price": 32800,
-      "price_details": {
-        "isConditionalPrice": false,
-        "isPriceEvaluationEnabled": true,
-        "isVatLabelLegallyRequired": false,
-        "priceEvaluation": 3,
-        "priceFormatted": "€ 32.800",
-        "priceRaw": 32800,
-        "priceSuperscriptString": "1"
-      },
-      "price_evaluation": 3,
-      "price_evaluation_enabled": true,
-      "price_formatted": "€ 32.800",
-      "rating": 4.5,
-      "rating_count": 380,
-      "ratings_enabled": true,
-      "registration_month": 8,
-      "registration_year": 2022,
-      "result_section": "Main",
-      "result_type": "Organic",
-      "seals": [],
-      "seller": {
-        "companyName": "Pluricar Srl",
-        "contactName": "Pluricar - Sede Vaiano Cremasco",
-        "dealer": {
-          "culture": "it-IT",
-          "isFreespeeCallTrackingEnabled": true,
-          "maxImages": 15
-        },
-        "id": "12026",
-        "links": {
-          "imprint": "https://www.autoscout24.it/concessionari/pluricar-srl/informazioni",
-          "infoPage": "https://www.autoscout24.it/concessionari/pluricar-srl?atype=C"
-        },
-        "phones": [
-          {
-            "callTo": "+390307641501",
-            "formattedNumber": "+39 030 - 7641501",
-            "phoneType": "Office"
-          },
-          {
-            "callTo": null,
-            "formattedNumber": "+39 0372 - 1972015",
-            "phoneType": "Whatsapp"
-          }
-        ],
-        "type": "Dealer"
-      },
-      "special_conditions": [],
-      "subtitle": null,
-      "title": "BMW X3",
-      "transmission": "Automatico",
-      "url": "https://www.autoscout24.it/annunci/bmw-x3-xdrive30e-auto-pelle-telecamere-360-cerchi-20-elettrica-benzina-grigio-cat_ma13mo18387-2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7",
-      "variant": "X3",
-      "vat_label_required": false,
-      "vehicle": {
-        "articleType": "Car",
-        "engineDisplacementInCCM": "1.998 cm³",
-        "fuel": "Elettrica/Benzina",
-        "make": "BMW",
-        "mileageInKm": "56.000 km",
-        "model": "X3",
-        "modelGroup": "X3",
-        "modelId": 18387,
-        "modelVersionCustom": null,
-        "modelVersionInput": "xDrive30e auto Pelle Telecamere 360° Cerchi 20\"",
-        "motorTypeName": "xDrive30e",
-        "offerType": "U",
-        "subtitle": null,
-        "transmission": "Automatico",
-        "type": "Car",
-        "variant": "X3"
-      },
-      "vehicle_details": [
-        {
-          "ariaLabel": "Chilometraggio",
-          "data": "56.000 km",
-          "iconName": "mileage_odometer"
-        },
-        {
-          "ariaLabel": "Cambio",
-          "data": "Automatico",
-          "iconName": "gearbox"
-        },
-        {
-          "ariaLabel": "Anno",
-          "data": "08/2022",
-          "iconName": "calendar"
-        },
-        {
-          "ariaLabel": "Carburante",
-          "data": "Elettrica/Benzina",
-          "iconName": "gas_pump"
-        },
-        {
-          "ariaLabel": "Potenza",
-          "data": "135 kW (184 CV)",
-          "iconName": "speedometer"
-        }
-      ],
-      "version": "xDrive30e auto Pelle Telecamere 360° Cerchi 20\"",
-      "wltp_values": [
-        "- (l/100 km)",
-        "- (g/km)"
-      ]
-    },
-    {
-      "ad_tier": "T10",
-      "article_type": "Car",
-      "availability_in_days": null,
-      "available_at": null,
-      "available_now": true,
-      "available_utc": null,
       "cross_reference_id": "187763",
       "currency": "EUR",
       "displacement_cc": 1998,
@@ -10080,7 +9539,7 @@
       "old_price_formatted": null,
       "online_purchase": null,
       "online_purchase_images": [],
-      "position": 14,
+      "position": 11,
       "power_hp": 299,
       "power_kw": 220,
       "price": 49098,
@@ -10198,6 +9657,177 @@
       "available_at": null,
       "available_now": true,
       "available_utc": null,
+      "cross_reference_id": "982e7595-f58a-40e2-9949-1f0139b19487",
+      "currency": "EUR",
+      "displacement_cc": 1998,
+      "electric_vehicle_banner": {
+        "label": "Ibrida",
+        "type": "hybrid"
+      },
+      "first_registration": "2024-09",
+      "fuel": "Elettrica/Benzina",
+      "fuel_type": "hybrid_petrol",
+      "has_360_image": null,
+      "has_video": null,
+      "id": "6318a764-5634-422e-80b0-cc8a534e3fd5",
+      "images": [
+        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_604e4a08-0779-4e81-bf99-67cda995760e.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_84a86cc9-41f9-4394-96f0-f25f4d690576.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_f798882e-6a0e-47bc-abbb-7088d8e17952.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_ae85fc2b-917a-499a-a7f1-6f967819ceb0.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_e28fda8e-c891-49c1-99bc-b607edf2cd63.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_e58dbf24-7a67-4154-a611-1a6b009bf5fd.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_8b4f077b-0240-40ae-9611-ee4ede663159.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_554ba620-d36c-4fff-acef-f0b850325498.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_a2f82dc6-56c8-41d5-8fb8-9abd9e3fd892.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_bbd9af99-1e49-40c5-9162-89db5768963f.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_b1c4b516-df4f-4f52-b207-b33820e724ea.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_7b94cecb-405e-4a8f-a1d7-e8e98803ac4f.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_a0662c03-9704-436f-b3fc-244e0a9d5187.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_bd769076-9642-40c5-945f-85731fd5bb7f.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/6318a764-5634-422e-80b0-cc8a534e3fd5_020a82b9-487b-47a6-b37f-0b49a4a91ab7.jpg/250x188.webp"
+      ],
+      "interest_level": "Many",
+      "is_conditional_price": false,
+      "is_damaged": null,
+      "is_deliverable": null,
+      "is_super_deal": false,
+      "is_trending": null,
+      "leasing": null,
+      "location": {
+        "city": "Cusago - Milano - MI",
+        "countryCode": "IT",
+        "distanceToSearchLocationInKm": 12,
+        "street": "Via Baggio, 38/40",
+        "zip": "20047"
+      },
+      "make": "BMW",
+      "mileage_km": 34000,
+      "model": "X3",
+      "model_group": "X3",
+      "model_id": 18387,
+      "motor_type": "xDrive20i",
+      "offer_type": "U",
+      "old_price_formatted": null,
+      "online_purchase": null,
+      "online_purchase_images": [],
+      "position": 12,
+      "power_hp": 184,
+      "power_kw": 135,
+      "price": 38999,
+      "price_details": {
+        "isConditionalPrice": false,
+        "isPriceEvaluationEnabled": true,
+        "isVatLabelLegallyRequired": false,
+        "priceEvaluation": 1,
+        "priceFormatted": "€ 38.999",
+        "priceRaw": 38999
+      },
+      "price_evaluation": 1,
+      "price_evaluation_enabled": true,
+      "price_formatted": "€ 38.999",
+      "rating": 4.5,
+      "rating_count": 86,
+      "ratings_enabled": true,
+      "registration_month": 9,
+      "registration_year": 2024,
+      "result_section": "Main",
+      "result_type": "Organic",
+      "seals": [],
+      "seller": {
+        "companyName": "Cambio Auto FG",
+        "contactName": "consulente commerciale",
+        "dealer": {
+          "culture": "it-IT",
+          "isFreespeeCallTrackingEnabled": true,
+          "maxImages": 50
+        },
+        "id": "45425387",
+        "links": {
+          "imprint": "https://www.autoscout24.it/concessionari/cambio-auto-fg/informazioni",
+          "infoPage": "https://www.autoscout24.it/concessionari/cambio-auto-fg?atype=C"
+        },
+        "logo": {
+          "small": {
+            "href": "https://prod.pictures.autoscout24.net/dealer-info/45425387-original-c09560e3-ad39-4759-b29f-26be58161a97.jpg/resize/100x50%3E/quality/90"
+          }
+        },
+        "phones": [
+          {
+            "callTo": "+3902124127092",
+            "formattedNumber": "+39 021 - 24127092",
+            "phoneType": "Office"
+          },
+          {
+            "callTo": null,
+            "formattedNumber": "+39 02 - 82396936",
+            "phoneType": "Whatsapp"
+          }
+        ],
+        "type": "Dealer"
+      },
+      "special_conditions": [],
+      "subtitle": "AUTO SOTTOPOSTA A PROMOZIONE CONTATTECI PER INFO!",
+      "title": "BMW X3",
+      "transmission": "Semiautomatico",
+      "url": "https://www.autoscout24.it/annunci/bmw-x3-xdrive20i-mhev-48v-auto-elettrica-benzina-bianco-cat_ma13mo18387-6318a764-5634-422e-80b0-cc8a534e3fd5",
+      "variant": "X3",
+      "vat_label_required": false,
+      "vehicle": {
+        "articleType": "Car",
+        "engineDisplacementInCCM": "1.998 cm³",
+        "fuel": "Elettrica/Benzina",
+        "make": "BMW",
+        "mileageInKm": "34.000 km",
+        "model": "X3",
+        "modelGroup": "X3",
+        "modelId": 18387,
+        "modelVersionCustom": null,
+        "modelVersionInput": "xdrive20i mhev 48V auto",
+        "motorTypeName": "xDrive20i",
+        "offerType": "U",
+        "subtitle": "AUTO SOTTOPOSTA A PROMOZIONE CONTATTECI PER INFO!",
+        "transmission": "Semiautomatico",
+        "type": "Car",
+        "variant": "X3"
+      },
+      "vehicle_details": [
+        {
+          "ariaLabel": "Chilometraggio",
+          "data": "34.000 km",
+          "iconName": "mileage_odometer"
+        },
+        {
+          "ariaLabel": "Cambio",
+          "data": "Semiautomatico",
+          "iconName": "gearbox"
+        },
+        {
+          "ariaLabel": "Anno",
+          "data": "09/2024",
+          "iconName": "calendar"
+        },
+        {
+          "ariaLabel": "Carburante",
+          "data": "Elettrica/Benzina",
+          "iconName": "gas_pump"
+        },
+        {
+          "ariaLabel": "Potenza",
+          "data": "135 kW (184 CV)",
+          "iconName": "speedometer"
+        }
+      ],
+      "version": "xdrive20i mhev 48V auto",
+      "wltp_values": []
+    },
+    {
+      "ad_tier": "T10",
+      "article_type": "Car",
+      "availability_in_days": null,
+      "available_at": null,
+      "available_now": true,
+      "available_utc": null,
       "cross_reference_id": null,
       "currency": "EUR",
       "displacement_cc": 1998,
@@ -10241,7 +9871,7 @@
       "old_price_formatted": null,
       "online_purchase": null,
       "online_purchase_images": [],
-      "position": 15,
+      "position": 13,
       "power_hp": 184,
       "power_kw": 135,
       "price": 29900,
@@ -10357,6 +9987,176 @@
       "available_at": null,
       "available_now": true,
       "available_utc": null,
+      "cross_reference_id": "1000978761",
+      "currency": "EUR",
+      "displacement_cc": 1998,
+      "electric_vehicle_banner": {
+        "label": "Ibrida",
+        "type": "hybrid"
+      },
+      "first_registration": "2022-08",
+      "fuel": "Elettrica/Benzina",
+      "fuel_type": "hybrid_petrol",
+      "has_360_image": null,
+      "has_video": null,
+      "id": "2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7",
+      "images": [
+        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_1d15ba90-f316-43e5-995c-ffdc733067cd.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_b256b1f5-6082-4a12-898e-56424d58bac4.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_e15157fd-e230-4427-84c1-a80fd0611ece.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_45e477ea-054c-4b00-aabe-9762a67ff382.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_19c604b9-c83e-45a6-8c20-45fa4a1bc5b0.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_11921492-dbb0-4352-a97b-6195cfa7e03e.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_4f145431-621f-4d21-befc-7f75ed23ec1f.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_7448892e-2f82-4709-a4e6-23aabcc5c410.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_92a21acb-28d5-46e9-b974-dbddc96d7c47.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_478c2c13-d830-4700-b886-68bf16788f16.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_c77b5966-1adb-418d-be77-75d47c6655e4.png/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_dbfd4fe2-e3e8-4f45-b6ca-5f18461a1f13.png/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_55ba4f56-7f25-443d-acee-2cacbf2c3522.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_b8b8933d-1a7d-4a2d-84e2-04c379e85db1.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7_f5cfba67-52b9-43a6-bfb2-ca52f674486b.jpg/250x188.webp"
+      ],
+      "interest_level": "Zero",
+      "is_conditional_price": false,
+      "is_damaged": null,
+      "is_deliverable": null,
+      "is_super_deal": false,
+      "is_trending": false,
+      "leasing": null,
+      "location": {
+        "city": "Vaiano Cremasco - Cremona - CR",
+        "countryCode": "IT",
+        "distanceToSearchLocationInKm": 34,
+        "street": "Via Ugo Stringa,57",
+        "zip": "26010"
+      },
+      "make": "BMW",
+      "mileage_km": 56000,
+      "model": "X3",
+      "model_group": "X3",
+      "model_id": 18387,
+      "motor_type": "xDrive30e",
+      "offer_type": "U",
+      "old_price_formatted": null,
+      "online_purchase": null,
+      "online_purchase_images": [],
+      "position": 14,
+      "power_hp": 184,
+      "power_kw": 135,
+      "price": 32800,
+      "price_details": {
+        "isConditionalPrice": false,
+        "isPriceEvaluationEnabled": true,
+        "isVatLabelLegallyRequired": false,
+        "priceEvaluation": 3,
+        "priceFormatted": "€ 32.800",
+        "priceRaw": 32800,
+        "priceSuperscriptString": "1"
+      },
+      "price_evaluation": 3,
+      "price_evaluation_enabled": true,
+      "price_formatted": "€ 32.800",
+      "rating": 4.5,
+      "rating_count": 380,
+      "ratings_enabled": true,
+      "registration_month": 8,
+      "registration_year": 2022,
+      "result_section": "Main",
+      "result_type": "Organic",
+      "seals": [],
+      "seller": {
+        "companyName": "Pluricar Srl",
+        "contactName": "Pluricar - Sede Vaiano Cremasco",
+        "dealer": {
+          "culture": "it-IT",
+          "isFreespeeCallTrackingEnabled": true,
+          "maxImages": 15
+        },
+        "id": "12026",
+        "links": {
+          "imprint": "https://www.autoscout24.it/concessionari/pluricar-srl/informazioni",
+          "infoPage": "https://www.autoscout24.it/concessionari/pluricar-srl?atype=C"
+        },
+        "phones": [
+          {
+            "callTo": "+390307641501",
+            "formattedNumber": "+39 030 - 7641501",
+            "phoneType": "Office"
+          },
+          {
+            "callTo": null,
+            "formattedNumber": "+39 0372 - 1972015",
+            "phoneType": "Whatsapp"
+          }
+        ],
+        "type": "Dealer"
+      },
+      "special_conditions": [],
+      "subtitle": null,
+      "title": "BMW X3",
+      "transmission": "Automatico",
+      "url": "https://www.autoscout24.it/annunci/bmw-x3-xdrive30e-auto-pelle-telecamere-360-cerchi-20-elettrica-benzina-grigio-cat_ma13mo18387-2fdb5abe-d63c-4a41-9f34-22f6c5c6f7d7",
+      "variant": "X3",
+      "vat_label_required": false,
+      "vehicle": {
+        "articleType": "Car",
+        "engineDisplacementInCCM": "1.998 cm³",
+        "fuel": "Elettrica/Benzina",
+        "make": "BMW",
+        "mileageInKm": "56.000 km",
+        "model": "X3",
+        "modelGroup": "X3",
+        "modelId": 18387,
+        "modelVersionCustom": null,
+        "modelVersionInput": "xDrive30e auto Pelle Telecamere 360° Cerchi 20\"",
+        "motorTypeName": "xDrive30e",
+        "offerType": "U",
+        "subtitle": null,
+        "transmission": "Automatico",
+        "type": "Car",
+        "variant": "X3"
+      },
+      "vehicle_details": [
+        {
+          "ariaLabel": "Chilometraggio",
+          "data": "56.000 km",
+          "iconName": "mileage_odometer"
+        },
+        {
+          "ariaLabel": "Cambio",
+          "data": "Automatico",
+          "iconName": "gearbox"
+        },
+        {
+          "ariaLabel": "Anno",
+          "data": "08/2022",
+          "iconName": "calendar"
+        },
+        {
+          "ariaLabel": "Carburante",
+          "data": "Elettrica/Benzina",
+          "iconName": "gas_pump"
+        },
+        {
+          "ariaLabel": "Potenza",
+          "data": "135 kW (184 CV)",
+          "iconName": "speedometer"
+        }
+      ],
+      "version": "xDrive30e auto Pelle Telecamere 360° Cerchi 20\"",
+      "wltp_values": [
+        "- (l/100 km)",
+        "- (g/km)"
+      ]
+    },
+    {
+      "ad_tier": "T10",
+      "article_type": "Car",
+      "availability_in_days": null,
+      "available_at": null,
+      "available_now": true,
+      "available_utc": null,
       "cross_reference_id": "M1433",
       "currency": "EUR",
       "displacement_cc": 1998,
@@ -10411,7 +10211,7 @@
       "old_price_formatted": null,
       "online_purchase": null,
       "online_purchase_images": [],
-      "position": 16,
+      "position": 15,
       "power_hp": 184,
       "power_kw": 135,
       "price": 26900,
@@ -10524,177 +10324,6 @@
       "available_at": null,
       "available_now": true,
       "available_utc": null,
-      "cross_reference_id": null,
-      "currency": "EUR",
-      "displacement_cc": 1998,
-      "electric_vehicle_banner": {
-        "label": "Ibrida",
-        "type": "hybrid"
-      },
-      "first_registration": "2023-07",
-      "fuel": "Elettrica/Benzina",
-      "fuel_type": "hybrid_petrol",
-      "has_360_image": null,
-      "has_video": null,
-      "id": "7d60b24a-8273-48cc-980f-8dd033b0e3a7",
-      "images": [
-        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_86449b70-3b59-4429-b4c5-802ba8a44f7f.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_5393897a-537f-445d-bdf8-73fbef8bb25f.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_4683bb5e-2038-428f-9523-9e007621054c.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_8ce40875-612b-4682-9ea0-da7b03f418ca.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_caf6dfa5-3538-4a0d-afd4-ce27cd9709a4.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_c0afa3af-b19d-45a6-a483-960ed5b3ffd8.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_c2054531-4ee4-4e4b-a2d5-166b7179c497.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_85ea6767-6c85-48cb-af2d-edb844a14f14.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_d98b43b2-f66b-4d34-b67b-af972319a514.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_db0687eb-c222-4176-9840-f3ced62d74e2.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_19742f70-ec5f-40d7-9fa7-365bcf4a0b28.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_65a2f4e8-84de-45d8-94d8-12aade66ac51.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_c767a4b6-2c29-4f10-b784-ede567d8c24e.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_7e716e0b-7d03-441f-8f93-0b2cc3a18a8a.jpg/250x188.webp",
-        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_31447d86-7668-4878-827a-46a684171606.jpg/250x188.webp"
-      ],
-      "interest_level": "Some",
-      "is_conditional_price": true,
-      "is_damaged": null,
-      "is_deliverable": null,
-      "is_super_deal": false,
-      "is_trending": null,
-      "leasing": null,
-      "location": {
-        "city": "Cologno Monzese - Milano",
-        "countryCode": "IT",
-        "distanceToSearchLocationInKm": 11,
-        "street": "Viale Lombardia 182",
-        "zip": "20093"
-      },
-      "make": "BMW",
-      "mileage_km": 30766,
-      "model": "X3",
-      "model_group": "X3",
-      "model_id": 18387,
-      "motor_type": "xDrive20i",
-      "offer_type": "U",
-      "old_price_formatted": null,
-      "online_purchase": null,
-      "online_purchase_images": [],
-      "position": 17,
-      "power_hp": 184,
-      "power_kw": 135,
-      "price": 36490,
-      "price_details": {
-        "isConditionalPrice": true,
-        "isPriceEvaluationEnabled": true,
-        "isVatLabelLegallyRequired": false,
-        "priceEvaluation": 2,
-        "priceFormatted": "€ 36.490",
-        "priceRaw": 36490
-      },
-      "price_evaluation": 2,
-      "price_evaluation_enabled": true,
-      "price_formatted": "€ 36.490",
-      "rating": 5,
-      "rating_count": 116,
-      "ratings_enabled": true,
-      "registration_month": 7,
-      "registration_year": 2023,
-      "result_section": "Main",
-      "result_type": "Organic",
-      "seals": [],
-      "seller": {
-        "companyName": "Luca Auto Srl",
-        "contactName": "Responsabile Vendite",
-        "dealer": {
-          "culture": "it-IT",
-          "isFreespeeCallTrackingEnabled": true,
-          "maxImages": 15
-        },
-        "id": "21528439",
-        "links": {
-          "imprint": "https://www.autoscout24.it/concessionari/luca-auto-srl/informazioni",
-          "infoPage": "https://www.autoscout24.it/concessionari/luca-auto-srl?atype=C"
-        },
-        "phones": [
-          {
-            "callTo": "+390230451706",
-            "formattedNumber": "+39 023 - 0451706",
-            "phoneType": "Office"
-          },
-          {
-            "callTo": "+390221068108",
-            "formattedNumber": "+39 02 - 21068108",
-            "phoneType": "Office"
-          },
-          {
-            "callTo": null,
-            "formattedNumber": "+39 351 - 8236774",
-            "phoneType": "Whatsapp"
-          }
-        ],
-        "type": "Dealer"
-      },
-      "special_conditions": [],
-      "subtitle": null,
-      "title": "BMW X3",
-      "transmission": "Automatico",
-      "url": "https://www.autoscout24.it/annunci/bmw-x3-xdrive20i-48v-msport-unico-prop-italiana-elettrica-benzina-nero-cat_ma13mo18387-7d60b24a-8273-48cc-980f-8dd033b0e3a7",
-      "variant": "X3",
-      "vat_label_required": false,
-      "vehicle": {
-        "articleType": "Car",
-        "engineDisplacementInCCM": "1.998 cm³",
-        "fuel": "Elettrica/Benzina",
-        "make": "BMW",
-        "mileageInKm": "30.766 km",
-        "model": "X3",
-        "modelGroup": "X3",
-        "modelId": 18387,
-        "modelVersionCustom": null,
-        "modelVersionInput": "xDrive20i 48V Msport *UNICO PROP.*ITALIANA*",
-        "motorTypeName": "xDrive20i",
-        "offerType": "U",
-        "subtitle": null,
-        "transmission": "Automatico",
-        "type": "Car",
-        "variant": "X3"
-      },
-      "vehicle_details": [
-        {
-          "ariaLabel": "Chilometraggio",
-          "data": "30.766 km",
-          "iconName": "mileage_odometer"
-        },
-        {
-          "ariaLabel": "Cambio",
-          "data": "Automatico",
-          "iconName": "gearbox"
-        },
-        {
-          "ariaLabel": "Anno",
-          "data": "07/2023",
-          "iconName": "calendar"
-        },
-        {
-          "ariaLabel": "Carburante",
-          "data": "Elettrica/Benzina",
-          "iconName": "gas_pump"
-        },
-        {
-          "ariaLabel": "Potenza",
-          "data": "135 kW (184 CV)",
-          "iconName": "speedometer"
-        }
-      ],
-      "version": "xDrive20i 48V Msport *UNICO PROP.*ITALIANA*",
-      "wltp_values": []
-    },
-    {
-      "ad_tier": "T10",
-      "article_type": "Car",
-      "availability_in_days": null,
-      "available_at": null,
-      "available_now": true,
-      "available_utc": null,
       "cross_reference_id": "1000897170",
       "currency": "EUR",
       "displacement_cc": 1998,
@@ -10749,7 +10378,7 @@
       "old_price_formatted": null,
       "online_purchase": null,
       "online_purchase_images": [],
-      "position": 18,
+      "position": 16,
       "power_hp": 190,
       "power_kw": 140,
       "price": 59960,
@@ -10919,7 +10548,7 @@
       "old_price_formatted": null,
       "online_purchase": null,
       "online_purchase_images": [],
-      "position": 19,
+      "position": 17,
       "power_hp": 184,
       "power_kw": 135,
       "price": 26400,
@@ -11032,6 +10661,177 @@
         "label": "Ibrida",
         "type": "hybrid"
       },
+      "first_registration": "2023-07",
+      "fuel": "Elettrica/Benzina",
+      "fuel_type": "hybrid_petrol",
+      "has_360_image": null,
+      "has_video": null,
+      "id": "7d60b24a-8273-48cc-980f-8dd033b0e3a7",
+      "images": [
+        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_86449b70-3b59-4429-b4c5-802ba8a44f7f.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_5393897a-537f-445d-bdf8-73fbef8bb25f.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_4683bb5e-2038-428f-9523-9e007621054c.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_8ce40875-612b-4682-9ea0-da7b03f418ca.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_caf6dfa5-3538-4a0d-afd4-ce27cd9709a4.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_c0afa3af-b19d-45a6-a483-960ed5b3ffd8.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_c2054531-4ee4-4e4b-a2d5-166b7179c497.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_85ea6767-6c85-48cb-af2d-edb844a14f14.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_d98b43b2-f66b-4d34-b67b-af972319a514.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_db0687eb-c222-4176-9840-f3ced62d74e2.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_19742f70-ec5f-40d7-9fa7-365bcf4a0b28.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_65a2f4e8-84de-45d8-94d8-12aade66ac51.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_c767a4b6-2c29-4f10-b784-ede567d8c24e.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_7e716e0b-7d03-441f-8f93-0b2cc3a18a8a.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/7d60b24a-8273-48cc-980f-8dd033b0e3a7_31447d86-7668-4878-827a-46a684171606.jpg/250x188.webp"
+      ],
+      "interest_level": "Some",
+      "is_conditional_price": true,
+      "is_damaged": null,
+      "is_deliverable": null,
+      "is_super_deal": false,
+      "is_trending": null,
+      "leasing": null,
+      "location": {
+        "city": "Cologno Monzese - Milano",
+        "countryCode": "IT",
+        "distanceToSearchLocationInKm": 11,
+        "street": "Viale Lombardia 182",
+        "zip": "20093"
+      },
+      "make": "BMW",
+      "mileage_km": 30766,
+      "model": "X3",
+      "model_group": "X3",
+      "model_id": 18387,
+      "motor_type": "xDrive20i",
+      "offer_type": "U",
+      "old_price_formatted": null,
+      "online_purchase": null,
+      "online_purchase_images": [],
+      "position": 18,
+      "power_hp": 184,
+      "power_kw": 135,
+      "price": 36490,
+      "price_details": {
+        "isConditionalPrice": true,
+        "isPriceEvaluationEnabled": true,
+        "isVatLabelLegallyRequired": false,
+        "priceEvaluation": 2,
+        "priceFormatted": "€ 36.490",
+        "priceRaw": 36490
+      },
+      "price_evaluation": 2,
+      "price_evaluation_enabled": true,
+      "price_formatted": "€ 36.490",
+      "rating": 5,
+      "rating_count": 116,
+      "ratings_enabled": true,
+      "registration_month": 7,
+      "registration_year": 2023,
+      "result_section": "Main",
+      "result_type": "Organic",
+      "seals": [],
+      "seller": {
+        "companyName": "Luca Auto Srl",
+        "contactName": "Responsabile Vendite",
+        "dealer": {
+          "culture": "it-IT",
+          "isFreespeeCallTrackingEnabled": true,
+          "maxImages": 15
+        },
+        "id": "21528439",
+        "links": {
+          "imprint": "https://www.autoscout24.it/concessionari/luca-auto-srl/informazioni",
+          "infoPage": "https://www.autoscout24.it/concessionari/luca-auto-srl?atype=C"
+        },
+        "phones": [
+          {
+            "callTo": "+390230451706",
+            "formattedNumber": "+39 023 - 0451706",
+            "phoneType": "Office"
+          },
+          {
+            "callTo": "+390221068108",
+            "formattedNumber": "+39 02 - 21068108",
+            "phoneType": "Office"
+          },
+          {
+            "callTo": null,
+            "formattedNumber": "+39 351 - 8236774",
+            "phoneType": "Whatsapp"
+          }
+        ],
+        "type": "Dealer"
+      },
+      "special_conditions": [],
+      "subtitle": null,
+      "title": "BMW X3",
+      "transmission": "Automatico",
+      "url": "https://www.autoscout24.it/annunci/bmw-x3-xdrive20i-48v-msport-unico-prop-italiana-elettrica-benzina-nero-cat_ma13mo18387-7d60b24a-8273-48cc-980f-8dd033b0e3a7",
+      "variant": "X3",
+      "vat_label_required": false,
+      "vehicle": {
+        "articleType": "Car",
+        "engineDisplacementInCCM": "1.998 cm³",
+        "fuel": "Elettrica/Benzina",
+        "make": "BMW",
+        "mileageInKm": "30.766 km",
+        "model": "X3",
+        "modelGroup": "X3",
+        "modelId": 18387,
+        "modelVersionCustom": null,
+        "modelVersionInput": "xDrive20i 48V Msport *UNICO PROP.*ITALIANA*",
+        "motorTypeName": "xDrive20i",
+        "offerType": "U",
+        "subtitle": null,
+        "transmission": "Automatico",
+        "type": "Car",
+        "variant": "X3"
+      },
+      "vehicle_details": [
+        {
+          "ariaLabel": "Chilometraggio",
+          "data": "30.766 km",
+          "iconName": "mileage_odometer"
+        },
+        {
+          "ariaLabel": "Cambio",
+          "data": "Automatico",
+          "iconName": "gearbox"
+        },
+        {
+          "ariaLabel": "Anno",
+          "data": "07/2023",
+          "iconName": "calendar"
+        },
+        {
+          "ariaLabel": "Carburante",
+          "data": "Elettrica/Benzina",
+          "iconName": "gas_pump"
+        },
+        {
+          "ariaLabel": "Potenza",
+          "data": "135 kW (184 CV)",
+          "iconName": "speedometer"
+        }
+      ],
+      "version": "xDrive20i 48V Msport *UNICO PROP.*ITALIANA*",
+      "wltp_values": []
+    },
+    {
+      "ad_tier": "T10",
+      "article_type": "Car",
+      "availability_in_days": null,
+      "available_at": null,
+      "available_now": true,
+      "available_utc": null,
+      "cross_reference_id": null,
+      "currency": "EUR",
+      "displacement_cc": 1998,
+      "electric_vehicle_banner": {
+        "label": "Ibrida",
+        "type": "hybrid"
+      },
       "first_registration": "2022-09",
       "fuel": "Elettrica/Benzina",
       "fuel_type": "hybrid_petrol",
@@ -11079,7 +10879,7 @@
       "old_price_formatted": null,
       "online_purchase": null,
       "online_purchase_images": [],
-      "position": 20,
+      "position": 19,
       "power_hp": 184,
       "power_kw": 135,
       "price": 32000,
@@ -11181,9 +10981,176 @@
       ],
       "version": "X3 G01 xdrive 30e sport",
       "wltp_values": []
+    },
+    {
+      "ad_tier": "T10",
+      "article_type": "Car",
+      "availability_in_days": null,
+      "available_at": null,
+      "available_now": true,
+      "available_utc": null,
+      "cross_reference_id": "M1497",
+      "currency": "EUR",
+      "displacement_cc": 1998,
+      "electric_vehicle_banner": {
+        "label": "Ibrida",
+        "type": "hybrid"
+      },
+      "first_registration": "2024-06",
+      "fuel": "Elettrica/Benzina",
+      "fuel_type": "hybrid_petrol",
+      "has_360_image": null,
+      "has_video": null,
+      "id": "1149f40c-ff14-4ab5-b568-91697470b79a",
+      "images": [
+        "https://prod.pictures.autoscout24.net/listing-images/1149f40c-ff14-4ab5-b568-91697470b79a_9490ec3f-437a-444c-9026-736505f39ea2.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/1149f40c-ff14-4ab5-b568-91697470b79a_ef06cd65-413c-4ff3-af04-a77b0996667d.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/1149f40c-ff14-4ab5-b568-91697470b79a_44b34cb4-fa1c-4991-800d-1bbc7511ef16.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/1149f40c-ff14-4ab5-b568-91697470b79a_b56458c6-037f-4ce9-b339-b20b6aa5e66b.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/1149f40c-ff14-4ab5-b568-91697470b79a_21df71c6-9565-4aca-9602-4f7d81b37311.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/1149f40c-ff14-4ab5-b568-91697470b79a_9534775b-3753-4b10-9b26-a5f23306f777.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/1149f40c-ff14-4ab5-b568-91697470b79a_363ec58d-a3d9-498e-9741-d5009ee15038.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/1149f40c-ff14-4ab5-b568-91697470b79a_0e98e79f-457a-4a8f-8c20-17840b2f2581.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/1149f40c-ff14-4ab5-b568-91697470b79a_b6c1e767-506f-4047-8c63-4ba1ec645055.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/1149f40c-ff14-4ab5-b568-91697470b79a_fd743d79-c520-4200-a7b9-141c2a1ec552.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/1149f40c-ff14-4ab5-b568-91697470b79a_64d6341b-61aa-443d-9ab3-9bb66e6d3e2e.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/1149f40c-ff14-4ab5-b568-91697470b79a_fc431fbc-6893-48c3-be16-7453c9337cc3.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/1149f40c-ff14-4ab5-b568-91697470b79a_fba46869-7962-4bfc-ba23-342f021f0a00.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/1149f40c-ff14-4ab5-b568-91697470b79a_6c3ad5bb-bc14-4913-929f-6fd5cc0831b9.jpg/250x188.webp",
+        "https://prod.pictures.autoscout24.net/listing-images/1149f40c-ff14-4ab5-b568-91697470b79a_cbb8d1e4-65c0-4196-a06b-30e9e10ba543.jpg/250x188.webp"
+      ],
+      "interest_level": "Some",
+      "is_conditional_price": false,
+      "is_damaged": null,
+      "is_deliverable": null,
+      "is_super_deal": false,
+      "is_trending": null,
+      "leasing": null,
+      "location": {
+        "city": "Curno - Bergamo - Bg",
+        "countryCode": "IT",
+        "distanceToSearchLocationInKm": 42,
+        "street": "Via dell'Aeronautica, 4",
+        "zip": "24035"
+      },
+      "make": "BMW",
+      "mileage_km": 16873,
+      "model": "X3",
+      "model_group": "X3",
+      "model_id": 18387,
+      "motor_type": "xDrive20i",
+      "offer_type": "U",
+      "old_price_formatted": null,
+      "online_purchase": null,
+      "online_purchase_images": [],
+      "position": 20,
+      "power_hp": 184,
+      "power_kw": 135,
+      "price": 38900,
+      "price_details": {
+        "isConditionalPrice": false,
+        "isPriceEvaluationEnabled": true,
+        "isVatLabelLegallyRequired": false,
+        "priceEvaluation": 1,
+        "priceFormatted": "€ 38.900",
+        "priceRaw": 38900,
+        "priceSuperscriptString": "1"
+      },
+      "price_evaluation": 1,
+      "price_evaluation_enabled": true,
+      "price_formatted": "€ 38.900",
+      "rating": 5,
+      "rating_count": 206,
+      "ratings_enabled": true,
+      "registration_month": 6,
+      "registration_year": 2024,
+      "result_section": "Main",
+      "result_type": "Organic",
+      "seals": [],
+      "seller": {
+        "companyName": "Alfa Car",
+        "contactName": "responsabile vendite",
+        "dealer": {
+          "culture": "it-IT",
+          "isFreespeeCallTrackingEnabled": true,
+          "maxImages": 50
+        },
+        "id": "19474423",
+        "links": {
+          "imprint": "https://www.autoscout24.it/concessionari/alfa-car-curno-bergamo-bg/informazioni",
+          "infoPage": "https://www.autoscout24.it/concessionari/alfa-car-curno-bergamo-bg?atype=C"
+        },
+        "phones": [
+          {
+            "callTo": "+390350461048",
+            "formattedNumber": "+39 035 - 0461048",
+            "phoneType": "Office"
+          },
+          {
+            "callTo": "+390350667168",
+            "formattedNumber": "+39 035 - 0667168",
+            "phoneType": "Office"
+          }
+        ],
+        "type": "Dealer"
+      },
+      "special_conditions": [],
+      "subtitle": null,
+      "title": "BMW X3",
+      "transmission": "Automatico",
+      "url": "https://www.autoscout24.it/annunci/bmw-x3-xdrive20i-48v-msport-elettrica-benzina-bianco-cat_ma13mo18387-1149f40c-ff14-4ab5-b568-91697470b79a",
+      "variant": "X3",
+      "vat_label_required": false,
+      "vehicle": {
+        "articleType": "Car",
+        "engineDisplacementInCCM": "1.998 cm³",
+        "fuel": "Elettrica/Benzina",
+        "make": "BMW",
+        "mileageInKm": "16.873 km",
+        "model": "X3",
+        "modelGroup": "X3",
+        "modelId": 18387,
+        "modelVersionCustom": null,
+        "modelVersionInput": "xDrive20i 48V Msport",
+        "motorTypeName": "xDrive20i",
+        "offerType": "U",
+        "subtitle": null,
+        "transmission": "Automatico",
+        "type": "Car",
+        "variant": "X3"
+      },
+      "vehicle_details": [
+        {
+          "ariaLabel": "Chilometraggio",
+          "data": "16.873 km",
+          "iconName": "mileage_odometer"
+        },
+        {
+          "ariaLabel": "Cambio",
+          "data": "Automatico",
+          "iconName": "gearbox"
+        },
+        {
+          "ariaLabel": "Anno",
+          "data": "06/2024",
+          "iconName": "calendar"
+        },
+        {
+          "ariaLabel": "Carburante",
+          "data": "Elettrica/Benzina",
+          "iconName": "gas_pump"
+        },
+        {
+          "ariaLabel": "Potenza",
+          "data": "135 kW (184 CV)",
+          "iconName": "speedometer"
+        }
+      ],
+      "version": "xDrive20i 48V Msport",
+      "wltp_values": []
     }
   ],
   "source_url": "https://www.autoscout24.it/lst/bmw/x3?atype=C&custtype=D&cy=I&desc=0&fuel=2&sort=standard&zip=20121&zipr=50",
   "total_pages": 2,
-  "total_results": 37
+  "total_results": 36
 }

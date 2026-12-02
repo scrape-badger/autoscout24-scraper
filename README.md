@@ -240,7 +240,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search-dealers.mjs) · [cURL](examples/curl/search-dealers.sh) · [Output sample](output-samples/search-dealers.json) (280 KB)
+[Node.js](examples/nodejs/search-dealers.mjs) · [cURL](examples/curl/search-dealers.sh) · [Output sample](output-samples/search-dealers.json) (277 KB)
 
 ### Get listing details
 
@@ -275,7 +275,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/listing.mjs) · [cURL](examples/curl/listing.sh) · [Output sample](output-samples/listing.json) (67 KB)
+[Node.js](examples/nodejs/listing.mjs) · [cURL](examples/curl/listing.sh) · [Output sample](output-samples/listing.json) (57 KB)
 
 ### List makes, models and filters
 
@@ -343,7 +343,7 @@ A real response from `GET /v1/autoscout24/search`, trimmed to the first items of
 ```json
 {
   "market": "de",
-  "total_results": 14908,
+  "total_results": 14934,
   "page": 1,
   "has_next_page": true,
   "next_page": 2,
